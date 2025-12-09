@@ -1,0 +1,24 @@
+Ghost Hydrants - source metadata
+================================
+
+Layer   Santa Monica, Water_Network_Public, Hydrant (FeatureServer/0)
+Query   where=1=1, groupByFieldsForStatistics=instdate,
+        outStatistics: count of objectid_1 as n, orderByFields=instdate
+URL     https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0/query
+Captured 2025-12-09 (public REST endpoint, response text stored verbatim)
+
+What the first query showed
+  1,394 records in total.
+  1,297 (93.0%) have instdate = -2209161600000 ms = 1899-12-30 00:00:00 UTC.
+  3 records have a null instdate.
+  94 records carry real dates between 1924 and 2018.
+
+Why 1899-12-30 matters
+  1899-12-30 is the zero point of the OLE Automation / Excel date type. A blank
+  date converted to epoch milliseconds lands on exactly this timestamp, so it
+  is a placeholder produced by the software stack, not an installation year.
+
+Next question
+  The county-wide LACoFD hydrant layer carries no date field at all (only
+  OBJECTID and HYDRANT_CONFIG), so the placeholder has to be looked for in the
+  individual water agencies' own layers.
