@@ -1,0 +1,6 @@
+[
+ {"slug": "santa_monica", "agency": "City of Santa Monica Water Resources", "role": "hydrants",
+  "layer_url": "https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0"},
+ {"slug": "lacofd_countywide", "agency": "Los Angeles County Fire Department", "role": "hydrants",
+  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/LACoFD_Fire_Hydrants/FeatureServer/0", "chunk": 1000}
+]
