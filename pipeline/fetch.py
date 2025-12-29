@@ -22,14 +22,14 @@ def main(reg_path, out_dir, only=None):
         os.makedirs(d, exist_ok=True)
         print("fetch", slug, url, flush=True)
         try:
-            meta, oid_field, oids, feats = fetch_all_features(url, chunk=e.get("chunk", 500))
+            meta, oid_field, oids, feats = fetch_all_features(url, chunk=e.get("chunk", 500), where=e.get("where", "1=1"), max_offset=e.get("max_offset"))
         except Exception as ex:  # noqa: BLE001
             print("  FAILED", ex); manifest[slug] = {"layer_url": url, "error": str(ex)[:500]}; continue
         with open(os.path.join(d, "layer.json"), "w") as f:
             json.dump(meta, f, indent=1, sort_keys=True)
         raw_sha = write_gz_json(os.path.join(d, "features.json.gz"),
                                 {"layer_url": url, "objectIdField": oid_field, "features": feats})
-        rec = {"layer_url": url, "role": e.get("role"), "agency": e.get("agency"),
+        rec = {"layer_url": url, "where": e.get("where", "1=1"), "max_offset": e.get("max_offset"), "role": e.get("role"), "agency": e.get("agency"),
                "fetched_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                "n_object_ids": len(oids), "n_features": len(feats),
                "layer_last_edit_ms": (meta.get("editingInfo") or {}).get("lastEditDate"),

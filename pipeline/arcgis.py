@@ -29,19 +29,21 @@ def get_bytes(url, timeout=300):
         return r.read(), dict(r.headers)
 
 
-def fetch_all_features(layer_url, out_sr=4326, chunk=500):
+def fetch_all_features(layer_url, out_sr=4326, chunk=500, where="1=1", max_offset=None):
     """Fetch every feature by objectId chunks (works without pagination support).
     Returns (layer_meta, features). Dates stay as raw epoch milliseconds."""
     meta = get_json(layer_url, {"f": "json"})
-    ids = get_json(layer_url + "/query", {"where": "1=1", "returnIdsOnly": "true", "f": "json"})
+    ids = get_json(layer_url + "/query", {"where": where, "returnIdsOnly": "true", "f": "json"})
     oid_field = ids.get("objectIdFieldName") or meta.get("objectIdField")
     oids = sorted(ids.get("objectIds") or [])
     feats = []
     for i in range(0, len(oids), chunk):
         part = oids[i:i + chunk]
-        j = get_json(layer_url + "/query", {
-            "objectIds": ",".join(map(str, part)), "outFields": "*",
-            "returnGeometry": "true", "outSR": out_sr, "f": "json"},)
+        q = {"objectIds": ",".join(map(str, part)), "outFields": "*",
+             "returnGeometry": "true", "outSR": out_sr, "f": "json"}
+        if max_offset:
+            q["maxAllowableOffset"] = max_offset
+        j = get_json(layer_url + "/query", q)
         feats.extend(j.get("features", []))
         time.sleep(0.3)
     return meta, oid_field, oids, feats
