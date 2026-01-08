@@ -1,0 +1,361 @@
+{
+ "prefixes": [
+  "egis3.lacounty.gov/dataportal/wp-content/uploads/",
+  "egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/"
+ ],
+ "n_rows": 1287,
+ "hydrant_rows": [
+  {
+   "timestamp": "20140801052119",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "18628",
+   "digest": "V7KS4XGK3B6QWAHDZO7VIHQ6AD5S7PVI"
+  },
+  {
+   "timestamp": "20141028053416",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "479",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20141028053416",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "18668",
+   "digest": "AVESRAA6G6LW4ULRJ7D3AUUYRHZFQMYZ"
+  },
+  {
+   "timestamp": "20141031210031",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "9990",
+   "digest": "CQUSXXS4YFGJUYALTG3TJWXZ6RO3GKG2"
+  },
+  {
+   "timestamp": "20150806025536",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "420",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20150806025536",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "19151",
+   "digest": "53O4I5H3NKHF74SZDORKJMYTC35LJUPX"
+  },
+  {
+   "timestamp": "20150807200959",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "19161",
+   "digest": "NKQTZM2FOY7W7PSMHVAU5MWZVFCXTZJW"
+  },
+  {
+   "timestamp": "20160712063554",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "504",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20160712063554",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21445",
+   "digest": "N7I3CBTMIDXNAACRFJGNNAZS3NU6LKZ4"
+  },
+  {
+   "timestamp": "20160813072518",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "420",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20160813072518",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21059",
+   "digest": "DHES5B7IS7AM2WVBEKAADEESOHHSKBJU"
+  },
+  {
+   "timestamp": "20160814165914",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "420",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20160814165914",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21055",
+   "digest": "3NN6NJVEIG67X3GMGG275KWRJ5TUHMZS"
+  },
+  {
+   "timestamp": "20160816141651",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21041",
+   "digest": "KUZ7CIBM7BIVOWTUHRMFZRSOQIYYULQU"
+  },
+  {
+   "timestamp": "20161212125837",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21312",
+   "digest": "6LEWFEY56LPO3PAE6RMVWCFTFCG2LZRT"
+  },
+  {
+   "timestamp": "20170118111955",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21350",
+   "digest": "EW3HUC2DXQSLQPNZ43A2U6KAAL5M7VYA"
+  },
+  {
+   "timestamp": "20170120031638",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21369",
+   "digest": "6XVVN4RGETPX2YADNQ7XR2WX7T3E4E24"
+  },
+  {
+   "timestamp": "20170301094918",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "418",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20170301094918",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20925",
+   "digest": "E6FQZ3UGHIBLKHBJATBKVVN4SSCBWSWI"
+  },
+  {
+   "timestamp": "20180401173303",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "418",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180401173303",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21505",
+   "digest": "52VV47IJOYAJIK5CWL72KEQBWWVHHATC"
+  },
+  {
+   "timestamp": "20180504214922",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "418",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180504214922",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21502",
+   "digest": "74NGYXT36GDCOWUYOVFVV5PN2FMRQUWQ"
+  },
+  {
+   "timestamp": "20180605181038",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "418",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180605181038",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20550",
+   "digest": "E5YV3ZDXRHN3BZAY66FTOK3QHXCYGDYG"
+  },
+  {
+   "timestamp": "20180706233939",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "420",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180706233939",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20528",
+   "digest": "Q4U5WJRNR2NIN6ZGDC3PAGGWWTMCOBDY"
+  },
+  {
+   "timestamp": "20180807141255",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "418",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180807141255",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20505",
+   "digest": "GFEGAZJU5AFOJIR2CD32S3HGVUZHC6RM"
+  },
+  {
+   "timestamp": "20180909160701",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "417",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20180909160701",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20463",
+   "digest": "QQR7L5GMJMTHUKNECB7XINI4DU545NOS"
+  },
+  {
+   "timestamp": "20181012030135",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "416",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20181012030135",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "20483",
+   "digest": "B7OOZAVYI74UJM3FTCGLP36GVBLJVK6E"
+  },
+  {
+   "timestamp": "20190325040009",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21038",
+   "digest": "DENSUC5OGI54EVD6CNZ66EFGH2XUGMDC"
+  },
+  {
+   "timestamp": "20190916071640",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer",
+   "mimetype": "text/html",
+   "statuscode": "301",
+   "length": "434",
+   "digest": "QPRZTGN3IZNNM36BT5AWOQ6LHJJPVUI5"
+  },
+  {
+   "timestamp": "20190916071640",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21393",
+   "digest": "TQNAP7HD7QR3C4STU4JGK3JZBMQD6I62"
+  },
+  {
+   "timestamp": "20190917002545",
+   "original": "https://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21649",
+   "digest": "3NE2L2CKC7SX4EQNQTQRGRSFVTTI4V3M"
+  },
+  {
+   "timestamp": "20190922205339",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21655",
+   "digest": "E2AWC37VGFPLGUDS2YDGYQF3LAE46CM4"
+  },
+  {
+   "timestamp": "20210225134027",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/",
+   "mimetype": "text/html",
+   "statuscode": "302",
+   "length": "622",
+   "digest": "QAFWO7DIQRQYZQVU6NLLBPRBZKIUGAIY"
+  },
+  {
+   "timestamp": "20141031235814",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "18589",
+   "digest": "CQUNYP44M4WEHNN247S4XRZZRMGT5RK2"
+  },
+  {
+   "timestamp": "20150810085958",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "19166",
+   "digest": "7B54PXRIBAEXULSV6EXHP5IZ2TW3STJH"
+  },
+  {
+   "timestamp": "20161212125815",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/",
+   "mimetype": "text/html",
+   "statuscode": "200",
+   "length": "21331",
+   "digest": "CNL5YNJEDRDEATNCM36UD6QWUYW2QAUJ"
+  },
+  {
+   "timestamp": "20141102114304",
+   "original": "http://egis3.lacounty.gov:80/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/feed/",
+   "mimetype": "text/xml",
+   "statuscode": "200",
+   "length": "1869",
+   "digest": "YMSOKXY3PRSPNAL572TAS3KQFU2AXWK7"
+  },
+  {
+   "timestamp": "20170126010203",
+   "original": "http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/feed/",
+   "mimetype": "application/rss+xml",
+   "statuscode": "200",
+   "length": "2178",
+   "digest": "NZPDXRJLJ4XL4QHEZCKGFDLDPVBYUBIK"
+  }
+ ]
+}
