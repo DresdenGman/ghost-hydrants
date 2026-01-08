@@ -12,12 +12,14 @@ sys.path.insert(0, os.path.dirname(__file__))
 from arcgis import get_bytes
 
 CDX = "https://web.archive.org/cdx/search/cdx"
+EXACT = ["egis3.lacounty.gov/dataportal/wp-content/uploads/2012/05/hydrants_lacofire.zip",
+         "egis3.lacounty.gov/dataportal/wp-content/uploads/ShapefilePackages/FIRE_HYDRANTS.zip"]
 PREFIXES = ["egis3.lacounty.gov/dataportal/wp-content/uploads/",
             "egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/"]
 
 
-def cdx(prefix):
-    q = urllib.parse.urlencode({"url": prefix, "matchType": "prefix", "output": "json",
+def cdx(prefix, match="prefix"):
+    q = urllib.parse.urlencode({"url": prefix, "matchType": match, "output": "json",
                                 "fl": "timestamp,original,mimetype,statuscode,length,digest",
                                 "collapse": "digest", "limit": 20000})
     b, _ = get_bytes(CDX + "?" + q)
@@ -25,9 +27,17 @@ def cdx(prefix):
     return [dict(zip(rows[0], r)) for r in rows[1:]] if rows else []
 
 
-def main(out_dir="data/raw/wayback"):
+def main(out_dir="data/raw/wayback", zips_only="1"):
     os.makedirs(out_dir, exist_ok=True)
     allrows = []
+    for u in EXACT:
+        try:
+            allrows += cdx(u, "exact")
+        except Exception as e:  # noqa: BLE001
+            print("cdx fail", u, e)
+        time.sleep(2)
+    if zips_only == "1":
+        PREFIXES.clear()
     for p in PREFIXES:
         try:
             allrows += cdx(p)
@@ -35,10 +45,11 @@ def main(out_dir="data/raw/wayback"):
             print("cdx fail", p, e)
         time.sleep(2)
     hyd = [r for r in allrows if re.search(r"hydrant", r["original"], re.I)]
-    json.dump({"prefixes": PREFIXES, "n_rows": len(allrows), "hydrant_rows": hyd},
-              open(os.path.join(out_dir, "cdx.json"), "w"), indent=1)
+    json.dump({"exact": EXACT, "prefixes": PREFIXES, "n_rows": len(allrows), "hydrant_rows": hyd},
+              open(os.path.join(out_dir, "cdx_zips.json" if zips_only == "1" else "cdx.json"), "w"), indent=1)
     print("cdx rows", len(allrows), "hydrant rows", len(hyd))
-    man = {}
+    mp = os.path.join(out_dir, "MANIFEST.json")
+    man = json.load(open(mp)) if os.path.exists(mp) else {}
     for r in hyd:
         if r.get("statuscode") not in ("200", "-"):
             continue
