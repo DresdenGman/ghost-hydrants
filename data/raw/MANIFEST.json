@@ -1,0 +1,10 @@
+{
+ "lacofd_countywide": {
+  "error": "GET failed https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/LACoFD_Fire_Hydrants/FeatureServer/0/query?objectIds=263942%2C263943%2C263944%2C263945%2C263946%2C263947%2C263948%2C263949%2C263950%2C: HTTP Error 400: Bad Request",
+  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/LACoFD_Fire_Hydrants/FeatureServer/0"
+ },
+ "santa_monica": {
+  "error": "GET failed https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0/query?objectIds=1%2C2%2C3%2C4%2C5%2C6%2C7%2C8%2C9%2C10%2C11%2C12%2C13%2C14%2C15%2C16%2C17%2C18%2: HTTP Error 404: Not Found",
+  "layer_url": "https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0"
+ }
+}
