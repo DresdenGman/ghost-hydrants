@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<!--[if IE 7]>
+<html class="ie ie7" lang="en-US">
+<![endif]-->
+<!--[if IE 8]>
+<html class="ie ie8" lang="en-US">
+<![endif]-->
+<!--[if !(IE 7) & !(IE 8)]><!-->
+<html lang="en-US">
+<!--<![endif]-->
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<title>Los Angeles County Fire Hydrant Layer | Los Angeles County GIS Data Portal</title>
+	<link rel="profile" href="http://gmpg.org/xfn/11">
+	<link rel="pingback" href="http://egis3.lacounty.gov/dataportal/xmlrpc.php">
+	<!--[if lt IE 9]>
+	<script src="http://egis3.lacounty.gov/dataportal/wp-content/themes/twentyfourteen/js/html5.js"></script>
+	<![endif]-->
+	<link rel="alternate" type="application/rss+xml" title="Los Angeles County GIS Data Portal &raquo; Feed" href="http://egis3.lacounty.gov/dataportal/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Los Angeles County GIS Data Portal &raquo; Comments Feed" href="http://egis3.lacounty.gov/dataportal/comments/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Los Angeles County GIS Data Portal &raquo; Los Angeles County Fire Hydrant Layer Comments Feed" href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/feed/" />
+<link rel='stylesheet' id='login-with-ajax-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/plugins/login-with-ajax/widget/widget.css?ver=4.0' type='text/css' media='all' />
+<link rel='stylesheet' id='wpgeo-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/plugins/wp-geo/css/wp-geo.css?ver=3.3.8' type='text/css' media='all' />
+<link rel='stylesheet' id='twentyfourteen-lato-css'  href='//fonts.googleapis.com/css?family=Lato%3A300%2C400%2C700%2C900%2C300italic%2C400italic%2C700italic' type='text/css' media='all' />
+<link rel='stylesheet' id='genericons-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/plugins/jetpack/_inc/genericons/genericons/genericons.css?ver=3.1' type='text/css' media='all' />
+<link rel='stylesheet' id='twentyfourteen-style-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/themes/twentyfourteen/style.css?ver=4.0' type='text/css' media='all' />
+<!--[if lt IE 9]>
+<link rel='stylesheet' id='twentyfourteen-ie-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/themes/twentyfourteen/css/ie.css?ver=20131205' type='text/css' media='all' />
+<![endif]-->
+<link rel='stylesheet' id='jetpack_css-css'  href='http://egis3.lacounty.gov/dataportal/wp-content/plugins/jetpack/css/jetpack.css?ver=3.2' type='text/css' media='all' />
+<!-- This site uses the Yoast Google Analytics plugin v5.1 - Universal disabled - https://yoast.com/wordpress/plugins/google-analytics/ -->
+<script type="text/javascript">
+
+	var _gaq = _gaq || [];
+	_gaq.push(['_setAccount', 'UA-8655050-4']);
+	_gaq.push(['_gat._forceSSL']);
+	_gaq.push(['_trackPageview']);
+
+	(function () {
+		var ga = document.createElement('script');
+		ga.type = 'text/javascript';
+		ga.async = true;
+		ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+		var s = document.getElementsByTagName('script')[0];
+		s.parentNode.insertBefore(ga, s);
+	})();
+
+</script>
+<!-- / Yoast Google Analytics -->
+<script type='text/javascript' src='//ajax.googleapis.com/ajax/libs/prototype/1.7.1.0/prototype.js?ver=1.7.1'></script>
+<script type='text/javascript' src='//ajax.googleapis.com/ajax/libs/scriptaculous/1.9.0/scriptaculous.js?ver=1.9.0'></script>
+<script type='text/javascript' src='//ajax.googleapis.com/ajax/libs/scriptaculous/1.9.0/effects.js?ver=1.9.0'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/plugins/lightbox-2/lightbox.js?ver=1.8'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-includes/js/jquery/jquery.js?ver=1.11.1'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.2.1'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/plugins/login-with-ajax/widget/login-with-ajax.js?ver=4.0'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/plugins/wp-geo/js/tooltip.js?ver=3.3.8'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/plugins/wp-geo/js/wp-geo.v3.js?ver=3.3.8'></script>
+<script type='text/javascript' src='//maps.googleapis.com/maps/api/js?language=en&sensor=false&key=AIzaSyC4HU6vKSg-_rnVK749sXl7hHJJFXIoC9Q&ver=3.3.8'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://egis3.lacounty.gov/dataportal/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="http://egis3.lacounty.gov/dataportal/wp-includes/wlwmanifest.xml" /> 
+<link rel='prev' title='LA County Department of Mental Health Providers' href='http://egis3.lacounty.gov/dataportal/2012/05/22/la-county-department-of-mental-health-providers/' />
+<link rel='next' title='Marina del Rey Lease Parcels' href='http://egis3.lacounty.gov/dataportal/2012/05/23/marina-del-rey-lease-parcels-2/' />
+<meta name="generator" content="WordPress 4.0" />
+<link rel='shortlink' href='http://wp.me/pGEF8-KY' />
+
+	<!-- begin lightbox scripts -->
+	<script type="text/javascript">
+    //<![CDATA[
+    document.write('<link rel="stylesheet" href="http://egis3.lacounty.gov/dataportal/wp-content/plugins/lightbox-2/Themes/Dark Grey/lightbox.css" type="text/css" media="screen" />');
+    //]]>
+    </script>
+	<!-- end lightbox scripts -->
+
+			<script type="text/javascript">
+			//<![CDATA[
+
+			// WP Geo default settings
+			var wpgeo_w = '350px';
+			var wpgeo_h = '200px';
+			var wpgeo_type = 'G_HYBRID_MAP';
+			var wpgeo_zoom = 18;
+			var wpgeo_controls = 'GSmallZoomControl';
+			var wpgeo_controltypes = 'G_NORMAL_MAP,G_SATELLITE_MAP,G_HYBRID_MAP';
+			var wpgeo_scale = 'Y';
+			var wpgeo_overview = 'N';
+
+			//]]>
+			</script>
+			
+			<script type="text/javascript">
+			//<![CDATA[
+			// ----- WP Geo Marker Icons -----
+			var wpgeo_icon_large = wpgeo_createIcon(20, 34, 10, 34, 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/large-marker.png', 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/large-marker-shadow.png');var wpgeo_icon_small = wpgeo_createIcon(10, 17, 5, 17, 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/small-marker.png', 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/small-marker-shadow.png');var wpgeo_icon_dot = wpgeo_createIcon(8, 8, 3, 6, 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/dot-marker.png', 'http://egis3.lacounty.gov/dataportal/wp-content/uploads/wp-geo/markers/dot-marker-shadow.png');
+			//]]>
+			</script>
+			<link rel="stylesheet" type="text/css" href="http://egis3.lacounty.gov/dataportal/wp-content/plugins/wp-recaptcha/recaptcha.css" />
+<!-- All in One SEO Pack 2.2.3.1 by Michael Torbert of Semper Fi Web Designob_start_detected [-1,-1] -->
+<meta name="description"  content="102,700 hydrants within the County of Los Angeles Fire Department's service territory. Download the zipped shape file: Los Angeles County Fire Hydrants" />
+
+<meta name="keywords"  content="fire,free,infrastructure" />
+
+<link rel="canonical" href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/" />
+<!-- /all in one seo pack -->
+</head>
+
+<body class="single single-post postid-2912 single-format-standard group-blog masthead-fixed full-width singular">
+<div id="page" class="hfeed site">
+	
+	<header id="masthead" class="site-header" role="banner">
+		<div class="header-main">
+			<h1 class="site-title"><a href="http://egis3.lacounty.gov/dataportal/" rel="home">Los Angeles County GIS Data Portal</a></h1>
+
+			<div class="search-toggle">
+				<a href="#search-container" class="screen-reader-text">Search</a>
+			</div>
+
+			<nav id="primary-navigation" class="site-navigation primary-navigation" role="navigation">
+				<button class="menu-toggle">Primary Menu</button>
+				<a class="screen-reader-text skip-link" href="#content">Skip to content</a>
+				<div class="nav-menu"><ul><li class="page_item page-item-2 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/">Welcome</a><ul class='children'><li class="page_item page-item-856"><a href="http://egis3.lacounty.gov/dataportal/about/disclaimer/">Disclaimer</a></li><li class="page_item page-item-3652"><a href="http://egis3.lacounty.gov/dataportal/about/instructions/">Instructions</a></li><li class="page_item page-item-5509"><a href="http://egis3.lacounty.gov/dataportal/about/videos/">Instructional Videos</a></li></ul></li><li class="page_item page-item-3037 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/lariac/">LARIAC</a><ul class='children'><li class="page_item page-item-3143"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-contact-information/">LARIAC Contact Information</a></li><li class="page_item page-item-5665"><a href="http://egis3.lacounty.gov/dataportal/lariac/lar-iac-licensing-information/">LARIAC Licensing Information</a></li><li class="page_item page-item-5987"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-training/">LARIAC Training</a></li><li class="page_item page-item-6030"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac4-building-outlines-download/">LARIAC4 Building Outlines &#8211; Download</a></li><li class="page_item page-item-4339"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-access-methods/">LARIAC Access Methods</a></li><li class="page_item page-item-4110"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-data/">LARIAC GIS Data</a></li><li class="page_item page-item-4968"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac4-meetings-presentations/">LARIAC Meetings and Presentations</a></li><li class="page_item page-item-3041"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-products-and-samples/">LARIAC Products and Samples</a></li><li class="page_item page-item-4804 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/">LARIAC Archives</a><ul class='children'><li class="page_item page-item-3086 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/">LARIAC1 Archive</a><ul class='children'><li class="page_item page-item-3098"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lariac1-project-information/">LARIAC1 Project Information</a></li><li class="page_item page-item-3092"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lariac1-downloads/">LARIAC1 Downloads</a></li><li class="page_item page-item-3103"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lar-iac1-licensing-information/">LARIAC1 Licensing Information</a></li><li class="page_item page-item-3090"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lar-iac1-briefingmeeting-schedule/">LARIAC1 Briefing/Meeting Schedule</a></li><li class="page_item page-item-3094"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lariac1-error-reporting/">LARIAC1 Error Reporting</a></li><li class="page_item page-item-3100"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lariac1-pictometry-training-related/">LARIAC1 Pictometry Training</a></li><li class="page_item page-item-3096"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac1-archive/lariac1-vendors/">LARIAC1 Vendors</a></li></ul></li><li class="page_item page-item-3088 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/">LARIAC2 Archive</a><ul class='children'><li class="page_item page-item-3141"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-building-outlines/">LARIAC2 Building Outlines</a></li><li class="page_item page-item-3133"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-downloads/">LARIAC2 Downloads</a></li><li class="page_item page-item-3159"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-participant-list/">LARIAC2 Participant List</a></li><li class="page_item page-item-3132"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-licensing-information/">LARIAC2 Licensing Information</a></li><li class="page_item page-item-3131"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-briefingmeeting-schedule/">LARIAC2 Briefing/Meeting Schedule</a></li><li class="page_item page-item-3130"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-error-reporting/">LARIAC2 Error Reporting</a></li><li class="page_item page-item-3129"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-pictometry-software-training/">LARIAC2 Pictometry Software &#038; Training</a></li><li class="page_item page-item-3128"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac2-archive/lar-iac2-vendors/">LARIAC2 Vendors</a></li></ul></li><li class="page_item page-item-3245 page_item_has_children"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac3-archive/">LARIAC3 Archive</a><ul class='children'><li class="page_item page-item-3247"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac3-archive/lariac3-downloads/">LARIAC3 Downloads</a></li><li class="page_item page-item-4222"><a href="http://egis3.lacounty.gov/dataportal/lariac/lariac-archives/lariac3-archive/lariac3-licensing-information/">LARIAC3 Licensing Information</a></li></ul></li></ul></li></ul></li><li class="page_item page-item-4964"><a href="http://egis3.lacounty.gov/dataportal/gis-data-viewers/">GIS Data Viewers</a></li><li class="page_item page-item-4562"><a href="http://egis3.lacounty.gov/dataportal/interactive-map/">Interactive Map</a></li><li class="page_item page-item-3214"><a href="http://egis3.lacounty.gov/dataportal/subscribe-unsubscribe/">Subscribe/Unsubscribe</a></li><li class="page_item page-item-5519"><a href="http://egis3.lacounty.gov/dataportal/feedback/">Feedback</a></li></ul></div>
+			</nav>
+		</div>
+
+		<div id="search-container" class="search-box-wrapper hide">
+			<div class="search-box">
+				<form role="search" method="get" class="search-form" action="http://egis3.lacounty.gov/dataportal/">
+				<label>
+					<span class="screen-reader-text">Search for:</span>
+					<input type="search" class="search-field" placeholder="Search &hellip;" value="" name="s" title="Search for:" />
+				</label>
+				<input type="submit" class="search-submit" value="Search" />
+			</form>			</div>
+		</div>
+	</header><!-- #masthead -->
+
+	<div id="main" class="site-main">
+
+	<div id="primary" class="content-area">
+		<div id="content" class="site-content" role="main">
+			
+<article id="post-2912" class="post-2912 post type-post status-publish format-standard hentry category-fire category-free category-infrastructure">
+	
+	<header class="entry-header">
+				<div class="entry-meta">
+			<span class="cat-links"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/fire/" rel="category tag">Fire</a>, <a href="http://egis3.lacounty.gov/dataportal/category/data-cost/free/" rel="category tag">Free</a>, <a href="http://egis3.lacounty.gov/dataportal/category/theme/infrastructure/" rel="category tag">Infrastructure</a></span>
+		</div>
+		<h1 class="entry-title">Los Angeles County Fire Hydrant Layer</h1>
+		<div class="entry-meta">
+			<span class="entry-date"><a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/" rel="bookmark"><time class="entry-date" datetime="2012-05-23T05:20:33+00:00">May 23, 2012</time></a></span> <span class="byline"><span class="author vcard"><a class="url fn n" href="http://egis3.lacounty.gov/dataportal/author/timsmith66/" rel="author">timsmith66</a></span></span>			<span class="comments-link"><a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/#comments" title="Comment on Los Angeles County Fire Hydrant Layer">5 Comments</a></span>
+					</div><!-- .entry-meta -->
+	</header><!-- .entry-header -->
+
+		<div class="entry-content">
+		<p>102,700 hydrants within the County of Los Angeles Fire Department&#8217;s service territory.</p>
+<p>Download the zipped shape file: <a href="http://egis3.lacounty.gov/dataportal/wp-content/uploads/2012/05/hydrants_lacofire.zip" onclick="_gaq.push(['_trackEvent','download','http://egis3.lacounty.gov/dataportal/wp-content/uploads/2012/05/hydrants_lacofire.zip']);" >Los Angeles County Fire Hydrants</a></p>
+	</div><!-- .entry-content -->
+	
+	</article><!-- #post-## -->
+	<nav class="navigation post-navigation" role="navigation">
+		<h1 class="screen-reader-text">Post navigation</h1>
+		<div class="nav-links">
+			<a href="http://egis3.lacounty.gov/dataportal/2012/05/22/la-county-department-of-mental-health-providers/" rel="prev"><span class="meta-nav">Previous Post</span>LA County Department of Mental Health Providers</a><a href="http://egis3.lacounty.gov/dataportal/2012/05/23/marina-del-rey-lease-parcels-2/" rel="next"><span class="meta-nav">Next Post</span>Marina del Rey Lease Parcels</a>		</div><!-- .nav-links -->
+	</nav><!-- .navigation -->
+	
+<div id="comments" class="comments-area">
+
+	
+	<h2 class="comments-title">
+		5 thoughts on &ldquo;Los Angeles County Fire Hydrant Layer&rdquo;	</h2>
+
+	
+	<ol class="comment-list">
+				<li id="comment-446" class="comment byuser comment-author-satish even thread-even depth-1">
+			<article id="div-comment-446" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='http://1.gravatar.com/avatar/fe4c525c103651fd1707e1f25615ede7?s=34&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D34&amp;r=G' class='avatar avatar-34 photo' height='34' width='34' />						<b class="fn">Satish</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/#comment-446">
+							<time datetime="2014-03-04T11:16:17+00:00">
+								March 4, 2014 at 11:16 am							</time>
+						</a>
+											</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Tim,</p>
+<p>Thanks a lot for the data.</p>
+<p>My question is, I do see hydrants serving in our service area are coded with &#8216;COUNTY&#8217;. Can you please let me know why its like that?</p>
+<p>Do you differentiate only based on County &amp; Private?</p>
+<p>Thanks,<br />
+Satish</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply">
+									</div><!-- .reply -->
+			</article><!-- .comment-body -->
+</li><!-- #comment-## -->
+		<li id="comment-235" class="comment byuser comment-author-ed_lacofd odd alt thread-odd thread-alt depth-1">
+			<article id="div-comment-235" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='http://1.gravatar.com/avatar/91c0419a0391a50ae75af8ffcb3d9b95?s=34&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D34&amp;r=G' class='avatar avatar-34 photo' height='34' width='34' />						<b class="fn">ED_LACOFD</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/#comment-235">
+							<time datetime="2012-11-02T13:09:01+00:00">
+								November 2, 2012 at 1:09 pm							</time>
+						</a>
+											</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>The GIS Portal, GIS Data Disclaimer for the hydrant data describes the fields and there significance. However, the &#8220;test date&#8221; field is indicative of when the hydrant was last tested. The &#8220;install date&#8221; is when the hydrant was physically installed at the street sidewalk.</p>
+<p>The angle field is used to rotate the various hydrant symbols for display purposes.</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply">
+									</div><!-- .reply -->
+			</article><!-- .comment-body -->
+</li><!-- #comment-## -->
+		<li id="comment-234" class="comment byuser comment-author-seanmaday even thread-even depth-1">
+			<article id="div-comment-234" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='http://0.gravatar.com/avatar/e9d1a3c9da451dd5a1e50d739b8d4ef2?s=34&amp;d=http%3A%2F%2F0.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D34&amp;r=G' class='avatar avatar-34 photo' height='34' width='34' />						<b class="fn">seanmaday</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/#comment-234">
+							<time datetime="2012-11-02T10:48:19+00:00">
+								November 2, 2012 at 10:48 am							</time>
+						</a>
+											</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>This is great data Tim, thanks!</p>
+<p>Two questions:<br />
+1. What is the significance of the test and installation dates? I am seeing lots of entries from the years 1899 and 1970. Do those values have any meaning?<br />
+2. Is the angle attribute indicative of the hydrants position relative to the street?</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply">
+									</div><!-- .reply -->
+			</article><!-- .comment-body -->
+</li><!-- #comment-## -->
+		<li id="comment-87" class="comment byuser comment-author-timsmith66 bypostauthor odd alt thread-odd thread-alt depth-1">
+			<article id="div-comment-87" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='http://1.gravatar.com/avatar/50edc9000a6d989268f52e4d86d4f638?s=34&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D34&amp;r=G' class='avatar avatar-34 photo' height='34' width='34' />						<b class="fn">timsmith66</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/#comment-87">
+							<time datetime="2012-05-24T06:17:45+00:00">
+								May 24, 2012 at 6:17 am							</time>
+						</a>
+											</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Hi </p>
+<p>You can download the hydrants now. Sorry about that.</p>
+<p>Tim Smith</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply">
+									</div><!-- .reply -->
+			</article><!-- .comment-body -->
+</li><!-- #comment-## -->
+		<li id="comment-86" class="comment byuser comment-author-ssgsquint even thread-even depth-1">
+			<article id="div-comment-86" class="comment-body">
+				<footer class="comment-meta">
+					<div class="comment-author vcard">
+						<img alt='' src='http://1.gravatar.com/avatar/15f9fc6fefdd6efc8f8f16b1a7e5fe9a?s=34&amp;d=http%3A%2F%2F1.gravatar.com%2Favatar%2Fad516503a11cd5ca435acc9bb6523536%3Fs%3D34&amp;r=G' class='avatar avatar-34 photo' height='34' width='34' />						<b class="fn">ssgsquint</b> <span class="says">says:</span>					</div><!-- .comment-author -->
+
+					<div class="comment-metadata">
+						<a href="http://egis3.lacounty.gov/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/comment-page-1/#comment-86">
+							<time datetime="2012-05-23T08:49:19+00:00">
+								May 23, 2012 at 8:49 am							</time>
+						</a>
+											</div><!-- .comment-metadata -->
+
+									</footer><!-- .comment-meta -->
+
+				<div class="comment-content">
+					<p>Where&#8217;s the data? (o:</p>
+				</div><!-- .comment-content -->
+
+				<div class="reply">
+									</div><!-- .reply -->
+			</article><!-- .comment-body -->
+</li><!-- #comment-## -->
+	</ol><!-- .comment-list -->
+
+	
+	
+	
+						<span style="position:absolute;left:-100px;width:0;visibility:hidden;display:none;">
+		<a style="visibility:hidden;" href="http://egis3.lacounty.gov/dataportal?commentid=38c9602b2f" rel="nofollow">Add Comment</a>
+		<a style="visibility:hidden;" href="http://egis3.lacounty.gov/dataportal?loginid=38c9602b2f" rel="nofollow">Register</a>
+		</span>	<div style="visibility:hidden;display:none;">
+	<br/>
+	<br/>
+	<br/>
+	<form action="http://egis3.lacounty.gov/dataportal/wp-comments-post.php" method="post" id="commentform1" style="visibility:hidden;display:none;">
+	<p><input name="author" id="author" value="" size="22"  aria-required="true" type="text">
+	<label for="author"><small>Name (required)</small></label></p>
+
+	<p><input name="email" id="email" value="" size="22"  aria-required="true" type="text">
+	<label for="email"><small>Mail (will not be published) (required)</small></label></p>
+
+	<p><input name="url" id="url" value="" size="22" type="text">
+	<label for="url"><small>Website</small></label></p>
+	<p><textarea name="comment" id="comment" cols="58" rows="10" ></textarea></p>
+
+	<p><!-- 
+	<input name="submit" id="submit" value="Submit Comment" type="submit"> 
+	-->
+	<input name="comment_post_ID" value="2912" id="comment_post_ID" type="hidden">
+	<input name="comment_parent" id="comment_parent" value="0" type="hidden">
+	</p>
+
+	<p style="display: none;"><input id="akismet_comment_nonce" name="akismet_comment_nonce" value="9622c80fe5" type="hidden"></p>
+	</form>
+	</div>
+				<div id="respond" class="comment-respond">
+				<h3 id="reply-title" class="comment-reply-title">Leave a Reply <small><a rel="nofollow" id="cancel-comment-reply-link" href="/dataportal/2012/05/23/los-angeles-county-fire-hydrant-layer/#respond" style="display:none;">Cancel reply</a></small></h3>
+									<p class="must-log-in">You must be <a href="http://egis3.lacounty.gov/dataportal/wp-login.php?redirect_to=http%3A%2F%2Fegis3.lacounty.gov%2Fdataportal%2F2012%2F05%2F23%2Flos-angeles-county-fire-hydrant-layer%2F">logged in</a> to post a comment.</p>												</div><!-- #respond -->
+			
+</div><!-- #comments -->
+		</div><!-- #content -->
+	</div><!-- #primary -->
+
+<div id="secondary">
+		<h2 class="site-description">GIS Data for LA County</h2>
+	
+	
+		<div id="primary-sidebar" class="primary-sidebar widget-area" role="complementary">
+		<aside id="loginwithajaxwidget-4" class="widget widget_loginwithajaxwidget"><h1 class="widget-title"><span class="lwa-title">Log In</span></h1>	<div class="lwa lwa-default">        <form class="lwa-form" action="http://egis3.lacounty.gov/dataportal/wp-login.php" method="post">
+        	<div>
+        	<span class="lwa-status"></span>
+            <table>
+                <tr class="lwa-username">
+                    <td class="lwa-username-label">
+                        <label>Username</label>
+                    </td>
+                    <td class="lwa-username-input">
+                        <input type="text" name="log" />
+                    </td>
+                </tr>
+                <tr class="lwa-password">
+                    <td class="lwa-password-label">
+                        <label>Password</label>
+                    </td>
+                    <td class="lwa-password-input">
+                        <input type="password" name="pwd" />
+                    </td>
+                </tr>
+                <tr><td colspan="2"></td></tr>
+                <tr class="lwa-submit">
+                    <td class="lwa-submit-button">
+                        <input type="submit" name="wp-submit" id="lwa_wp-submit" value="Log In" tabindex="100" />
+                        <input type="hidden" name="lwa_profile_link" value="1" />
+                        <input type="hidden" name="login-with-ajax" value="login" />
+						                    </td>
+                    <td class="lwa-submit-links">
+                        <input name="rememberme" type="checkbox" class="lwa-rememberme" value="forever" /> <label>Remember Me</label>
+                        <br />
+												<a class="lwa-links-remember" href="http://egis3.lacounty.gov/dataportal/wp-login.php?action=lostpassword" title="Password Lost and Found">Lost your password?</a>
+						                        						<br />
+						<a href="http://egis3.lacounty.gov/dataportal/wp-login.php?action=register" class="lwa-links-register lwa-links-modal">Register</a>
+                                            </td>
+                </tr>
+            </table>
+            </div>
+        </form>
+                <form class="lwa-remember" action="http://egis3.lacounty.gov/dataportal/wp-login.php?action=lostpassword" method="post" style="display:none;">
+        	<div>
+        	<span class="lwa-status"></span>
+            <table>
+                <tr>
+                    <td>
+                        <strong>Forgotten Password</strong>         
+                    </td>
+                </tr>
+                <tr>
+                    <td class="lwa-remember-email">  
+                                                <input type="text" name="user_login" class="lwa-user-remember" value="Enter username or email" onfocus="if(this.value == 'Enter username or email'){this.value = '';}" onblur="if(this.value == ''){this.value = 'Enter username or email'}" />
+                                            </td>
+                </tr>
+                <tr>
+                    <td class="lwa-remember-buttons">
+                        <input type="submit" value="Get New Password" class="lwa-button-remember" />
+                        <a href="#" class="lwa-links-remember-cancel">Cancel</a>
+                        <input type="hidden" name="login-with-ajax" value="remember" />
+                    </td>
+                </tr>
+            </table>
+            </div>
+        </form>
+        				<div class="lwa-register lwa-register-default lwa-modal" style="display:none;">
+			<h4>Register For This Site</h4>
+			<p><em class="lwa-register-tip">A password will be e-mailed to you.</em></p>
+			<form class="lwa-register-form" action="http://egis3.lacounty.gov/dataportal/wp-login.php?action=register" method="post">
+				<div>
+				<span class="lwa-status"></span>
+				<p class="lwa-username">
+					<label>Username<br />
+					<input type="text" name="user_login" id="user_login" class="input" size="20" tabindex="10" /></label>
+				</p>
+				<p class="lwa-email">
+					<label>E-mail<br />
+					<input type="text" name="user_email" id="user_email" class="input" size="25" tabindex="20" /></label>
+				</p>
+				<p>
+<center>
+By registering with this blog you are also agreeing to receive email notifications for new posts but you can unsubscribe at anytime.<br />
+</center></p>
+            <script type='text/javascript'>
+            var RecaptchaOptions = { theme : 'red', lang : 'en' , tabindex : 30 };
+            </script><script type="text/javascript" src="http://www.google.com/recaptcha/api/challenge?k=6LcVkecSAAAAAF_IWMj_xF7zKVr-bIIRp9aUY_6l"></script>
+
+	<noscript>
+  		<iframe src="http://www.google.com/recaptcha/api/noscript?k=6LcVkecSAAAAAF_IWMj_xF7zKVr-bIIRp9aUY_6l" height="300" width="500" frameborder="0"></iframe><br/>
+  		<textarea name="recaptcha_challenge_field" rows="3" cols="40"></textarea>
+  		<input type="hidden" name="recaptcha_response_field" value="manual_challenge"/>
+	</noscript>								<p class="submit">
+					<input type="submit" name="wp-submit" id="wp-submit" class="button-primary" value="Register" tabindex="100" />
+				</p>
+		        <input type="hidden" name="login-with-ajax" value="register" />
+		        </div>
+			</form>
+		</div>
+			</div></aside><aside id="categories-2" class="widget widget_categories"><h1 class="widget-title">Categories</h1>		<ul>
+	<li class="cat-item cat-item-310"><a href="http://egis3.lacounty.gov/dataportal/category/gis_applications/" >GIS Applications</a> (11)
+</li>
+	<li class="cat-item cat-item-23"><a href="http://egis3.lacounty.gov/dataportal/category/theme/" title="Data Theme">Data Theme</a> (188)
+<ul class='children'>
+	<li class="cat-item cat-item-3"><a href="http://egis3.lacounty.gov/dataportal/category/theme/addresssing/" title="Address related information (point addresses, street addresses)">Addressing</a> (9)
+</li>
+	<li class="cat-item cat-item-5"><a href="http://egis3.lacounty.gov/dataportal/category/theme/boundaries_admin/" title="Administrative and Planning Boundaries">Administrative Boundaries</a> (44)
+</li>
+	<li class="cat-item cat-item-4"><a href="http://egis3.lacounty.gov/dataportal/category/theme/basemaps_grids/" title="Map grids (Assessor, USGS Topographic quad, etc)">Basemaps and Grids</a> (12)
+</li>
+	<li class="cat-item cat-item-7"><a href="http://egis3.lacounty.gov/dataportal/category/theme/cadastral/" title="Parcel and Land Base related data">Cadastral</a> (13)
+</li>
+	<li class="cat-item cat-item-8"><a href="http://egis3.lacounty.gov/dataportal/category/theme/demographic/" title="Societal, Cultural, and Demographic Information (Census data, businesses)">Demographic</a> (8)
+</li>
+	<li class="cat-item cat-item-9"><a href="http://egis3.lacounty.gov/dataportal/category/theme/elevation/" title="Elevation data (DEM, DSM)">Elevation</a> (11)
+</li>
+	<li class="cat-item cat-item-10"><a href="http://egis3.lacounty.gov/dataportal/category/theme/environmental/" title="Environmental Monitoring and Modeling data">Environmental</a> (17)
+</li>
+	<li class="cat-item cat-item-11"><a href="http://egis3.lacounty.gov/dataportal/category/theme/hazards/" title="Hazard data (faults, inundation areas, etc)">Hazards</a> (6)
+</li>
+	<li class="cat-item cat-item-12"><a href="http://egis3.lacounty.gov/dataportal/category/theme/hydro/" title="Water resources (lakes, streams)">Hydro</a> (14)
+</li>
+	<li class="cat-item cat-item-13"><a href="http://egis3.lacounty.gov/dataportal/category/theme/imagery/" title="Aerial imagery and related products">Imagery</a> (14)
+</li>
+	<li class="cat-item cat-item-14"><a href="http://egis3.lacounty.gov/dataportal/category/theme/infrastructure/" title="Facilities, buildings, and structures">Infrastructure</a> (17)
+</li>
+	<li class="cat-item cat-item-6"><a href="http://egis3.lacounty.gov/dataportal/category/theme/boundaries_political/" title="Boundaries of political jurisdictions (elected districts like congressional, senate, etc)">Political Boundaries</a> (21)
+</li>
+	<li class="cat-item cat-item-15"><a href="http://egis3.lacounty.gov/dataportal/category/theme/services/" title="Service and provider locations (hospitals, libraries, etc)">Services</a> (10)
+</li>
+	<li class="cat-item cat-item-16"><a href="http://egis3.lacounty.gov/dataportal/category/theme/society/" title="Client data">Society</a> (5)
+</li>
+	<li class="cat-item cat-item-17"><a href="http://egis3.lacounty.gov/dataportal/category/theme/transportation/" title="Transportation Networks (Roads, rail, trails)">Transportation</a> (26)
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-24"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/" title="Source of the Data">Data Source</a> (199)
+<ul class='children'>
+	<li class="cat-item cat-item-27"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/assessor/" >Assessor</a> (3)
+</li>
+	<li class="cat-item cat-item-44"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/beaches/" >Beaches and Harbors</a> (3)
+</li>
+	<li class="cat-item cat-item-245"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/chief-executive-office/" >Chief Executive Office</a> (2)
+</li>
+	<li class="cat-item cat-item-65"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/chief-information-office/" >Chief Information Office</a> (13)
+</li>
+	<li class="cat-item cat-item-43"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/dcfs-data_source/" >Children and Family Services</a> (4)
+</li>
+	<li class="cat-item cat-item-211"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/city/" >City</a> (7)
+	<ul class='children'>
+	<li class="cat-item cat-item-212"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/city/city_of_el_segundo/" >City of El Segundo</a> (1)
+</li>
+	<li class="cat-item cat-item-224"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/city/city-of-los-angeles/" >City of Los Angeles</a> (4)
+</li>
+	<li class="cat-item cat-item-295"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/city/city-of-santa-monica/" >City of Santa Monica</a> (1)
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-213"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/" >Federal</a> (20)
+	<ul class='children'>
+	<li class="cat-item cat-item-221"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/census-federal/" >Census</a> (6)
+</li>
+	<li class="cat-item cat-item-246"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/fcc/" >FCC</a> (1)
+</li>
+	<li class="cat-item cat-item-241"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/noaa/" >NOAA</a> (4)
+</li>
+	<li class="cat-item cat-item-214"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/nrel/" >NREL</a> (1)
+</li>
+	<li class="cat-item cat-item-225"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/federal/us-geological-survey/" >US Geological Survey</a> (8)
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-207"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/fire/" title="Fire">Fire</a> (8)
+	<ul class='children'>
+	<li class="cat-item cat-item-248"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/fire/emergency-response/" >Emergency Response</a> (1)
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-323"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/department-of-health-services/" >Health Services</a> (3)
+</li>
+	<li class="cat-item cat-item-32"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/internal-services-department/" >Internal Services Department</a> (11)
+</li>
+	<li class="cat-item cat-item-47"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/lar-iac/" >LAR-IAC</a> (25)
+</li>
+	<li class="cat-item cat-item-31"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/library/" >Library</a> (2)
+</li>
+	<li class="cat-item cat-item-30"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/mental-health/" >Mental Health</a> (2)
+</li>
+	<li class="cat-item cat-item-209"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/metro/" >Metro</a> (1)
+</li>
+	<li class="cat-item cat-item-418"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/orange-county/" >Orange County</a> (1)
+</li>
+	<li class="cat-item cat-item-126"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/other/" >Other</a> (4)
+</li>
+	<li class="cat-item cat-item-39"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/parks-and-recreation/" >Parks and Recreation</a> (3)
+</li>
+	<li class="cat-item cat-item-29"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/public-health/" >Public Health</a> (4)
+</li>
+	<li class="cat-item cat-item-25"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/public_works/" >Public Works</a> (48)
+</li>
+	<li class="cat-item cat-item-28"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/drp/" >Regional Planning</a> (35)
+</li>
+	<li class="cat-item cat-item-26"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/rrcc/" >Registrar/Recorder</a> (9)
+</li>
+	<li class="cat-item cat-item-220"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/scag/" title="SCAG (Southern California Association of Governments)">SCAG</a> (2)
+</li>
+	<li class="cat-item cat-item-125"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/sheriff/" title="Data created by the Sheriff&#039;s Department">Sheriff</a> (4)
+</li>
+	<li class="cat-item cat-item-243"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/state-of-california/" >State of California</a> (12)
+	<ul class='children'>
+	<li class="cat-item cat-item-244"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/state-of-california/caltrans/" >CalTrans</a> (3)
+</li>
+	<li class="cat-item cat-item-312"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/state-of-california/department-of-conservation/" >Department of Conservation</a> (2)
+</li>
+	</ul>
+</li>
+	<li class="cat-item cat-item-53"><a href="http://egis3.lacounty.gov/dataportal/category/data_source/thomas-brothers/" >Thomas Brothers</a> (7)
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-33"><a href="http://egis3.lacounty.gov/dataportal/category/data-cost/" title="Cost of the Data">Data Cost</a> (173)
+<ul class='children'>
+	<li class="cat-item cat-item-34"><a href="http://egis3.lacounty.gov/dataportal/category/data-cost/free/" >Free</a> (145)
+</li>
+	<li class="cat-item cat-item-36"><a href="http://egis3.lacounty.gov/dataportal/category/data-cost/licensed/" >Licensed</a> (29)
+</li>
+	<li class="cat-item cat-item-35"><a href="http://egis3.lacounty.gov/dataportal/category/data-cost/not-free/" >Not Free</a> (3)
+</li>
+</ul>
+</li>
+	<li class="cat-item cat-item-1"><a href="http://egis3.lacounty.gov/dataportal/category/uncategorized/" >Uncategorized</a> (1)
+</li>
+	<li class="cat-item cat-item-307"><a href="http://egis3.lacounty.gov/dataportal/category/reference/" >Reference</a> (3)
+</li>
+	<li class="cat-item cat-item-350"><a href="http://egis3.lacounty.gov/dataportal/category/announcements/" >Announcements</a> (5)
+</li>
+		</ul>
+</aside>	</div><!-- #primary-sidebar -->
+	</div><!-- #secondary -->
+
+		</div><!-- #main -->
+
+		<footer id="colophon" class="site-footer" role="contentinfo">
+
+			
+			<div class="site-info">
+								<a href="http://wordpress.org/">Proudly powered by WordPress</a>
+			</div><!-- .site-info -->
+		</footer><!-- #colophon -->
+	</div><!-- #page -->
+
+	<span id="bruteprotect_uptime_check_string" style="display:none;">7ads6x98y</span>	<div style="display:none">
+	<div class="grofile-hash-map-fe4c525c103651fd1707e1f25615ede7">
+	</div>
+	<div class="grofile-hash-map-91c0419a0391a50ae75af8ffcb3d9b95">
+	</div>
+	<div class="grofile-hash-map-e9d1a3c9da451dd5a1e50d739b8d4ef2">
+	</div>
+	<div class="grofile-hash-map-50edc9000a6d989268f52e4d86d4f638">
+	</div>
+	<div class="grofile-hash-map-15f9fc6fefdd6efc8f8f16b1a7e5fe9a">
+	</div>
+	</div>
+<script type='text/javascript' src='http://s0.wp.com/wp-content/js/devicepx-jetpack.js?ver=201444'></script>
+<script type='text/javascript' src='http://s.gravatar.com/js/gprofiles.js?ver=2014Octaa'></script>
+<script type='text/javascript'>
+/* <![CDATA[ */
+var WPGroHo = {"my_hash":""};
+/* ]]> */
+</script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/plugins/jetpack/modules/wpgroho.js?ver=4.0'></script>
+<script type='text/javascript' src='http://egis3.lacounty.gov/dataportal/wp-content/themes/twentyfourteen/js/functions.js?ver=20140616'></script>
+
+	<script src="http://stats.wp.com/e-201444.js" type="text/javascript"></script>
+	<script type="text/javascript">
+	st_go({v:'ext',j:'1:3.2',blog:'10166086',post:'2912',tz:'-7'});
+	var load_cmc = function(){linktracker_init(10166086,2912,2);};
+	if ( typeof addLoadEvent != 'undefined' ) addLoadEvent(load_cmc);
+	else load_cmc();
+	</script></body>
+</html>
