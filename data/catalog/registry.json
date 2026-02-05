@@ -1,6 +1,183 @@
 [
- {"slug": "santa_monica", "agency": "City of Santa Monica Water Resources", "role": "hydrants",
-  "layer_url": "https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0"},
- {"slug": "lacofd_countywide", "agency": "Los Angeles County Fire Department", "role": "hydrants",
-  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/LACoFD_Fire_Hydrants/FeatureServer/0", "chunk": 1000}
+ {
+  "slug": "santa_monica",
+  "agency": "City of Santa Monica Water Resources",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "smgov_agoladmin",
+  "item_title": "Water Network Public",
+  "layer_url": "https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Water_Network_Public/FeatureServer/0",
+  "hub_csv_url": "https://hub.arcgis.com/api/v3/datasets/82019870697a47a291495959e3762385_0/downloads/data?format=csv&spatialRefId=4326&where=1%3D1"
+ },
+ {
+  "slug": "pasadena_whydrant",
+  "agency": "City of Pasadena (Pasadena Water & Power)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "omo@cityofpasadena.net_pasgis",
+  "item_title": "WHydrant",
+  "layer_url": "https://services2.arcgis.com/zNjnZafDYCAJAbN0/arcgis/rest/services/WHydrant/FeatureServer/0"
+ },
+ {
+  "slug": "pasadena_firegis",
+  "agency": "City of Pasadena (fire GIS copy)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "CityOfPasadenaCAGIS",
+  "item_title": "FireGIS",
+  "layer_url": "https://services2.arcgis.com/zNjnZafDYCAJAbN0/arcgis/rest/services/FireGIS/FeatureServer/0"
+ },
+ {
+  "slug": "lacdpw_sma_hydrants",
+  "agency": "LA County Public Works (hydrant 1-mile buffers, SMA)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "cchen@dpw.lacounty.gov_lacounty",
+  "item_title": "SMAwHydrant_1mile_Buffer",
+  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/SMAwHydrant_1mile_Buffer/FeatureServer/0",
+  "max_offset": 0.0005
+ },
+ {
+  "slug": "lacdpw_water_hydrant_public",
+  "agency": "LA County Public Works (Water Fire Hydrant public view)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "RyThomas@dpw.lacounty.gov_lacounty",
+  "item_title": "Water Fire Hydrant (Public View)",
+  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/Water_Fire_Hydrant_(Public_View)/FeatureServer/0",
+  "chunk": 1000
+ },
+ {
+  "slug": "monrovia",
+  "agency": "City of Monrovia",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "lvaldez@ci.monrovia.ca.us",
+  "item_title": "Hydrants (HydrantMap_WFL)",
+  "layer_url": "https://services3.arcgis.com/FWAF6BxrbupAgJHr/arcgis/rest/services/HydrantMap_WFL/FeatureServer/0"
+ },
+ {
+  "slug": "west_covina_mark43",
+  "agency": "West Covina hydrants as re-hosted by a dispatch vendor account (mark43)",
+  "role": "hydrants",
+  "official": false,
+  "publisher_account": "elise.austin_mark43",
+  "item_title": "WestCovina_121323_WFL1",
+  "layer_url": "https://services7.arcgis.com/uFAr0LUPy14bDaLg/arcgis/rest/services/WestCovina_121323_WFL1/FeatureServer/1"
+ },
+ {
+  "slug": "malibu_wesesa",
+  "agency": "Malibu hydrants as hosted by a consultant account (WesESA)",
+  "role": "hydrants",
+  "official": false,
+  "publisher_account": "WesESA",
+  "item_title": "Malibu1",
+  "layer_url": "https://services1.arcgis.com/qDIoVrQGSaQYXp0A/arcgis/rest/services/Malibu1/FeatureServer/2"
+ },
+ {
+  "slug": "sgvwc_fuscoe",
+  "agency": "San Gabriel Valley Water Co. hydrants as hosted by a consultant account (Fuscoe)",
+  "role": "hydrants",
+  "official": false,
+  "publisher_account": "Fuscoe",
+  "item_title": "SGVWC_Hydrant",
+  "layer_url": "https://services8.arcgis.com/JYEuYWL4JLVIfwDU/arcgis/rest/services/SGVWC_Hydrant/FeatureServer/0"
+ },
+ {
+  "slug": "suburban_water",
+  "agency": "Suburban Water Systems (account lcacoa8813)",
+  "role": "hydrants",
+  "official": false,
+  "publisher_account": "lcacoa8813",
+  "item_title": "Suburban Water",
+  "layer_url": "https://services7.arcgis.com/LpwpAXCmAO9jp13P/arcgis/rest/services/Suburban_Water/FeatureServer/14"
+ },
+ {
+  "slug": "accela_2024",
+  "agency": "Unidentified LA-area utility (account jdaoucla, 'Accela 2024')",
+  "role": "hydrants",
+  "official": false,
+  "publisher_account": "jdaoucla",
+  "item_title": "Accela 2024",
+  "layer_url": "https://services7.arcgis.com/sTRQ5TEmXeCcMPHO/arcgis/rest/services/Accela_2024/FeatureServer/3"
+ },
+ {
+  "slug": "glendale_verdugo",
+  "agency": "Verdugo fire agencies hydrant inspections (Glendale GIS account)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "OBarrera_glendalegeo",
+  "item_title": "Verdugo Wall Map_WFL1",
+  "layer_url": "https://services2.arcgis.com/9koNgJGJVNJ5IWdw/arcgis/rest/services/Verdugo_Wall_Map_WFL1/FeatureServer/0",
+  "chunk": 1000
+ },
+ {
+  "slug": "alhambra",
+  "agency": "City of Alhambra Public Works",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "EngineeringTech",
+  "item_title": "Alhambra_PublicWorks Public view",
+  "layer_url": "https://services6.arcgis.com/GZCJsJngT6kRZkzb/arcgis/rest/services/Alhambra_PublicWorks_Public_view/FeatureServer/4"
+ },
+ {
+  "slug": "smgov_hydrants_app",
+  "agency": "Hydrant inspection app layer (Santa Monica org account)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "smgov_agoladmin",
+  "item_title": "Hydrants",
+  "layer_url": "https://services1.arcgis.com/ntb1ZybmOdA9GyKm/arcgis/rest/services/Hydrants/FeatureServer/1",
+  "chunk": 1000
+ },
+ {
+  "slug": "lacofd_countywide",
+  "agency": "Los Angeles County Fire Department",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "LA County org",
+  "item_title": "LACoFD_Fire_Hydrants",
+  "layer_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/LACoFD_Fire_Hydrants/FeatureServer/0",
+  "chunk": 1000
+ },
+ {
+  "slug": "ladwp_lahub",
+  "agency": "City of Los Angeles (LADWP hydrants via LA GeoHub)",
+  "role": "hydrants",
+  "official": true,
+  "publisher_account": "lahub_admin",
+  "item_title": "Fire Hydrants (DWP)",
+  "layer_url": "https://maps.lacity.org/lahub/rest/services/Fire_Department/MapServer/0",
+  "chunk": 1000
+ },
+ {
+  "slug": "bnd_cities",
+  "agency": "LA County city boundaries",
+  "role": "boundary",
+  "service_url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/arcgis/rest/services/City_Boundaries_as_of_083122/FeatureServer",
+  "layer_match": "",
+  "max_offset": 0.0003
+ },
+ {
+  "slug": "bnd_cities_dpw",
+  "agency": "LA County DPW jurisdiction locator (backup)",
+  "role": "boundary",
+  "layer_url": "https://dpw.gis.lacounty.gov/dpw/rest/services/PW_Jurisdiction_Locator/MapServer/0",
+  "max_offset": 0.0003
+ },
+ {
+  "slug": "bnd_water_systems",
+  "agency": "CA State Water Board drinking water system service areas (LA bbox)",
+  "role": "boundary",
+  "service_url": "https://gispublic.waterboards.ca.gov/portalserver/rest/services/Drinking_Water/California_Drinking_Water_System_Area_Boundaries/FeatureServer",
+  "layer_match": "",
+  "extra": {
+   "geometry": "-118.95,33.70,-117.65,34.82",
+   "geometryType": "esriGeometryEnvelope",
+   "inSR": "4326",
+   "spatialRel": "esriSpatialRelIntersects"
+  },
+  "max_offset": 0.0003,
+  "chunk": 200
+ }
 ]

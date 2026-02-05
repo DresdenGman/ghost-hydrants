@@ -7,7 +7,7 @@ layer.json (service metadata) and appends to data/raw/MANIFEST.json.
 """
 import datetime as dt, json, os, sys, urllib.parse
 sys.path.insert(0, os.path.dirname(__file__))
-from arcgis import fetch_all_features, write_gz_json, sha256_file, get_bytes
+from arcgis import fetch_all_features, write_gz_json, sha256_file, get_bytes, resolve_layer
 
 
 def main(reg_path, out_dir, only=None):
@@ -17,19 +17,22 @@ def main(reg_path, out_dir, only=None):
     for e in reg:
         if only and e["slug"] not in only:
             continue
-        slug, url = e["slug"], e["layer_url"].rstrip("/")
+        slug = e["slug"]
         d = os.path.join(out_dir, slug)
         os.makedirs(d, exist_ok=True)
-        print("fetch", slug, url, flush=True)
         try:
-            meta, oid_field, oids, feats = fetch_all_features(url, chunk=e.get("chunk", 500), where=e.get("where", "1=1"), max_offset=e.get("max_offset"))
+            url = e.get("layer_url") or resolve_layer(e["service_url"], e.get("layer_match", ""))
+            url = url.rstrip("/")
+            print("fetch", slug, url, flush=True)
+            meta, oid_field, oids, feats = fetch_all_features(url, chunk=e.get("chunk", 500), where=e.get("where", "1=1"),
+                                                              max_offset=e.get("max_offset"), extra=e.get("extra"))
         except Exception as ex:  # noqa: BLE001
-            print("  FAILED", ex); manifest[slug] = {"layer_url": url, "error": str(ex)[:500]}; continue
+            print("  FAILED", ex); manifest[slug] = {"layer_url": e.get("layer_url") or e.get("service_url"), "error": str(ex)[:500]}; continue
         with open(os.path.join(d, "layer.json"), "w") as f:
             json.dump(meta, f, indent=1, sort_keys=True)
         raw_sha = write_gz_json(os.path.join(d, "features.json.gz"),
                                 {"layer_url": url, "objectIdField": oid_field, "features": feats})
-        rec = {"layer_url": url, "where": e.get("where", "1=1"), "max_offset": e.get("max_offset"), "role": e.get("role"), "agency": e.get("agency"),
+        rec = {"layer_url": url, "where": e.get("where", "1=1"), "extra": e.get("extra"), "item_title": e.get("item_title"), "publisher_account": e.get("publisher_account"), "max_offset": e.get("max_offset"), "role": e.get("role"), "agency": e.get("agency"),
                "fetched_utc": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
                "n_object_ids": len(oids), "n_features": len(feats),
                "layer_last_edit_ms": (meta.get("editingInfo") or {}).get("lastEditDate"),
