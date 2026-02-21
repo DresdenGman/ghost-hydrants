@@ -1,0 +1,357 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "Cyclomedia Technologies, Inc.",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "Phase 1 Cyclomedia data extraction of Los Angeles County, CA, collected in 2025.",
+ "displayField": "ID",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "angle": 0,
+    "color": [
+     89,
+     142,
+     64,
+     255
+    ],
+    "outline": {
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "width": 0.7
+    },
+    "size": 4,
+    "style": "esriSMSCircle",
+    "type": "esriSMS",
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1720008366852,
+  "lastEditDate": 1720008374525,
+  "schemaLastEditDate": 1720008374525
+ },
+ "enableNullGeometry": false,
+ "enableZDefaults": true,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 26911,
+   "wkid": 26911
+  },
+  "xmax": 440563.5495096411,
+  "xmin": 321157.8956290354,
+  "ymax": 3854229.3182511595,
+  "ymin": 3733257.020392692
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "ID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "ID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Recorded At",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "Recorded_At",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__WATER_FI__F4B70D85ED461E40"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_3435.WATER_FIRE_HYDRANT_WATER_FIRE_HYDRANT_Shape_sidx"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "isUpdatableView": true,
+ "isView": true,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Water Fire Hydrant",
+ "objectIdField": "OBJECTID",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "3d0b6ca41b03470ca7061a68742eaa42",
+ "sourceSchemaChangesAllowed": true,
+ "spatialReference": {
+  "latestWkid": 26911,
+  "wkid": 26911
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": false,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPoint",
+   "name": "Water Fire Hydrant",
+   "prototype": {
+    "attributes": {
+     "Bonnet_Color": null,
+     "Corrosion_Level": null,
+     "ID": null,
+     "Leakage_Evidence": null,
+     "Obstruction_Status": null,
+     "Physical_Damage": null,
+     "Recorded_At": null,
+     "Street_Smart_URL": null,
+     "X": null,
+     "Y": null,
+     "Z": null
+    }
+   }
+  }
+ ],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID"
+ },
+ "useStandardizedQueries": true,
+ "viewSourceHasAttachments": false,
+ "zDefault": 0
+}

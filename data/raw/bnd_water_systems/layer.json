@@ -1,0 +1,727 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsOperator": false,
+   "supportsSearchOperator": true,
+   "supportsSqlExpressionInFullText": true
+  },
+  "fullTextSearchableFields": [],
+  "supportedCurveTypes": [
+   "esriGeometryCircularArc",
+   "esriGeometryEllipticArc",
+   "esriGeometryBezier3Curve"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": false,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": true,
+  "supportsReturningGeometryEnvelope": true,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTrueCurve": true
+ },
+ "allowGeometryUpdates": false,
+ "allowTrueCurvesUpdates": false,
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "bigIntegerRestrictedTo53Bits": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Extract",
+ "cimVersion": "3.5.0",
+ "copyrightText": "Division of Drinking Water, California Water Resources Control Board, Tracking California, Public Health Institute Water Boundary Tool",
+ "currentVersion": 11.5,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": true,
+  "timeZone": "Pacific Standard Time",
+  "timeZoneIANA": "America/Los_Angeles"
+ },
+ "datesInUnknownTimezone": false,
+ "defaultVisibility": true,
+ "description": "In order to provide an accurate data set of service area boundaries for California drinking water systems, the Division of Drinking Water of the California Water Resources Control Board (SWRCB DDW) has undertaken a project to vet and verify the data collected by the Tracking California's Water Boundary Tool (WBT).SWRCB DDW downloaded a copy of the current water system service areas loaded in the WBT as of June 27, 2019. Additional attribute fields indicating verification status, verification staff and system type were appended to the data set. SWRCB DDW staff are reviewing and validating the displayed boundaries of each service area as well as contacting the service providers regarding necessary corrections. The verification status of any particular service area may be found in the Verification Status field.The dataset is available for download from the California State Geoportal. For any questions regarding this dataset, please contact the Program Liaison Unit at DDW-PLU@waterboards.ca.gov",
+ "displayField": "VERIFIED_NAME",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "color": [
+     132,
+     0,
+     168,
+     116
+    ],
+    "outline": {
+     "color": [
+      132,
+      0,
+      168,
+      255
+     ],
+     "style": "esriSLSSolid",
+     "type": "esriSLS",
+     "width": 0.75
+    },
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 20
+ },
+ "editFieldsInfo": null,
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -20037700,
+   "falseY": -30241100,
+   "falseZ": -100000,
+   "latestWkid": 3857,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102100,
+   "xyTolerance": 0.001,
+   "xyUnits": 10000,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": -12709189.4314,
+  "xmin": -13838803.8362,
+  "ymax": 5160785.761,
+  "ymin": 3833645.3661
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "modelName": "OBJECTID_1",
+   "name": "OBJECTID_1",
+   "nullable": false,
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "SABL_PWSID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 10,
+   "modelName": "SABL_PWSID",
+   "name": "SABL_PWSID",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Boundary Type",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Jurisdictional",
+      "name": "Jurisdictional Area"
+     },
+     {
+      "code": "Water Service Area",
+      "name": "Water Service Area"
+     },
+     {
+      "code": "Wholesaler",
+      "name": "Wholesaler"
+     }
+    ],
+    "description": "",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "SvcArea_BoundType_2",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 50,
+   "modelName": "BOUNDARY_TYPE",
+   "name": "BOUNDARY_TYPE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Water System Number",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 24,
+   "modelName": "WATER_SYSTEM_NUMBER",
+   "name": "WATER_SYSTEM_NUMBER",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Water System Name",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "WATER_SYSTEM_NAME",
+   "name": "WATER_SYSTEM_NAME",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Created User",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "modelName": "CREATED_USER",
+   "name": "CREATED_USER",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Created Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "modelName": "CREATED_DATE",
+   "name": "CREATED_DATE",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Last Edited User",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "modelName": "LAST_EDITED_USER",
+   "name": "LAST_EDITED_USER",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Last Edited Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "modelName": "LAST_EDITED_DATE",
+   "name": "LAST_EDITED_DATE",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "modelName": "OBJECTID",
+   "name": "OBJECTID",
+   "nullable": true,
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "System Activity Status",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 2,
+   "modelName": "ACTIVITY_STATUS_CD",
+   "name": "ACTIVITY_STATUS_CD",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "System Activity Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "modelName": "ACTIVITY_DATE",
+   "name": "ACTIVITY_DATE",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Ownership Type Code",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 2,
+   "modelName": "OWNER_TYPE_CODE",
+   "name": "OWNER_TYPE_CODE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "County",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "COUNTY",
+   "name": "COUNTY",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Population",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "modelName": "POPULATION",
+   "name": "POPULATION",
+   "nullable": true,
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "Regulating Agency",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "REGULATING_AGENCY",
+   "name": "REGULATING_AGENCY",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Federal Classification",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 54,
+   "modelName": "FEDERAL_CLASSIFICATION",
+   "name": "FEDERAL_CLASSIFICATION",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "State Classification",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 54,
+   "modelName": "STATE_CLASSIFICATION",
+   "name": "STATE_CLASSIFICATION",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Address Line 1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "ADDR_LINE_ONE_TXT",
+   "name": "ADDR_LINE_ONE_TXT",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Address Line 2",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "ADDR_LINE_TWO_TXT",
+   "name": "ADDR_LINE_TWO_TXT",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "City",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "modelName": "ADDRESS_CITY_NAME",
+   "name": "ADDRESS_CITY_NAME",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "State",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 4,
+   "modelName": "ADDRESS_STATE_CODE",
+   "name": "ADDRESS_STATE_CODE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Zip Code",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 20,
+   "modelName": "ADDRESS_ZIP_CODE",
+   "name": "ADDRESS_ZIP_CODE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Service Connections",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "modelName": "SERVICE_CONNECTIONS",
+   "name": "SERVICE_CONNECTIONS",
+   "nullable": true,
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "GLOBALID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 38,
+   "modelName": "GLOBALID",
+   "name": "GLOBALID",
+   "nullable": false,
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "Contact Phone Number",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 30,
+   "modelName": "AC_PHONE_NUMBER",
+   "name": "AC_PHONE_NUMBER",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Contact Email",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 200,
+   "modelName": "AC_EMAIL",
+   "name": "AC_EMAIL",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Boundary File Type",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 10,
+   "modelName": "BOUNDARY_FILETYPE",
+   "name": "BOUNDARY_FILETYPE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Date Verified",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "modelName": "DT_VERIFIED",
+   "name": "DT_VERIFIED",
+   "nullable": true,
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Verification Status",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Verified",
+      "name": "Verified"
+     },
+     {
+      "code": "Pending",
+      "name": "Pending"
+     },
+     {
+      "code": "Not Verified",
+      "name": "Not Verified"
+     }
+    ],
+    "description": "",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "SvcArea_VfyStatus",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 50,
+   "modelName": "VERIFIED_STATUS",
+   "name": "VERIFIED_STATUS",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Verified By Name",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "modelName": "VERIFIED_NAME",
+   "name": "VERIFIED_NAME",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Verifier Type",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "District / LPA staff member",
+      "name": "District / LPA staff member"
+     },
+     {
+      "code": "State Board staff member",
+      "name": "State Board staff member"
+     },
+     {
+      "code": "Water System representative",
+      "name": "Water System representative"
+     }
+    ],
+    "description": "",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "SvcArea_VfyType_1",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 50,
+   "modelName": "VERIFIED_TYPE",
+   "name": "VERIFIED_TYPE",
+   "nullable": true,
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "SHAPE.AREA",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "modelName": "SHAPE.AREA",
+   "name": "Shape__Area",
+   "nullable": true,
+   "required": true,
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "SHAPE.LEN",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "modelName": "SHAPE.LEN",
+   "name": "Shape__Length",
+   "nullable": true,
+   "required": true,
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "defaultValue": null,
+  "domain": null,
+  "editable": false,
+  "modelName": "SHAPE",
+  "name": "SHAPE",
+  "nullable": true,
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "shapeAreaFieldName": "Shape__Area",
+  "shapeLengthFieldName": "Shape__Length",
+  "units": "esriMeters"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "globalIdField": "GLOBALID",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID_1",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "R2159201_SDE_ROWID_UK"
+  },
+  {
+   "description": "",
+   "fields": "GLOBALID",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "UUID_2159201"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "A63042_IX1"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isCoGoEnabled": false,
+ "isDataArchived": false,
+ "isDataBranchVersioned": false,
+ "isDataReplicaTracked": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 10000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "System Area Boundary Layer",
+ "objectIdField": "OBJECTID_1",
+ "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+ "ownershipBasedAccessControlForFeatures": null,
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "relationships": [],
+ "serviceItemId": "fbba842bf134497c9d611ad506ec48cc",
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -20037700,
+  "falseY": -30241100,
+  "falseZ": 0,
+  "latestWkid": 3857,
+  "mTolerance": 0.001,
+  "mUnits": 1,
+  "wkid": 102100,
+  "xyTolerance": 0.001,
+  "xyUnits": 10000,
+  "zTolerance": 0.001,
+  "zUnits": 1
+ },
+ "spatialReference": {
+  "falseM": -100000,
+  "falseX": -20037700,
+  "falseY": -30241100,
+  "falseZ": -100000,
+  "latestWkid": 3857,
+  "mTolerance": 0.001,
+  "mUnits": 10000,
+  "wkid": 102100,
+  "xyTolerance": 0.001,
+  "xyUnits": 10000,
+  "zTolerance": 0.001,
+  "zUnits": 10000
+ },
+ "standardMaxRecordCount": 4000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "subtypeField": "",
+ "supportedAppendFormats": "FILEGDB,PBF",
+ "supportedExportFormats": "sqlite,filegdb,shapefile,csv,geojson",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsCalculate": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDurableUrlForSyncModelNone": false,
+ "supportsExceedsLimitStatistics": true,
+ "supportsQuantizationEditMode": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsValidateSQL": true,
+ "syncCanReturnChanges": false,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPolygon",
+   "name": "System Area Boundary Layer",
+   "prototype": {
+    "attributes": {
+     "ACTIVITY_DATE": null,
+     "ACTIVITY_STATUS_CD": null,
+     "AC_EMAIL": null,
+     "AC_PHONE_NUMBER": null,
+     "ADDRESS_CITY_NAME": null,
+     "ADDRESS_STATE_CODE": null,
+     "ADDRESS_ZIP_CODE": null,
+     "ADDR_LINE_ONE_TXT": null,
+     "ADDR_LINE_TWO_TXT": null,
+     "BOUNDARY_FILETYPE": null,
+     "BOUNDARY_TYPE": null,
+     "COUNTY": null,
+     "CREATED_DATE": null,
+     "CREATED_USER": null,
+     "DT_VERIFIED": null,
+     "FEDERAL_CLASSIFICATION": null,
+     "LAST_EDITED_DATE": null,
+     "LAST_EDITED_USER": null,
+     "OBJECTID": null,
+     "OWNER_TYPE_CODE": null,
+     "POPULATION": null,
+     "REGULATING_AGENCY": null,
+     "SABL_PWSID": null,
+     "SERVICE_CONNECTIONS": null,
+     "STATE_CLASSIFICATION": null,
+     "VERIFIED_NAME": null,
+     "VERIFIED_STATUS": null,
+     "VERIFIED_TYPE": null,
+     "WATER_SYSTEM_NAME": null,
+     "WATER_SYSTEM_NUMBER": null
+    }
+   }
+  }
+ ],
+ "tileMaxRecordCount": 4000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "useStandardizedQueries": true
+}

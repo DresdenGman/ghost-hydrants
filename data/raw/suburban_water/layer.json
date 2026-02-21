@@ -1,0 +1,2566 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "",
+ "displayField": "Enabled",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "angle": 0,
+    "color": [
+     49,
+     155,
+     32,
+     255
+    ],
+    "outline": {
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "width": 0.7
+    },
+    "size": 4,
+    "style": "esriSMSCircle",
+    "type": "esriSMS",
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editFieldsInfo": {
+  "creationDateField": "created_date",
+  "creatorField": "created_user",
+  "editDateField": "last_edited_date",
+  "editorField": "last_edited_user"
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1711625681395,
+  "lastEditDate": 1711625681395,
+  "schemaLastEditDate": 1711625681395
+ },
+ "enableNullGeometry": false,
+ "extent": {
+  "spatialReference": {
+   "latestVcsWkid": 115755,
+   "latestWkid": 6565,
+   "vcsWkid": 115755,
+   "wkid": 103142
+  },
+  "xmax": 2599587.8565044315,
+  "xmin": 2522572.496405689,
+  "ymax": 522274.93758303195,
+  "ymin": 433753.44063784
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "Enabled",
+   "defaultValue": 1,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "False"
+     },
+     {
+      "code": 1,
+      "name": "True"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "EnabledDomain",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "Enabled",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "FacilityID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 20,
+   "name": "FacilityID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "YearInstalled",
+   "defaultValue": null,
+   "domain": {
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainYearInstalled",
+    "range": [
+     1900,
+     2075
+    ],
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "range"
+   },
+   "editable": true,
+   "name": "YearInstalled",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "Development",
+   "defaultValue": "Unk",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "AHGI",
+      "name": "Aberdeen Hills, Glasburn Inn"
+     },
+     {
+      "code": "AWE",
+      "name": "Allen West Estates"
+     },
+     {
+      "code": "AO",
+      "name": "Ancient Oak"
+     },
+     {
+      "code": "AOS",
+      "name": "Ancient Oak South"
+     },
+     {
+      "code": "AOW",
+      "name": "Ancient Oak West"
+     },
+     {
+      "code": "APW",
+      "name": "Applewood"
+     },
+     {
+      "code": "AW",
+      "name": "Arcadia West"
+     },
+     {
+      "code": "ATT",
+      "name": "AT&T"
+     },
+     {
+      "code": "ATPK",
+      "name": "Autumn Park"
+     },
+     {
+      "code": "BAB",
+      "name": "Beaumont at Brookside"
+     },
+     {
+      "code": "BBC",
+      "name": "Boulder Business Center"
+     },
+     {
+      "code": "BDWV",
+      "name": "Brandywine Village"
+     },
+     {
+      "code": "BTWD",
+      "name": "Brentwood Estates"
+     },
+     {
+      "code": "BRWD",
+      "name": "Briarwood"
+     },
+     {
+      "code": "BPW",
+      "name": "Bridle Path West"
+     },
+     {
+      "code": "BKFL",
+      "name": "Brookfield"
+     },
+     {
+      "code": "BKHVN",
+      "name": "Brookhaven"
+     },
+     {
+      "code": "BKSDF",
+      "name": "Brookside Farms"
+     },
+     {
+      "code": "BKSDV",
+      "name": "Brookside Villa"
+     },
+     {
+      "code": "BUTWD",
+      "name": "Buttonwood Heights"
+     },
+     {
+      "code": "CAWD",
+      "name": "Cameo Woods"
+     },
+     {
+      "code": "CARA",
+      "name": "Caramoor, Village of"
+     },
+     {
+      "code": "CARHS",
+      "name": "Carriage Horse Farms"
+     },
+     {
+      "code": "CPAC",
+      "name": "Chapmans Acres"
+     },
+     {
+      "code": "CPKNS",
+      "name": "Chapmans/Kuhnsville"
+     },
+     {
+      "code": "CM",
+      "name": "Clearview Manor"
+     },
+     {
+      "code": "CD",
+      "name": "Country Downs"
+     },
+     {
+      "code": "CHMA",
+      "name": "Country Home Acres"
+     },
+     {
+      "code": "CMF",
+      "name": "Country Mountain Farms"
+     },
+     {
+      "code": "CR",
+      "name": "Creamery Run"
+     },
+     {
+      "code": "CRWD",
+      "name": "Crestwood Heights"
+     },
+     {
+      "code": "CRSK",
+      "name": "Cross Keys"
+     },
+     {
+      "code": "CRST",
+      "name": "Cross Timbers"
+     },
+     {
+      "code": "DNF",
+      "name": "Danfield Run"
+     },
+     {
+      "code": "ETTR",
+      "name": "East Texas Rd. Trans. Main"
+     },
+     {
+      "code": "EWTCO",
+      "name": "East Wescosville"
+     },
+     {
+      "code": "EMER",
+      "name": "Emerald"
+     },
+     {
+      "code": "ETBROK",
+      "name": "Estates at Brookside"
+     },
+     {
+      "code": "ETMR",
+      "name": "Estates at Millrace"
+     },
+     {
+      "code": "FB",
+      "name": "Fairways at Brookside"
+     },
+     {
+      "code": "FVF",
+      "name": "Far View Farms"
+     },
+     {
+      "code": "FH",
+      "name": "Farmington Hills"
+     },
+     {
+      "code": "FOGL",
+      "name": "Fogelsville"
+     },
+     {
+      "code": "FSFH",
+      "name": "Four Seasons at Farmington"
+     },
+     {
+      "code": "GATE",
+      "name": "Gateway North"
+     },
+     {
+      "code": "GWV",
+      "name": "Gateway View"
+     },
+     {
+      "code": "GLSB",
+      "name": "Glasburn Knol (Aberdine Hills)"
+     },
+     {
+      "code": "GRMR",
+      "name": "Graymoor"
+     },
+     {
+      "code": "GH",
+      "name": "Green Hills"
+     },
+     {
+      "code": "HFD",
+      "name": "Hamilton Fields"
+     },
+     {
+      "code": "HYK",
+      "name": "Harris York"
+     },
+     {
+      "code": "HVF",
+      "name": "Harvest Fields"
+     },
+     {
+      "code": "HTPN",
+      "name": "Heatherfield & Pennfield Place East"
+     },
+     {
+      "code": "HDHT",
+      "name": "Heidelberg Heights"
+     },
+     {
+      "code": "HERHT",
+      "name": "Heritage Heights"
+     },
+     {
+      "code": "HKH",
+      "name": "Hickory Hills"
+     },
+     {
+      "code": "HMW",
+      "name": "Hidden Meadows"
+     },
+     {
+      "code": "HDV",
+      "name": "Hidden Valley"
+     },
+     {
+      "code": "HDVF",
+      "name": "Hidden Valley Farms"
+     },
+     {
+      "code": "HIGATE",
+      "name": "Highgate"
+     },
+     {
+      "code": "HLR",
+      "name": "Hills at Lock Ridge"
+     },
+     {
+      "code": "HILLA",
+      "name": "Hilltop Acres"
+     },
+     {
+      "code": "HLTR",
+      "name": "Hilltop Ridge"
+     },
+     {
+      "code": "HOLHL",
+      "name": "Holiday Hill"
+     },
+     {
+      "code": "HWF",
+      "name": "Hopewell Farms"
+     },
+     {
+      "code": "HWFS",
+      "name": "Hopewell Farms South"
+     },
+     {
+      "code": "HWWD",
+      "name": "Hopewell Woods"
+     },
+     {
+      "code": "ICMHP",
+      "name": "Indian Creek Mobile Home Park"
+     },
+     {
+      "code": "IR",
+      "name": "Iron Run"
+     },
+     {
+      "code": "JCR",
+      "name": "Jas-Car"
+     },
+     {
+      "code": "KRFTV",
+      "name": "Kraft Village"
+     },
+     {
+      "code": "KV",
+      "name": "Kraft Village"
+     },
+     {
+      "code": "LMPV",
+      "name": "Lamplighter Village"
+     },
+     {
+      "code": "LAND",
+      "name": "Landings, The"
+     },
+     {
+      "code": "LFLD",
+      "name": "Laurelfield"
+     },
+     {
+      "code": "LTA",
+      "name": "Lehigh Temple Association"
+     },
+     {
+      "code": "LVSIP",
+      "name": "Lehigh Valley South, Ind. Park"
+     },
+     {
+      "code": "LVWIP",
+      "name": "Lehigh Valley West & Haaf Tercha, Ind. Park"
+     },
+     {
+      "code": "LLA",
+      "name": "Little Lehigh Acres"
+     },
+     {
+      "code": "LMT",
+      "name": "Lower Macungie Trans. Mains"
+     },
+     {
+      "code": "LUT",
+      "name": "Lutron"
+     },
+     {
+      "code": "MDET",
+      "name": "Madison Estates"
+     },
+     {
+      "code": "MTRC",
+      "name": "Mark Terrace"
+     },
+     {
+      "code": "MKTER",
+      "name": "Mark Terrace"
+     },
+     {
+      "code": "MDBUS",
+      "name": "Meadow Wood Business Center"
+     },
+     {
+      "code": "MDCK",
+      "name": "Meadowyck"
+     },
+     {
+      "code": "MLR",
+      "name": "Mill Run"
+     },
+     {
+      "code": "MBC",
+      "name": "Millbrook Chase"
+     },
+     {
+      "code": "MF",
+      "name": "Millbrook Farms"
+     },
+     {
+      "code": "MCRK",
+      "name": "Millcreek Acres"
+     },
+     {
+      "code": "MNK",
+      "name": "Mink Estates"
+     },
+     {
+      "code": "MSD",
+      "name": "Morningside"
+     },
+     {
+      "code": "NWI",
+      "name": "North Whitehall Industrial"
+     },
+     {
+      "code": "Unk",
+      "name": "Not Specified"
+     },
+     {
+      "code": "NWT",
+      "name": "NWT Transmission Main"
+     },
+     {
+      "code": "OAPT",
+      "name": "Oak Lane Apartments"
+     },
+     {
+      "code": "OTM",
+      "name": "Oak Tree Manor"
+     },
+     {
+      "code": "OVR",
+      "name": "Oak View Rd Trans. Main"
+     },
+     {
+      "code": "OP",
+      "name": "Oakland Park"
+     },
+     {
+      "code": "OLDT",
+      "name": "Olde Towne"
+     },
+     {
+      "code": "ORCH",
+      "name": "Orchard View Estates West"
+     },
+     {
+      "code": "Other",
+      "name": "Other"
+     },
+     {
+      "code": "PPLW",
+      "name": "Park Place West"
+     },
+     {
+      "code": "PH",
+      "name": "Penn Hills"
+     },
+     {
+      "code": "PNFW",
+      "name": "Pennfield Place West"
+     },
+     {
+      "code": "PMWB",
+      "name": "Penns Meadow/Willow Bend"
+     },
+     {
+      "code": "PENW",
+      "name": "Penns West"
+     },
+     {
+      "code": "PWTM",
+      "name": "Penns West & Trans. Main"
+     },
+     {
+      "code": "PPE",
+      "name": "Pennville Place East"
+     },
+     {
+      "code": "PNWD",
+      "name": "Pennwood"
+     },
+     {
+      "code": "PNG",
+      "name": "Pine Grove Park"
+     },
+     {
+      "code": "PNLK",
+      "name": "Pine Lakes at Lynn"
+     },
+     {
+      "code": "PW",
+      "name": "Pointe West"
+     },
+     {
+      "code": "PWLT",
+      "name": "Pointe West, Lowhill T."
+     },
+     {
+      "code": "PWPU",
+      "name": "Pointe West, UMT"
+     },
+     {
+      "code": "PWUL",
+      "name": "Pointe West, UMT & LHT"
+     },
+     {
+      "code": "RES3",
+      "name": "Reservoir 3"
+     },
+     {
+      "code": "RGM",
+      "name": "Ridgemont Estates"
+     },
+     {
+      "code": "RLM",
+      "name": "Rolling Meadows Estates"
+     },
+     {
+      "code": "RT100",
+      "name": "Route 100"
+     },
+     {
+      "code": "RT 222",
+      "name": "Route 222"
+     },
+     {
+      "code": "SS",
+      "name": "Sand Springs"
+     },
+     {
+      "code": "SCNF",
+      "name": "Schneck Farms (NWT)"
+     },
+     {
+      "code": "SCHN",
+      "name": "Schnecksville North (NWT)"
+     },
+     {
+      "code": "SNEK",
+      "name": "Schoeneck Meadows"
+     },
+     {
+      "code": "SH",
+      "name": "Shepherd Hills"
+     },
+     {
+      "code": "SLAT",
+      "name": "Slatington"
+     },
+     {
+      "code": "SNL",
+      "name": "Snelling Subdivision"
+     },
+     {
+      "code": "SME",
+      "name": "Soph-Mar Estates"
+     },
+     {
+      "code": "SPCE",
+      "name": "Spring Creek Estates"
+     },
+     {
+      "code": "SPCV",
+      "name": "Spring Creek Village"
+     },
+     {
+      "code": "SRC",
+      "name": "Spring Ridge Crossing"
+     },
+     {
+      "code": "STONE",
+      "name": "Stonegate"
+     },
+     {
+      "code": "SUM",
+      "name": "Summit Hills"
+     },
+     {
+      "code": "TNW",
+      "name": "Tannery Woods"
+     },
+     {
+      "code": "TERR",
+      "name": "Terrace at Lehigh"
+     },
+     {
+      "code": "VINE",
+      "name": "The Vineyard"
+     },
+     {
+      "code": "TRAD",
+      "name": "Traditions At Wild Cherry Knoll"
+     },
+     {
+      "code": "TRE",
+      "name": "Trails End"
+     },
+     {
+      "code": "TRTP",
+      "name": "Treetop Estates"
+     },
+     {
+      "code": "TREXF",
+      "name": "Trexler Fields"
+     },
+     {
+      "code": "TXMW",
+      "name": "Trexler Mews"
+     },
+     {
+      "code": "TREX",
+      "name": "Trexler Village"
+     },
+     {
+      "code": "TSC",
+      "name": "Trexlertown Shopping Center"
+     },
+     {
+      "code": "UMT",
+      "name": "Upper Macungie Trans. Mains"
+     },
+     {
+      "code": "VWE",
+      "name": "Valley West Estates"
+     },
+     {
+      "code": "CCV",
+      "name": "Villas at Cross Creek"
+     },
+     {
+      "code": "WASH",
+      "name": "Washington Township"
+     },
+     {
+      "code": "WTRX",
+      "name": "Waterfall Crossing"
+     },
+     {
+      "code": "WM",
+      "name": "Watermill"
+     },
+     {
+      "code": "WYS",
+      "name": "Wayside Manor & Bellview Terrace"
+     },
+     {
+      "code": "WDG",
+      "name": "Wedgewood VIllage"
+     },
+     {
+      "code": "WPK",
+      "name": "West Park"
+     },
+     {
+      "code": "WWEST",
+      "name": "West Wescosville"
+     },
+     {
+      "code": "WBY",
+      "name": "Westbury"
+     },
+     {
+      "code": "WPENN",
+      "name": "William Penn Business Center"
+     },
+     {
+      "code": "WNDP",
+      "name": "Windemere Park"
+     },
+     {
+      "code": "WNDBK",
+      "name": "Winding Brook Manor"
+     },
+     {
+      "code": "WWDS",
+      "name": "Windsor Woods"
+     },
+     {
+      "code": "WWTER",
+      "name": "Wynnewood Terrace"
+     },
+     {
+      "code": "PARK",
+      "name": "Parkland Fields"
+     },
+     {
+      "code": "WOOD",
+      "name": "Woodmont"
+     },
+     {
+      "code": "SCHAFFER",
+      "name": "Schaffer Run Common"
+     },
+     {
+      "code": "HAMILTON",
+      "name": "Hamilton Crossings"
+     },
+     {
+      "code": "FIELDS",
+      "name": "Fields at Indian Creek"
+     },
+     {
+      "code": "WHISPERING",
+      "name": "Whispering Farms"
+     },
+     {
+      "code": "WEST",
+      "name": "West Hills Business Center"
+     },
+     {
+      "code": "KOHL",
+      "name": "Kohler Tract"
+     },
+     {
+      "code": "WUMT",
+      "name": "Woodmont at Upper Macungie"
+     },
+     {
+      "code": "WTH",
+      "name": "Wrenfield Townhouses"
+     },
+     {
+      "code": "SHM",
+      "name": "Stone Hill Meadows"
+     },
+     {
+      "code": "SPI",
+      "name": "Springside Industrial Acres"
+     },
+     {
+      "code": "RMA",
+      "name": "Red Maple Acres MHP"
+     },
+     {
+      "code": "BHS",
+      "name": "Beverly Hills"
+     },
+     {
+      "code": "BAD",
+      "name": "Buss Acres"
+     },
+     {
+      "code": "CRH",
+      "name": "Corrado Homes"
+     },
+     {
+      "code": "EACW",
+      "name": "Estates at Coldwater Xing"
+     },
+     {
+      "code": "SRWD",
+      "name": "Schaefer Run West"
+     },
+     {
+      "code": "KTD",
+      "name": "Kohler Tract"
+     },
+     {
+      "code": "SPCP",
+      "name": "Spring Creek Properties"
+     },
+     {
+      "code": "LXL",
+      "name": "Lehigh Crossings"
+     },
+     {
+      "code": "JSP",
+      "name": "Jasper Ridge"
+     },
+     {
+      "code": "RAP",
+      "name": "Ridings at Parkland Development"
+     },
+     {
+      "code": "BV",
+      "name": "Beverley Hills"
+     },
+     {
+      "code": "CMANOR",
+      "name": "Country Manor"
+     },
+     {
+      "code": "CRDO",
+      "name": "Corrado Homes"
+     },
+     {
+      "code": "CVF",
+      "name": "Clearview Farms"
+     },
+     {
+      "code": "CWX",
+      "name": "Coldwater Crossing"
+     },
+     {
+      "code": "HAM",
+      "name": "Hamilton Fields"
+     },
+     {
+      "code": "HM",
+      "name": "Hidden Meadows"
+     },
+     {
+      "code": "IMCK",
+      "name": "Indian Mill Creek"
+     },
+     {
+      "code": "LC",
+      "name": "Lehigh Crossing"
+     },
+     {
+      "code": "LLAW",
+      "name": "Little Lehigh Acres West"
+     },
+     {
+      "code": "OLYM",
+      "name": "Olympic Ridge"
+     },
+     {
+      "code": "OS",
+      "name": "Overlook Springs"
+     },
+     {
+      "code": "PP",
+      "name": "Parkland Pointe"
+     },
+     {
+      "code": "RH",
+      "name": "Residential Heights"
+     },
+     {
+      "code": "SR",
+      "name": "Salem Ridge"
+     },
+     {
+      "code": "SRWST",
+      "name": "Schaefer Run West"
+     },
+     {
+      "code": "WHF",
+      "name": "Whispering Farms"
+     },
+     {
+      "code": "WIN",
+      "name": "Windsor Woods"
+     },
+     {
+      "code": "CDS",
+      "name": "Charles D. Snelling"
+     },
+     {
+      "code": "GTIP",
+      "name": "Green Tree Industrial Park"
+     },
+     {
+      "code": "ICV",
+      "name": "Indian Creek Village"
+     },
+     {
+      "code": "JJM",
+      "name": "John J. Modin"
+     },
+     {
+      "code": "KR",
+      "name": "Kressler"
+     },
+     {
+      "code": "LWS",
+      "name": "LW Subdivision"
+     },
+     {
+      "code": "MH",
+      "name": "Maple Hills"
+     },
+     {
+      "code": "SW",
+      "name": "Sterlingworth"
+     },
+     {
+      "code": "TTG",
+      "name": "Trexlertown Gardens"
+     },
+     {
+      "code": "TSR",
+      "name": "Towns at Schaefer Run"
+     },
+     {
+      "code": "PC",
+      "name": "Parkland Crossing"
+     },
+     {
+      "code": "LHL5",
+      "name": "Lehigh Hills Lot 5"
+     },
+     {
+      "code": "MVE",
+      "name": "Mountain View Estates"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainDevelopmentCode",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 10,
+   "name": "Development",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "LifecycleStatus",
+   "defaultValue": "Active",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Abandoned",
+      "name": "Abandoned"
+     },
+     {
+      "code": "Active",
+      "name": "Active"
+     },
+     {
+      "code": "Inactive",
+      "name": "Inactive"
+     },
+     {
+      "code": "Proposed",
+      "name": "Proposed"
+     },
+     {
+      "code": "Removed",
+      "name": "Removed"
+     },
+     {
+      "code": "Mainten",
+      "name": "Maintenance"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainLifecycleStatus",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 10,
+   "name": "LifecycleStatus",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Subtype",
+   "defaultValue": 1,
+   "domain": null,
+   "editable": true,
+   "name": "Subtype",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "WaterType",
+   "defaultValue": "Potable",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Treated",
+      "name": "Treated Water"
+     },
+     {
+      "code": "Combined",
+      "name": "Combined Waste Water"
+     },
+     {
+      "code": "Potable",
+      "name": "Potable Water"
+     },
+     {
+      "code": "Raw",
+      "name": "Raw Water"
+     },
+     {
+      "code": "Reclaimed",
+      "name": "Reclaimed Water"
+     },
+     {
+      "code": "Salt",
+      "name": "Salt Water"
+     },
+     {
+      "code": "Sewage",
+      "name": "Sewage"
+     },
+     {
+      "code": "Storm",
+      "name": "Storm Runoff"
+     },
+     {
+      "code": "Effluent",
+      "name": "Waste Water Effluent"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainWaterType",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 10,
+   "name": "WaterType",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DigitizerNotes",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 80,
+   "name": "DigitizerNotes",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Manufacturer",
+   "defaultValue": "Unk",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "A.P. SMITH",
+      "name": "A.P. SMITH"
+     },
+     {
+      "code": "AM. DARLING",
+      "name": "AM. DARLING"
+     },
+     {
+      "code": "KENNEDY",
+      "name": "KENNEDY"
+     },
+     {
+      "code": "MUELLER",
+      "name": "MUELLER"
+     },
+     {
+      "code": "SMITH",
+      "name": "SMITH"
+     },
+     {
+      "code": "US PIPE",
+      "name": "US PIPE "
+     },
+     {
+      "code": "WATEROUS",
+      "name": "WATEROUS"
+     },
+     {
+      "code": "Other",
+      "name": "Other"
+     },
+     {
+      "code": "Unk",
+      "name": "Not Specified"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainHydrantManufacturer",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 12,
+   "name": "Manufacturer",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Model",
+   "defaultValue": "Unk",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "150",
+      "name": "150"
+     },
+     {
+      "code": "B62B",
+      "name": "B62B"
+     },
+     {
+      "code": "B62B-1",
+      "name": "B62B-1"
+     },
+     {
+      "code": "SMITH",
+      "name": "SMITH"
+     },
+     {
+      "code": "CENTURIAN",
+      "name": "CENTURIAN"
+     },
+     {
+      "code": "E81A",
+      "name": "E81A"
+     },
+     {
+      "code": "GUARDIAN",
+      "name": "GUARDIAN"
+     },
+     {
+      "code": "H",
+      "name": "H"
+     },
+     {
+      "code": "H205",
+      "name": "H205"
+     },
+     {
+      "code": "IMPROVED",
+      "name": "IMPROVED"
+     },
+     {
+      "code": "K10",
+      "name": "K10"
+     },
+     {
+      "code": "K11",
+      "name": "K11"
+     },
+     {
+      "code": "K81A",
+      "name": "K81A"
+     },
+     {
+      "code": "K81A150",
+      "name": "K81A150"
+     },
+     {
+      "code": "METROPOLITAN",
+      "name": "METROPOLITAN"
+     },
+     {
+      "code": "MOD IMP.",
+      "name": "MOD IMP."
+     },
+     {
+      "code": "NB",
+      "name": "NB"
+     },
+     {
+      "code": "S(NB)",
+      "name": "S(NB)"
+     },
+     {
+      "code": "WB67",
+      "name": "WB67"
+     },
+     {
+      "code": "Other",
+      "name": "Other"
+     },
+     {
+      "code": "Unk",
+      "name": "Not Specified"
+     },
+     {
+      "code": "5-K11",
+      "name": "5-K11"
+     },
+     {
+      "code": "S",
+      "name": "S"
+     },
+     {
+      "code": "FH",
+      "name": "FLUSH HYDRANT"
+     },
+     {
+      "code": "K81D",
+      "name": "K81D"
+     },
+     {
+      "code": "SUPER CENT",
+      "name": "SUPER CENT"
+     },
+     {
+      "code": "PACER",
+      "name": "PACER (WB67)"
+     },
+     {
+      "code": "SAFE",
+      "name": "CENTURIAN SAFEGUARD"
+     },
+     {
+      "code": "B50B",
+      "name": "B-50B"
+     },
+     {
+      "code": "B62B-5",
+      "name": "B62B-5"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainHydrantModels",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 12,
+   "name": "Model",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "ThreadType",
+   "defaultValue": "Unk",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "ALLEN",
+      "name": "Allentown"
+     },
+     {
+      "code": "NATSTD",
+      "name": "National Standard"
+     },
+     {
+      "code": "NAHMPT",
+      "name": "Northampton"
+     },
+     {
+      "code": "Other",
+      "name": "Other"
+     },
+     {
+      "code": "Unk",
+      "name": "Not Specified"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainHydrantThreadType",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 12,
+   "name": "ThreadType",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "BarrelDiameter",
+   "defaultValue": 0,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "Not Specified"
+     },
+     {
+      "code": -1,
+      "name": "Other"
+     },
+     {
+      "code": 1,
+      "name": "1 inches"
+     },
+     {
+      "code": 2,
+      "name": "2 inches"
+     },
+     {
+      "code": 4,
+      "name": "4 inches"
+     },
+     {
+      "code": 6,
+      "name": "6 inches"
+     },
+     {
+      "code": 8,
+      "name": "8 inches"
+     },
+     {
+      "code": 10,
+      "name": "10 inches"
+     },
+     {
+      "code": 12,
+      "name": "12 inches"
+     },
+     {
+      "code": 14,
+      "name": "14 inches"
+     },
+     {
+      "code": 16,
+      "name": "16 inches"
+     },
+     {
+      "code": 18,
+      "name": "18 inches"
+     },
+     {
+      "code": 20,
+      "name": "20 inches"
+     },
+     {
+      "code": 24,
+      "name": "24 inches"
+     },
+     {
+      "code": 3,
+      "name": "3 inches"
+     },
+     {
+      "code": 42,
+      "name": "42 inches"
+     },
+     {
+      "code": 5,
+      "name": "5 1/4 inches"
+     },
+     {
+      "code": 55,
+      "name": "5 1/2 inches"
+     },
+     {
+      "code": 555,
+      "name": "5 inches 8cm"
+     },
+     {
+      "code": 22,
+      "name": "22.5 Degree"
+     },
+     {
+      "code": 90,
+      "name": "90 Degree"
+     },
+     {
+      "code": 45,
+      "name": "45 Degree"
+     },
+     {
+      "code": 114,
+      "name": "1 1/4 inches"
+     },
+     {
+      "code": 1125,
+      "name": "11.25 Degree"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainMainDistributionDiameter",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "BarrelDiameter",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "NozzleDiameter1",
+   "defaultValue": 0,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "Not Specified"
+     },
+     {
+      "code": -1,
+      "name": "Other"
+     },
+     {
+      "code": 1,
+      "name": "1 inches"
+     },
+     {
+      "code": 2,
+      "name": "2 inches"
+     },
+     {
+      "code": 4,
+      "name": "4 inches"
+     },
+     {
+      "code": 6,
+      "name": "6 inches"
+     },
+     {
+      "code": 8,
+      "name": "8 inches"
+     },
+     {
+      "code": 10,
+      "name": "10 inches"
+     },
+     {
+      "code": 12,
+      "name": "12 inches"
+     },
+     {
+      "code": 14,
+      "name": "14 inches"
+     },
+     {
+      "code": 16,
+      "name": "16 inches"
+     },
+     {
+      "code": 18,
+      "name": "18 inches"
+     },
+     {
+      "code": 20,
+      "name": "20 inches"
+     },
+     {
+      "code": 24,
+      "name": "24 inches"
+     },
+     {
+      "code": 3,
+      "name": "3 inches"
+     },
+     {
+      "code": 42,
+      "name": "42 inches"
+     },
+     {
+      "code": 5,
+      "name": "5 1/4 inches"
+     },
+     {
+      "code": 55,
+      "name": "5 1/2 inches"
+     },
+     {
+      "code": 555,
+      "name": "5 inches 8cm"
+     },
+     {
+      "code": 22,
+      "name": "22.5 Degree"
+     },
+     {
+      "code": 90,
+      "name": "90 Degree"
+     },
+     {
+      "code": 45,
+      "name": "45 Degree"
+     },
+     {
+      "code": 114,
+      "name": "1 1/4 inches"
+     },
+     {
+      "code": 1125,
+      "name": "11.25 Degree"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainMainDistributionDiameter",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "NozzleDiameter1",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "NozzleDiameter2",
+   "defaultValue": 0,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "Not Specified"
+     },
+     {
+      "code": -1,
+      "name": "Other"
+     },
+     {
+      "code": 1,
+      "name": "1 inches"
+     },
+     {
+      "code": 2,
+      "name": "2 inches"
+     },
+     {
+      "code": 4,
+      "name": "4 inches"
+     },
+     {
+      "code": 6,
+      "name": "6 inches"
+     },
+     {
+      "code": 8,
+      "name": "8 inches"
+     },
+     {
+      "code": 10,
+      "name": "10 inches"
+     },
+     {
+      "code": 12,
+      "name": "12 inches"
+     },
+     {
+      "code": 14,
+      "name": "14 inches"
+     },
+     {
+      "code": 16,
+      "name": "16 inches"
+     },
+     {
+      "code": 18,
+      "name": "18 inches"
+     },
+     {
+      "code": 20,
+      "name": "20 inches"
+     },
+     {
+      "code": 24,
+      "name": "24 inches"
+     },
+     {
+      "code": 3,
+      "name": "3 inches"
+     },
+     {
+      "code": 42,
+      "name": "42 inches"
+     },
+     {
+      "code": 5,
+      "name": "5 1/4 inches"
+     },
+     {
+      "code": 55,
+      "name": "5 1/2 inches"
+     },
+     {
+      "code": 555,
+      "name": "5 inches 8cm"
+     },
+     {
+      "code": 22,
+      "name": "22.5 Degree"
+     },
+     {
+      "code": 90,
+      "name": "90 Degree"
+     },
+     {
+      "code": 45,
+      "name": "45 Degree"
+     },
+     {
+      "code": 114,
+      "name": "1 1/4 inches"
+     },
+     {
+      "code": 1125,
+      "name": "11.25 Degree"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainMainDistributionDiameter",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "NozzleDiameter2",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "NozzleDiameter3",
+   "defaultValue": 0,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "Not Specified"
+     },
+     {
+      "code": -1,
+      "name": "Other"
+     },
+     {
+      "code": 1,
+      "name": "1 inches"
+     },
+     {
+      "code": 2,
+      "name": "2 inches"
+     },
+     {
+      "code": 4,
+      "name": "4 inches"
+     },
+     {
+      "code": 6,
+      "name": "6 inches"
+     },
+     {
+      "code": 8,
+      "name": "8 inches"
+     },
+     {
+      "code": 10,
+      "name": "10 inches"
+     },
+     {
+      "code": 12,
+      "name": "12 inches"
+     },
+     {
+      "code": 14,
+      "name": "14 inches"
+     },
+     {
+      "code": 16,
+      "name": "16 inches"
+     },
+     {
+      "code": 18,
+      "name": "18 inches"
+     },
+     {
+      "code": 20,
+      "name": "20 inches"
+     },
+     {
+      "code": 24,
+      "name": "24 inches"
+     },
+     {
+      "code": 3,
+      "name": "3 inches"
+     },
+     {
+      "code": 42,
+      "name": "42 inches"
+     },
+     {
+      "code": 5,
+      "name": "5 1/4 inches"
+     },
+     {
+      "code": 55,
+      "name": "5 1/2 inches"
+     },
+     {
+      "code": 555,
+      "name": "5 inches 8cm"
+     },
+     {
+      "code": 22,
+      "name": "22.5 Degree"
+     },
+     {
+      "code": 90,
+      "name": "90 Degree"
+     },
+     {
+      "code": 45,
+      "name": "45 Degree"
+     },
+     {
+      "code": 114,
+      "name": "1 1/4 inches"
+     },
+     {
+      "code": 1125,
+      "name": "11.25 Degree"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainMainDistributionDiameter",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "NozzleDiameter3",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "NozzleDiameter4",
+   "defaultValue": 0,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "Not Specified"
+     },
+     {
+      "code": -1,
+      "name": "Other"
+     },
+     {
+      "code": 1,
+      "name": "1 inches"
+     },
+     {
+      "code": 2,
+      "name": "2 inches"
+     },
+     {
+      "code": 4,
+      "name": "4 inches"
+     },
+     {
+      "code": 6,
+      "name": "6 inches"
+     },
+     {
+      "code": 8,
+      "name": "8 inches"
+     },
+     {
+      "code": 10,
+      "name": "10 inches"
+     },
+     {
+      "code": 12,
+      "name": "12 inches"
+     },
+     {
+      "code": 14,
+      "name": "14 inches"
+     },
+     {
+      "code": 16,
+      "name": "16 inches"
+     },
+     {
+      "code": 18,
+      "name": "18 inches"
+     },
+     {
+      "code": 20,
+      "name": "20 inches"
+     },
+     {
+      "code": 24,
+      "name": "24 inches"
+     },
+     {
+      "code": 3,
+      "name": "3 inches"
+     },
+     {
+      "code": 42,
+      "name": "42 inches"
+     },
+     {
+      "code": 5,
+      "name": "5 1/4 inches"
+     },
+     {
+      "code": 55,
+      "name": "5 1/2 inches"
+     },
+     {
+      "code": 555,
+      "name": "5 inches 8cm"
+     },
+     {
+      "code": 22,
+      "name": "22.5 Degree"
+     },
+     {
+      "code": 90,
+      "name": "90 Degree"
+     },
+     {
+      "code": 45,
+      "name": "45 Degree"
+     },
+     {
+      "code": 114,
+      "name": "1 1/4 inches"
+     },
+     {
+      "code": 1125,
+      "name": "11.25 Degree"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainMainDistributionDiameter",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "NozzleDiameter4",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "GlobalID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 38,
+   "name": "GlobalID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeGlobalID"
+  },
+  {
+   "alias": "InfrastureType",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 5,
+   "name": "InfrastureType",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "HydrantID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 5,
+   "name": "HydrantID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "ConcatenatedID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "ConcatenatedID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_user",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 255,
+   "name": "created_user",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 8,
+   "name": "created_date",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "last_edited_user",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 255,
+   "name": "last_edited_user",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "last_edited_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 8,
+   "name": "last_edited_date",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "AdministrativeArea",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "City of Allentown",
+      "name": "City of Allentown"
+     },
+     {
+      "code": "Emmaus Borough",
+      "name": "Emmaus Borough"
+     },
+     {
+      "code": "Macungie Borough",
+      "name": "Macungie Borough"
+     },
+     {
+      "code": "Heidelberg Township",
+      "name": "Heidlberg Township"
+     },
+     {
+      "code": "Lower Macungie Township",
+      "name": "Lower Macungie Township"
+     },
+     {
+      "code": "Lower Milford Township",
+      "name": "Lower Milford Township"
+     },
+     {
+      "code": "Lowhill Township",
+      "name": "Lowhill Township"
+     },
+     {
+      "code": "Lynn Township",
+      "name": "Lynn Township"
+     },
+     {
+      "code": "North Whitehall Township",
+      "name": "North Whitehall Township"
+     },
+     {
+      "code": "Alburtis Borough",
+      "name": "Alburtis Borough"
+     },
+     {
+      "code": "Salisbury Township",
+      "name": "Salisbury Township"
+     },
+     {
+      "code": "Slatington Borough",
+      "name": "Slatington Borough"
+     },
+     {
+      "code": "South Whitehall Township",
+      "name": "South Whitehall Township"
+     },
+     {
+      "code": "Upper Macungie Township",
+      "name": "Upper Macungie Township"
+     },
+     {
+      "code": "Upper Milford Township",
+      "name": "Upper Milford Township"
+     },
+     {
+      "code": "Washington Township",
+      "name": "Washington Township"
+     },
+     {
+      "code": "Weisenberg Township",
+      "name": "Weisenberg Township"
+     },
+     {
+      "code": "Moore Township",
+      "name": "Moore Township"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wDomainAdministrativeArea",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 100,
+   "name": "AdministrativeArea",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "OperationalArea",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Central Lehigh Water Division",
+      "name": "Central Lehigh Water Division"
+     },
+     {
+      "code": "Madison Park North Water Division",
+      "name": "Madison Park North Water Division"
+     },
+     {
+      "code": "City of Allentown Water Division",
+      "name": "City of Allentown Water Division"
+     },
+     {
+      "code": "Heidelberg Heights Water Division",
+      "name": "Heidelberg Heights Water Division"
+     },
+     {
+      "code": "Mill Creek Water Division",
+      "name": "Mill Creek Water Division"
+     },
+     {
+      "code": "Arcadia West Water Division",
+      "name": "Arcadia West Water Division"
+     },
+     {
+      "code": "Upper Milford Central Water Division",
+      "name": "Upper Milford Central Water Division"
+     },
+     {
+      "code": "Upper Milford Water Division",
+      "name": "Upper Milford Water Division"
+     },
+     {
+      "code": "Beverly Hills Water Division",
+      "name": "Beverly Hills Water Division"
+     },
+     {
+      "code": "Emmaus Consecutvie Water Division",
+      "name": "Emmaus Consecutive Water Division"
+     },
+     {
+      "code": "Clearview Farms Water Division",
+      "name": "Clearview Farms Water Division"
+     },
+     {
+      "code": "North Whitehall Water Division",
+      "name": "North Whitehall Water Division"
+     },
+     {
+      "code": "Pine Lakes Water Division",
+      "name": "Pine Lakes Water Division"
+     },
+     {
+      "code": "Washington Township Water Division",
+      "name": "Washington Township Water Division"
+     },
+     {
+      "code": "Wynnewood Terrace Sewer Division",
+      "name": "Wynnewood Terrace Sewer Division"
+     },
+     {
+      "code": "Washington Township Sewer Division",
+      "name": "Washington Township Sewer Division"
+     },
+     {
+      "code": "Upper Milford Township Sewer Division",
+      "name": "Upper Milford Township Sewer Division"
+     },
+     {
+      "code": "Lynn Township Sewer Division",
+      "name": "Lynn Township Sewer Division"
+     }
+    ],
+    "description": "Values for Operation Area",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "wOperationalArea",
+    "splitPolicy": "esriSPTDuplicate",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 100,
+   "name": "OperationalArea",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FlowDate",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "FlowDate",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "StaticPressure",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "StaticPressure",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FlowRate",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "FlowRate",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FlowPressure",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "FlowPressure",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FlowTime",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "FlowTime",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Location",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 100,
+   "name": "Location",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Sub_area",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "name": "Sub_area",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Cycle",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "Cycle_Year",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeSmallInteger"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "GlobalID",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 14,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__SUBURBAN__F4B70D8501D26B65"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_16212.SUBURBAN_WATER_SUBURBAN_WATER_HYDRANT_Shape_sidx"
+  },
+  {
+   "description": "",
+   "fields": "GlobalID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_GlobalID"
+  },
+  {
+   "description": "created_date Field index",
+   "fields": "created_date",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "created_dateIndex"
+  },
+  {
+   "description": "created_user Field index",
+   "fields": "created_user",
+   "indexType": "Attribute",
+   "isAscending": false,
+   "isUnique": false,
+   "name": "created_userIndex"
+  },
+  {
+   "description": "last_edited_date Field index",
+   "fields": "last_edited_date",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "last_edited_dateIndex"
+  },
+  {
+   "description": "last_edited_user Field index",
+   "fields": "last_edited_user",
+   "indexType": "Attribute",
+   "isAscending": false,
+   "isUnique": false,
+   "name": "last_edited_userIndex"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "Suburban Water Hydrant",
+ "objectIdField": "OBJECTID",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "118f6b8e7e2f458384940c4b2ef1da84",
+ "spatialReference": {
+  "latestVcsWkid": 115755,
+  "latestWkid": 6565,
+  "vcsWkid": 115755,
+  "wkid": 103142
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": true,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPoint",
+   "name": "Suburban Water Hydrant",
+   "prototype": {
+    "attributes": {}
+   }
+  }
+ ],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID"
+ },
+ "useStandardizedQueries": true
+}

@@ -1,0 +1,1582 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultSubtypeCode": 1,
+ "defaultVisibility": true,
+ "description": "",
+ "displayField": "gvuniqueid",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "authoringInfo": {
+    "colorRamp": {
+     "colorRamps": [
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        202,
+        216,
+        252,
+        255
+       ],
+       "toColor": [
+        202,
+        216,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        188,
+        252,
+        179,
+        255
+       ],
+       "toColor": [
+        188,
+        252,
+        179,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        214,
+        182,
+        255
+       ],
+       "toColor": [
+        252,
+        214,
+        182,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        179,
+        246,
+        255
+       ],
+       "toColor": [
+        252,
+        179,
+        246,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        179,
+        252,
+        250,
+        255
+       ],
+       "toColor": [
+        179,
+        252,
+        250,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        179,
+        196,
+        255
+       ],
+       "toColor": [
+        252,
+        179,
+        196,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        188,
+        179,
+        252,
+        255
+       ],
+       "toColor": [
+        188,
+        179,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        249,
+        182,
+        255
+       ],
+       "toColor": [
+        252,
+        249,
+        182,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        212,
+        250,
+        255
+       ],
+       "toColor": [
+        252,
+        212,
+        250,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        192,
+        252,
+        214,
+        255
+       ],
+       "toColor": [
+        192,
+        252,
+        214,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        212,
+        243,
+        252,
+        255
+       ],
+       "toColor": [
+        212,
+        243,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        247,
+        212,
+        255
+       ],
+       "toColor": [
+        252,
+        247,
+        212,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        221,
+        252,
+        194,
+        255
+       ],
+       "toColor": [
+        221,
+        252,
+        194,
+        255
+       ],
+       "type": "algorithmic"
+      }
+     ],
+     "type": "multipart"
+    }
+   },
+   "field1": "geodata.csm.Hydrant.subtype",
+   "fieldDelimiter": ",",
+   "type": "uniqueValue",
+   "uniqueValueGroups": [
+    {
+     "classes": [
+      {
+       "description": "Hydrant",
+       "label": "Hydrant",
+       "symbol": {
+        "angle": 0,
+        "contentType": "image/png",
+        "height": 11,
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVQokaWTsQ3CMBBFX5EdUFjDGyBFogAmSM8A9IgaiYYNkKjSBip6KtIwBIgt0Dc2GAcDgt/d2S9398/J+ENZIl8DgyDeAMNv4Z8rmwnkhQsuwBJMA13g9A42a5j1wITJAvIaDuPbB1qwZkQVY9BrCPkKDns4+5SHrTm+VekI7IAS6LjcFEz/w8xWAhdu5nniThYGuuhVurhInIew9mhdlTm4VuOKW2h4zHyH7QPQOuSqzIk4KmgqGIXrimc+aR1yVeYooVZVMQZfwVZaR+iqa/UJTMLfKgW3foJXugIIWTE0qsCyLAAAAABJRU5ErkJggg==",
+        "type": "esriPMS",
+        "url": "9379a00b79bb62e584bd09075c9d1d0a",
+        "width": 11,
+        "xoffset": 0,
+        "yoffset": 0
+       },
+       "values": [
+        [
+         "5"
+        ]
+       ]
+      },
+      {
+       "description": "Underground Hydrant",
+       "label": "Underground Hydrant",
+       "symbol": {
+        "angle": 0,
+        "contentType": "image/png",
+        "height": 11,
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABGUlEQVQokaWSMU7DQBBFX5FLkIYOujQOTSqEhJQiPgXSpkVKjbRR6hwg7jiDKag4AW64ApL3GmiUP85ADA0jjbwe7/ue+bsT/hGTkVoCaq1XQAcUIGv9K9xqQy0RW/dAo/cchL/BrTbZs1KugXfVG4m1LuBwUtHSIu+AO2jfoDzBQUKd0oQ7h+vQTvUMq3u9PAA3wPL056xu5meGbeDg4AcwU1p9D3N9KrHt3tu/gqmDS+BVsOpJs/cRdoOmmjvNAmhxfTKq0b4BLq66hnIp2EGb9fYIEUwd4ByLZs4GqgXwCTwey0mfL4BthP0I3FH2yh9how0/im7bPH7W3mIMv7ajN8wFTN3O0XwwV80ce75EcAz2Efw8/4wvBc9J3vSdcS4AAAAASUVORK5CYII=",
+        "type": "esriPMS",
+        "url": "00337b84b204c624440f43bb48563105",
+        "width": 11,
+        "xoffset": 0,
+        "yoffset": 0
+       },
+       "values": [
+        [
+         "4"
+        ]
+       ]
+      },
+      {
+       "description": "Private Hydrant",
+       "label": "Private Hydrant",
+       "symbol": {
+        "angle": 0,
+        "contentType": "image/png",
+        "height": 11,
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABEUlEQVQokWNhoACw4BDfzMDA4IPE38LAwOBLrGaybTZuaLCS9PFRAnOeP//K0NZ20vj48WdSDAwMz/BpNt62LbjB01PBGFnQx0dJcvXqW2fCwjZLYdMM8iMDyEZ0jTAQGqom6eAge+bAgcfPoUK+MM3gwIE5FQTOnn3JsGXLPYa0ND0GSUlusFhPj72xickSvH4GA5DGhoZjDM+efWGYOdMVqxoWZA4ocGAAZCNIo6+vMlZ5ZM2geASHKihwQGyQU9FtXLv29lmQGeiawQkAFB2gUAUFDoouBgaGhQuvnV2w4IofcnSh+/kZKDpAoQoKHJAAyKkgG9E1YtMMBqDoQA5VqFNRNOLUTCzApRkjE2ADAL1ZZPNP6Kn6AAAAAElFTkSuQmCC",
+        "type": "esriPMS",
+        "url": "d818dcb040cd61c203fdb59eef038b5a",
+        "width": 11,
+        "xoffset": 0,
+        "yoffset": 0
+       },
+       "values": [
+        [
+         "2"
+        ]
+       ]
+      },
+      {
+       "description": "Private Underground Hydrant",
+       "label": "Private Underground Hydrant",
+       "symbol": {
+        "angle": 0,
+        "contentType": "image/png",
+        "height": 11,
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABHElEQVQokaWSMW7DMAxF35BL1HuWeJS2DJkD2GvmTO6YK7BHyJhcQwVyCfkQWaxrFKxJQ0HdLiUgWCb0vshPbfhHbFZyA9DbvgNGoABi+1/hZAd6E9H9BNztXyrhFzjZIf0GW+9AtvzdxJILODxYUpeGXK9wPJIeD8rlws2ERlsqPDrcV+WElOg67RbYbmG/hxiXm8WqiT8ME+Hm4DhCCPPSvAjRjpW67MnL3+1oHIwRcp5hyw/W+1TDblBjfQ8KOKjRtotRCjc1XFz1dKLkPMMOaiFt+w35VF5GJXVSzREhHA7wfML5vEwE4A34qGEfgTuqBq2F1rJcVLut/fisvcQ6/NmuvjAXUHWdo/qgrqo5+v2swTXYW/B5/hlfJjdYezwtt4cAAAAASUVORK5CYII=",
+        "type": "esriPMS",
+        "url": "84f8171294a9f1b09cedf4076cdfebd2",
+        "width": 11,
+        "xoffset": 0,
+        "yoffset": 0
+       },
+       "values": [
+        [
+         "3"
+        ]
+       ]
+      },
+      {
+       "description": "Fire Riser",
+       "label": "Fire Riser",
+       "symbol": {
+        "angle": 0,
+        "contentType": "image/png",
+        "height": 13,
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABEUlEQVQ4ja2U0Q2DMAxE74MlwhowRmGMMkbpGGWM0jFgjbBGZfVOslIHqVL9A4Hk+Xw2NPhTNCfvWgAdgMT7FcD+C8gOX3l98fDB9YPrO4B8BhLEAFOQZAEwANgA9B7WVJRYxlpkAjeW/AWSEoM8AYylfHySDCxvYqmTB8lYlTMGsM4lM+MtbqUiGevle1gCMLMkQUBlpnAVKAWt9bAjgIDJU1mabS4j8XkK/NL71oNWllcaOzvfNme0otVaoJ0dWAJI5rM+gF10pgmMywEEvG8Jm5hs1x4PunOTZiTyxCs7/PR7UHabuhPQ4LoYfiKCmXzzy4bN1Gm+rEM2kKHi2m9Eki27WmyA6LM5BSnKAazGG5oWVQN958wwAAAAAElFTkSuQmCC",
+        "type": "esriPMS",
+        "url": "7d2454c91aaa64230bf28f2349ed8500",
+        "width": 13,
+        "xoffset": 0,
+        "yoffset": 0
+       },
+       "values": [
+        [
+         "1"
+        ]
+       ]
+      }
+     ],
+     "heading": ""
+    }
+   ],
+   "uniqueValueInfos": [
+    {
+     "label": "Hydrant",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 11,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAA30lEQVQokaWTsQ3CMBBFX5EdUFjDGyBFogAmSM8A9IgaiYYNkKjSBip6KtIwBIgt0Dc2GAcDgt/d2S9398/J+ENZIl8DgyDeAMNv4Z8rmwnkhQsuwBJMA13g9A42a5j1wITJAvIaDuPbB1qwZkQVY9BrCPkKDns4+5SHrTm+VekI7IAS6LjcFEz/w8xWAhdu5nniThYGuuhVurhInIew9mhdlTm4VuOKW2h4zHyH7QPQOuSqzIk4KmgqGIXrimc+aR1yVeYooVZVMQZfwVZaR+iqa/UJTMLfKgW3foJXugIIWTE0qsCyLAAAAABJRU5ErkJggg==",
+      "type": "esriPMS",
+      "url": "9379a00b79bb62e584bd09075c9d1d0a",
+      "width": 11,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "5"
+    },
+    {
+     "label": "Underground Hydrant",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 11,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABGUlEQVQokaWSMU7DQBBFX5FLkIYOujQOTSqEhJQiPgXSpkVKjbRR6hwg7jiDKag4AW64ApL3GmiUP85ADA0jjbwe7/ue+bsT/hGTkVoCaq1XQAcUIGv9K9xqQy0RW/dAo/cchL/BrTbZs1KugXfVG4m1LuBwUtHSIu+AO2jfoDzBQUKd0oQ7h+vQTvUMq3u9PAA3wPL056xu5meGbeDg4AcwU1p9D3N9KrHt3tu/gqmDS+BVsOpJs/cRdoOmmjvNAmhxfTKq0b4BLq66hnIp2EGb9fYIEUwd4ByLZs4GqgXwCTwey0mfL4BthP0I3FH2yh9how0/im7bPH7W3mIMv7ajN8wFTN3O0XwwV80ce75EcAz2Efw8/4wvBc9J3vSdcS4AAAAASUVORK5CYII=",
+      "type": "esriPMS",
+      "url": "00337b84b204c624440f43bb48563105",
+      "width": 11,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "4"
+    },
+    {
+     "label": "Private Hydrant",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 11,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABEUlEQVQokWNhoACw4BDfzMDA4IPE38LAwOBLrGaybTZuaLCS9PFRAnOeP//K0NZ20vj48WdSDAwMz/BpNt62LbjB01PBGFnQx0dJcvXqW2fCwjZLYdMM8iMDyEZ0jTAQGqom6eAge+bAgcfPoUK+MM3gwIE5FQTOnn3JsGXLPYa0ND0GSUlusFhPj72xickSvH4GA5DGhoZjDM+efWGYOdMVqxoWZA4ocGAAZCNIo6+vMlZ5ZM2geASHKihwQGyQU9FtXLv29lmQGeiawQkAFB2gUAUFDoouBgaGhQuvnV2w4IofcnSh+/kZKDpAoQoKHJAAyKkgG9E1YtMMBqDoQA5VqFNRNOLUTCzApRkjE2ADAL1ZZPNP6Kn6AAAAAElFTkSuQmCC",
+      "type": "esriPMS",
+      "url": "d818dcb040cd61c203fdb59eef038b5a",
+      "width": 11,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2"
+    },
+    {
+     "label": "Private Underground Hydrant",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 11,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA8AAAAPCAYAAAA71pVKAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABHElEQVQokaWSMW7DMAxF35BL1HuWeJS2DJkD2GvmTO6YK7BHyJhcQwVyCfkQWaxrFKxJQ0HdLiUgWCb0vshPbfhHbFZyA9DbvgNGoABi+1/hZAd6E9H9BNztXyrhFzjZIf0GW+9AtvzdxJILODxYUpeGXK9wPJIeD8rlws2ERlsqPDrcV+WElOg67RbYbmG/hxiXm8WqiT8ME+Hm4DhCCPPSvAjRjpW67MnL3+1oHIwRcp5hyw/W+1TDblBjfQ8KOKjRtotRCjc1XFz1dKLkPMMOaiFt+w35VF5GJXVSzREhHA7wfML5vEwE4A34qGEfgTuqBq2F1rJcVLut/fisvcQ6/NmuvjAXUHWdo/qgrqo5+v2swTXYW/B5/hlfJjdYezwtt4cAAAAASUVORK5CYII=",
+      "type": "esriPMS",
+      "url": "84f8171294a9f1b09cedf4076cdfebd2",
+      "width": 11,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "3"
+    },
+    {
+     "label": "Fire Riser",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 13,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAABIAAAASCAYAAABWzo5XAAAACXBIWXMAAA7EAAAOxAGVKw4bAAABEUlEQVQ4ja2U0Q2DMAxE74MlwhowRmGMMkbpGGWM0jFgjbBGZfVOslIHqVL9A4Hk+Xw2NPhTNCfvWgAdgMT7FcD+C8gOX3l98fDB9YPrO4B8BhLEAFOQZAEwANgA9B7WVJRYxlpkAjeW/AWSEoM8AYylfHySDCxvYqmTB8lYlTMGsM4lM+MtbqUiGevle1gCMLMkQUBlpnAVKAWt9bAjgIDJU1mabS4j8XkK/NL71oNWllcaOzvfNme0otVaoJ0dWAJI5rM+gF10pgmMywEEvG8Jm5hs1x4PunOTZiTyxCs7/PR7UHabuhPQ4LoYfiKCmXzzy4bN1Gm+rEM2kKHi2m9Eki27WmyA6LM5BSnKAazGG5oWVQN958wwAAAAAElFTkSuQmCC",
+      "type": "esriPMS",
+      "url": "7d2454c91aaa64230bf28f2349ed8500",
+      "width": 13,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "1"
+    }
+   ]
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editFieldsInfo": {
+  "creationDateField": "adddttm",
+  "creatorField": "addby",
+  "editDateField": "moddttm",
+  "editorField": "modby"
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1756145574813,
+  "lastEditDate": 1756145574813,
+  "schemaLastEditDate": 1756145574813
+ },
+ "enableNullGeometry": false,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 2229,
+   "wkid": 102645
+  },
+  "xmax": 6426779.475388974,
+  "xmin": 6405298.6732063,
+  "ymax": 1840864.0426298082,
+  "ymin": 1821543.9877660573
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "objectid_1",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "GVUNIQUEID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "gvuniqueid",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "UNITID_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 20,
+   "name": "unitid_1",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "UNITID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 20,
+   "name": "unitid",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Subtype",
+   "defaultValue": 1,
+   "domain": null,
+   "editable": true,
+   "name": "subtype",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "Subtype Name",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "subtype_name",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Owner",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "owner",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "ANGLE",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "angle",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Notes",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "addrqual",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Installation Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "instdate",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Updated Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "updateddate",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Location Description",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "location_1",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FacilityID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "facilityid",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Hydrant Type",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "hydrant_type",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Manufacturer",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "manufacturer",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Barrel Size",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "barrel_size",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Pressure Zone",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "pressure_zone",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Size of Outlets",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "size_of_outlets",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Model #",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "model__",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Serial #",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "serial__",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Packing",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "packing",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Feeder Type",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "feeder_type",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Feeder Length",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "feeder_length",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Service Status",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "service_status",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Ownership",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "ownership",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "As Built",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "as_built",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Valve",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "valve",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DrawingNumber",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "drawingnumber",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DrawingURL_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "drawingurl_1",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DrawingURL_2",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "drawingurl_2",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DrawingURL_3",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "drawingurl_3",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DrawingURL_4",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "drawingurl_4",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_user",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 50,
+   "name": "addby",
+   "nullable": true,
+   "required": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 8,
+   "name": "adddttm",
+   "nullable": true,
+   "precision": 1,
+   "required": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "last_edited_user",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 50,
+   "name": "modby",
+   "nullable": true,
+   "required": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "last_edited_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 8,
+   "name": "moddttm",
+   "nullable": true,
+   "precision": 1,
+   "required": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "globalid",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "length": 38,
+   "name": "globalid",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeGlobalID"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "globalid",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "objectid_1",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__WATER_NE__E316F0B651669020"
+  },
+  {
+   "description": "",
+   "fields": "shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_8267.WATER_NETWORK_PUBLIC_HYDRANT2_Shape_sidx"
+  },
+  {
+   "description": "",
+   "fields": "globalid",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "FDO_globalid"
+  },
+  {
+   "description": "adddttm Field index",
+   "fields": "adddttm",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "adddttmIndex"
+  },
+  {
+   "description": "addby Field index",
+   "fields": "addby",
+   "indexType": "Attribute",
+   "isAscending": false,
+   "isUnique": false,
+   "name": "addbyIndex"
+  },
+  {
+   "description": "moddttm Field index",
+   "fields": "moddttm",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "moddttmIndex"
+  },
+  {
+   "description": "modby Field index",
+   "fields": "modby",
+   "indexType": "Attribute",
+   "isAscending": false,
+   "isUnique": false,
+   "name": "modbyIndex"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 9028,
+ "name": "Hydrant",
+ "objectIdField": "objectid_1",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "82019870697a47a291495959e3762385",
+ "spatialReference": {
+  "latestWkid": 2229,
+  "wkid": 102645
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "subtypeField": "subtype",
+ "subtypes": [
+  {
+   "code": 1,
+   "defaultValues": {
+    "addby": null,
+    "adddttm": null,
+    "addrqual": null,
+    "angle": null,
+    "as_built": null,
+    "barrel_size": null,
+    "drawingnumber": null,
+    "drawingurl_1": null,
+    "drawingurl_2": null,
+    "drawingurl_3": null,
+    "drawingurl_4": null,
+    "facilityid": null,
+    "feeder_length": null,
+    "feeder_type": null,
+    "gvuniqueid": null,
+    "hydrant_type": null,
+    "instdate": null,
+    "location_1": null,
+    "manufacturer": null,
+    "modby": null,
+    "moddttm": null,
+    "model__": null,
+    "owner": null,
+    "ownership": null,
+    "packing": null,
+    "pressure_zone": null,
+    "serial__": null,
+    "service_status": null,
+    "size_of_outlets": null,
+    "subtype": 1,
+    "subtype_name": null,
+    "unitid": null,
+    "unitid_1": null,
+    "updateddate": null,
+    "valve": null
+   },
+   "domains": null,
+   "name": "Fire Riser"
+  },
+  {
+   "code": 2,
+   "defaultValues": {
+    "addby": null,
+    "adddttm": null,
+    "addrqual": null,
+    "angle": null,
+    "as_built": null,
+    "barrel_size": null,
+    "drawingnumber": null,
+    "drawingurl_1": null,
+    "drawingurl_2": null,
+    "drawingurl_3": null,
+    "drawingurl_4": null,
+    "facilityid": null,
+    "feeder_length": null,
+    "feeder_type": null,
+    "gvuniqueid": null,
+    "hydrant_type": null,
+    "instdate": null,
+    "location_1": null,
+    "manufacturer": null,
+    "modby": null,
+    "moddttm": null,
+    "model__": null,
+    "owner": null,
+    "ownership": null,
+    "packing": null,
+    "pressure_zone": null,
+    "serial__": null,
+    "service_status": null,
+    "size_of_outlets": null,
+    "subtype": 2,
+    "subtype_name": null,
+    "unitid": null,
+    "unitid_1": null,
+    "updateddate": null,
+    "valve": null
+   },
+   "domains": null,
+   "name": "Private"
+  },
+  {
+   "code": 3,
+   "defaultValues": {
+    "addby": null,
+    "adddttm": null,
+    "addrqual": null,
+    "angle": null,
+    "as_built": null,
+    "barrel_size": null,
+    "drawingnumber": null,
+    "drawingurl_1": null,
+    "drawingurl_2": null,
+    "drawingurl_3": null,
+    "drawingurl_4": null,
+    "facilityid": null,
+    "feeder_length": null,
+    "feeder_type": null,
+    "gvuniqueid": null,
+    "hydrant_type": null,
+    "instdate": null,
+    "location_1": null,
+    "manufacturer": null,
+    "modby": null,
+    "moddttm": null,
+    "model__": null,
+    "owner": null,
+    "ownership": null,
+    "packing": null,
+    "pressure_zone": null,
+    "serial__": null,
+    "service_status": null,
+    "size_of_outlets": null,
+    "subtype": 3,
+    "subtype_name": null,
+    "unitid": null,
+    "unitid_1": null,
+    "updateddate": null,
+    "valve": null
+   },
+   "domains": null,
+   "name": "Private Underground"
+  },
+  {
+   "code": 4,
+   "defaultValues": {
+    "addby": null,
+    "adddttm": null,
+    "addrqual": null,
+    "angle": null,
+    "as_built": null,
+    "barrel_size": null,
+    "drawingnumber": null,
+    "drawingurl_1": null,
+    "drawingurl_2": null,
+    "drawingurl_3": null,
+    "drawingurl_4": null,
+    "facilityid": null,
+    "feeder_length": null,
+    "feeder_type": null,
+    "gvuniqueid": null,
+    "hydrant_type": null,
+    "instdate": null,
+    "location_1": null,
+    "manufacturer": null,
+    "modby": null,
+    "moddttm": null,
+    "model__": null,
+    "owner": null,
+    "ownership": null,
+    "packing": null,
+    "pressure_zone": null,
+    "serial__": null,
+    "service_status": null,
+    "size_of_outlets": null,
+    "subtype": 4,
+    "subtype_name": null,
+    "unitid": null,
+    "unitid_1": null,
+    "updateddate": null,
+    "valve": null
+   },
+   "domains": null,
+   "name": "Underground"
+  },
+  {
+   "code": 5,
+   "defaultValues": {
+    "addby": null,
+    "adddttm": null,
+    "addrqual": null,
+    "angle": null,
+    "as_built": null,
+    "barrel_size": null,
+    "drawingnumber": null,
+    "drawingurl_1": null,
+    "drawingurl_2": null,
+    "drawingurl_3": null,
+    "drawingurl_4": null,
+    "facilityid": null,
+    "feeder_length": null,
+    "feeder_type": null,
+    "gvuniqueid": null,
+    "hydrant_type": null,
+    "instdate": null,
+    "location_1": null,
+    "manufacturer": null,
+    "modby": null,
+    "moddttm": null,
+    "model__": null,
+    "owner": null,
+    "ownership": null,
+    "packing": null,
+    "pressure_zone": null,
+    "serial__": null,
+    "service_status": null,
+    "size_of_outlets": null,
+    "subtype": 5,
+    "subtype_name": null,
+    "unitid": null,
+    "unitid_1": null,
+    "updateddate": null,
+    "valve": null
+   },
+   "domains": null,
+   "name": "Hydrant"
+  }
+ ],
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": true,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "subtype",
+ "types": [
+  {
+   "domains": {},
+   "id": 5,
+   "name": "Hydrant",
+   "templates": [
+    {
+     "description": "",
+     "drawingTool": "esriFeatureEditToolPoint",
+     "name": "5",
+     "prototype": {
+      "attributes": {
+       "addrqual": null,
+       "angle": null,
+       "as_built": null,
+       "barrel_size": null,
+       "drawingnumber": null,
+       "drawingurl_1": null,
+       "drawingurl_2": null,
+       "drawingurl_3": null,
+       "drawingurl_4": null,
+       "facilityid": null,
+       "feeder_length": null,
+       "feeder_type": null,
+       "gvuniqueid": null,
+       "hydrant_type": null,
+       "instdate": null,
+       "location_1": null,
+       "manufacturer": null,
+       "model__": null,
+       "owner": null,
+       "ownership": null,
+       "packing": null,
+       "pressure_zone": null,
+       "serial__": null,
+       "service_status": null,
+       "size_of_outlets": null,
+       "subtype": 1,
+       "subtype_name": null,
+       "unitid": null,
+       "unitid_1": null,
+       "updateddate": null,
+       "valve": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "domains": {},
+   "id": 4,
+   "name": "Underground Hydrant",
+   "templates": [
+    {
+     "description": "",
+     "drawingTool": "esriFeatureEditToolPoint",
+     "name": "4",
+     "prototype": {
+      "attributes": {
+       "addrqual": null,
+       "angle": null,
+       "as_built": null,
+       "barrel_size": null,
+       "drawingnumber": null,
+       "drawingurl_1": null,
+       "drawingurl_2": null,
+       "drawingurl_3": null,
+       "drawingurl_4": null,
+       "facilityid": null,
+       "feeder_length": null,
+       "feeder_type": null,
+       "gvuniqueid": null,
+       "hydrant_type": null,
+       "instdate": null,
+       "location_1": null,
+       "manufacturer": null,
+       "model__": null,
+       "owner": null,
+       "ownership": null,
+       "packing": null,
+       "pressure_zone": null,
+       "serial__": null,
+       "service_status": null,
+       "size_of_outlets": null,
+       "subtype": 1,
+       "subtype_name": null,
+       "unitid": null,
+       "unitid_1": null,
+       "updateddate": null,
+       "valve": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "domains": {},
+   "id": 2,
+   "name": "Private Hydrant",
+   "templates": [
+    {
+     "description": "",
+     "drawingTool": "esriFeatureEditToolPoint",
+     "name": "2",
+     "prototype": {
+      "attributes": {
+       "addrqual": null,
+       "angle": null,
+       "as_built": null,
+       "barrel_size": null,
+       "drawingnumber": null,
+       "drawingurl_1": null,
+       "drawingurl_2": null,
+       "drawingurl_3": null,
+       "drawingurl_4": null,
+       "facilityid": null,
+       "feeder_length": null,
+       "feeder_type": null,
+       "gvuniqueid": null,
+       "hydrant_type": null,
+       "instdate": null,
+       "location_1": null,
+       "manufacturer": null,
+       "model__": null,
+       "owner": null,
+       "ownership": null,
+       "packing": null,
+       "pressure_zone": null,
+       "serial__": null,
+       "service_status": null,
+       "size_of_outlets": null,
+       "subtype": 1,
+       "subtype_name": null,
+       "unitid": null,
+       "unitid_1": null,
+       "updateddate": null,
+       "valve": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "domains": {},
+   "id": 3,
+   "name": "Private Underground Hydrant",
+   "templates": [
+    {
+     "description": "",
+     "drawingTool": "esriFeatureEditToolPoint",
+     "name": "3",
+     "prototype": {
+      "attributes": {
+       "addrqual": null,
+       "angle": null,
+       "as_built": null,
+       "barrel_size": null,
+       "drawingnumber": null,
+       "drawingurl_1": null,
+       "drawingurl_2": null,
+       "drawingurl_3": null,
+       "drawingurl_4": null,
+       "facilityid": null,
+       "feeder_length": null,
+       "feeder_type": null,
+       "gvuniqueid": null,
+       "hydrant_type": null,
+       "instdate": null,
+       "location_1": null,
+       "manufacturer": null,
+       "model__": null,
+       "owner": null,
+       "ownership": null,
+       "packing": null,
+       "pressure_zone": null,
+       "serial__": null,
+       "service_status": null,
+       "size_of_outlets": null,
+       "subtype": 1,
+       "subtype_name": null,
+       "unitid": null,
+       "unitid_1": null,
+       "updateddate": null,
+       "valve": null
+      }
+     }
+    }
+   ]
+  },
+  {
+   "domains": {},
+   "id": 1,
+   "name": "Fire Riser",
+   "templates": [
+    {
+     "description": "",
+     "drawingTool": "esriFeatureEditToolPoint",
+     "name": "1",
+     "prototype": {
+      "attributes": {
+       "addrqual": null,
+       "angle": null,
+       "as_built": null,
+       "barrel_size": null,
+       "drawingnumber": null,
+       "drawingurl_1": null,
+       "drawingurl_2": null,
+       "drawingurl_3": null,
+       "drawingurl_4": null,
+       "facilityid": null,
+       "feeder_length": null,
+       "feeder_type": null,
+       "gvuniqueid": null,
+       "hydrant_type": null,
+       "instdate": null,
+       "location_1": null,
+       "manufacturer": null,
+       "model__": null,
+       "owner": null,
+       "ownership": null,
+       "packing": null,
+       "pressure_zone": null,
+       "serial__": null,
+       "service_status": null,
+       "size_of_outlets": null,
+       "subtype": 1,
+       "subtype_name": null,
+       "unitid": null,
+       "unitid_1": null,
+       "updateddate": null,
+       "valve": null
+      }
+     }
+    }
+   ]
+  }
+ ],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "objectid_1"
+ },
+ "useStandardizedQueries": true
+}

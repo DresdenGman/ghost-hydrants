@@ -1,0 +1,867 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "allowUpdateWithoutMValues": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "Fire hydrants.  Data from participating cities, assembled internally.",
+ "displayField": "OBJECTID",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "angle": 0,
+    "color": [
+     0,
+     0,
+     139,
+     255
+    ],
+    "outline": {
+     "color": [
+      0,
+      0,
+      139,
+      255
+     ],
+     "width": 0
+    },
+    "size": 8,
+    "style": "esriSMSCircle",
+    "type": "esriSMS",
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1712952579761,
+  "lastEditDate": 1757372776551,
+  "schemaLastEditDate": 1757372776551
+ },
+ "enableNullGeometry": false,
+ "enableZDefaults": true,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 3857,
+   "wkid": 102100
+  },
+  "xmax": -13119952.683151592,
+  "xmin": -13214698.043833524,
+  "ymax": 4081440.8847721545,
+  "ymin": 3989433.3512002914
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID_1",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "OBJECTID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "ADDR",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "ADDR",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "CITY",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "CITY",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "MACS",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 3,
+   "name": "MACS",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Make Code",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "CLOW",
+      "name": "CLOW"
+     },
+     {
+      "code": "DAR",
+      "name": "DAR"
+     },
+     {
+      "code": "GRN",
+      "name": "GREEN"
+     },
+     {
+      "code": "JONES",
+      "name": "JONES"
+     },
+     {
+      "code": "JONES 2 BU",
+      "name": "JONES 2 BUILT UP"
+     },
+     {
+      "code": "JONES 4 BU",
+      "name": "JONES 4 BUILT UP"
+     },
+     {
+      "code": "JONES 6 BU",
+      "name": "JONES 6 BUILT UP"
+     },
+     {
+      "code": "KEY",
+      "name": "KEY"
+     },
+     {
+      "code": "LB",
+      "name": "LB"
+     },
+     {
+      "code": "MUEL",
+      "name": "MUEL"
+     },
+     {
+      "code": "RICH",
+      "name": "RICH"
+     },
+     {
+      "code": "VAN",
+      "name": "VAN"
+     },
+     {
+      "code": "Unknown",
+      "name": "Unknown"
+     }
+    ],
+    "description": "Hydrant Make Code",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "HydrantMakeCode",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 10,
+   "name": "MAKE_CODE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Size Code",
+   "defaultValue": "Unknown",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "2 1/2 S",
+      "name": "2 1/2 S"
+     },
+     {
+      "code": "2 1/2 D",
+      "name": "2 1/2 D"
+     },
+     {
+      "code": "2 1/2 BU",
+      "name": "2 1/2 BU"
+     },
+     {
+      "code": "2 1/2 x4",
+      "name": "2 1/2 x4"
+     },
+     {
+      "code": "4S",
+      "name": "4S"
+     },
+     {
+      "code": "4BU",
+      "name": "4BU"
+     },
+     {
+      "code": "4D",
+      "name": "4D"
+     },
+     {
+      "code": "SPEC",
+      "name": "SPECIAL"
+     },
+     {
+      "code": "SUB-SRF",
+      "name": "SUB SURFACE"
+     },
+     {
+      "code": "Unknown",
+      "name": "Unknown"
+     }
+    ],
+    "description": "Hydrant Size",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "HydrantSize",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 12,
+   "name": "SIZE_CODE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Main Size",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "MAIN_SIZE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Sub Surface Y/N",
+   "defaultValue": "No",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "No",
+      "name": "No"
+     },
+     {
+      "code": "Yes",
+      "name": "Yes"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "Bool",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 3,
+   "name": "SUB_SURFACE_FLAG",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Private",
+   "defaultValue": "No",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "No",
+      "name": "No"
+     },
+     {
+      "code": "Yes",
+      "name": "Yes"
+     }
+    ],
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "Bool",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 5,
+   "name": "Private",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Inspected By",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "INSP_BY",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Inspection Shift A,B,C",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "A",
+      "name": "A"
+     },
+     {
+      "code": "B",
+      "name": "B"
+     },
+     {
+      "code": "C",
+      "name": "C"
+     }
+    ],
+    "description": "Inspection Area",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "InspectionArea",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 1,
+   "name": "INSP_SHIFT",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Inspection Date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "INSP_DATE",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Inspection Status",
+   "defaultValue": "InService",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "InService",
+      "name": "In Service"
+     },
+     {
+      "code": "OutOfService",
+      "name": "Out of Service"
+     },
+     {
+      "code": "NeedsRepair",
+      "name": "Needs Repair"
+     }
+    ],
+    "description": "Hydrant Status",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "HYDSTATUS",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 50,
+   "name": "INSP_STATUS",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Problem",
+   "defaultValue": "NoProblem",
+   "domain": {
+    "codedValues": [
+     {
+      "code": "NoPsi",
+      "name": "No PSI"
+     },
+     {
+      "code": "BadValve",
+      "name": "Bad Valve"
+     },
+     {
+      "code": "Sheared",
+      "name": "Sheared"
+     },
+     {
+      "code": "NoProblem",
+      "name": "No Problem"
+     },
+     {
+      "code": "Dry",
+      "name": "Dry"
+     },
+     {
+      "code": "NoLongerExists",
+      "name": "No Longer Exists"
+     },
+     {
+      "code": "NeedsBottsDot",
+      "name": "Needs Botts Dot"
+     },
+     {
+      "code": "TightStem",
+      "name": "Tight Stem"
+     },
+     {
+      "code": "Other",
+      "name": "Other (add a Comment)"
+     },
+     {
+      "code": "2DamagedThreads",
+      "name": "2\" Damaged Threads"
+     },
+     {
+      "code": "4DamagedThreads",
+      "name": "4\" Damaged Threads"
+     },
+     {
+      "code": "2BentStem",
+      "name": "2\" Bent Stem"
+     },
+     {
+      "code": "4BentStem",
+      "name": "4\" Bent Stem"
+     },
+     {
+      "code": "2TightStem",
+      "name": "2\" Tight Stem"
+     },
+     {
+      "code": "4TightStem",
+      "name": "4\" Tight Stem"
+     },
+     {
+      "code": "NeedsPaint",
+      "name": "Needs Paint"
+     },
+     {
+      "code": "Moved",
+      "name": "Relocated"
+     }
+    ],
+    "description": "Problems with hydrants",
+    "mergePolicy": "esriMPTDefaultValue",
+    "name": "HydProblem",
+    "splitPolicy": "esriSPTDefaultValue",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 30,
+   "name": "PROBLEM",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "First-In District",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 6,
+   "name": "FIRSTIN_DISTRICT",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "HYDRANT_NO",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 254,
+   "name": "HYDRANT_NO",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "LOWPSI",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "LOWPSI",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "HIGHPSI",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "HIGHPSI",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "STATIC",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 254,
+   "name": "STATIC",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "RESIDUAL",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 254,
+   "name": "RESIDUAL",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FLOW_20",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "FLOW_20",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FLOWTEST",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "FLOWTEST",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FIRE_DEPT",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "FIRE_DEPT",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "CONDITION",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 32,
+   "name": "CONDITION",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": true,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID_1",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__VERDUGO___E458E6E762DE3BB2"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_152.VERDUGO_WALL_MAP_WFL1_VERDUGOHYDRANTS_Shape_sidx"
+  },
+  {
+   "description": "CITY_Index",
+   "fields": "CITY",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "CITY_Index"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 3600,
+ "name": "VerdugoHydrants",
+ "objectIdField": "OBJECTID_1",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "287869586ad44810a8469217a63356a5",
+ "spatialReference": {
+  "latestWkid": 3857,
+  "wkid": 102100
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPoint",
+   "name": "VerdugoHydrants",
+   "prototype": {
+    "attributes": {
+     "ADDR": null,
+     "CITY": null,
+     "CONDITION": null,
+     "FIRE_DEPT": null,
+     "FIRSTIN_DISTRICT": null,
+     "FLOWTEST": null,
+     "FLOW_20": null,
+     "HIGHPSI": null,
+     "HYDRANT_NO": null,
+     "INSP_BY": null,
+     "INSP_DATE": null,
+     "INSP_SHIFT": null,
+     "INSP_STATUS": "InService",
+     "LOWPSI": null,
+     "MACS": null,
+     "MAIN_SIZE": null,
+     "MAKE_CODE": null,
+     "OBJECTID": null,
+     "PROBLEM": "NoProblem",
+     "Private": "No",
+     "RESIDUAL": null,
+     "SIZE_CODE": "Unknown",
+     "STATIC": null,
+     "SUB_SURFACE_FLAG": "No"
+    }
+   }
+  }
+ ],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID_1"
+ },
+ "useStandardizedQueries": true,
+ "zDefault": 0
+}
