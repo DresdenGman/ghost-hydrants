@@ -20,3 +20,10 @@ Santa Monica 市公开的 `Water_Network_Public / Hydrant` 图层（1,394 条记
 
 洛杉矶县消防局（LACoFD）全县消防栓图层本身**没有任何日期字段**（只有 OBJECTID 与 HYDRANT_CONFIG），
 因此"县级数据里的幽灵年份"这一假设需要改到各供水机构自己的图层上去检验。
+
+## 数据来源与抓取时间
+
+- 来源：Santa Monica 市 `Water_Network_Public` 图层（FeatureServer/0）的公开 REST 查询；逐条计数原样保存在 `data/raw/browser_captures/`。
+- 抓取时间：2025-12-09。导出文件名带日期，查询参数与响应原文都在该 JSON 里。
+- `instdate` 存的是 Unix 毫秒；1899-12-30 00:00 UTC 对应 `-2209161600000`。
+- 原始数据入库前不改动数值；清洗只做类型与日期分类（见 `analysis/ghostdates.py`）。
