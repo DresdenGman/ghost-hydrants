@@ -1,0 +1,570 @@
+{
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": false,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true
+ },
+ "advancedQueryCapabilities": {
+  "supportsCountDistinct": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsLod": false,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsSqlFormat": false,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": true,
+ "canScaleSymbols": false,
+ "capabilities": "Query,Map,Data",
+ "cimVersion": "2.9.0",
+ "copyrightText": "Los Angeles County Public Works, Mapping & GIS Services (mapping@dpw.lacounty.gov)",
+ "currentVersion": 10.91,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "Pacific Standard Time"
+ },
+ "datesInUnknownTimezone": false,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": true,
+ "description": "This layer contains Legal City boundaries within Los Angeles County. The Landbase is jointly maintained by the Los Angeles County Assessor and the Los Angeles County Department of Public Works.The Los Angeles County Department of Public Works provides the most current shape file of these city boundaries for download at its https://egis-lacounty.hub.arcgis.com/datasets/la-county-city-boundaries/explore?location=34.153321%2C-118.083123%2C9.49. Note: This boundary layer will not line up with the Thomas Brothers\u00ae city layer. Principal attributes include:CITY_NAME: represents the city's name.CITY_TYPE: may be used for definition queries; \"Unincorporated\" or \"City\".FEAT_TYPE: contains the type of feature each polygon represents:Land - Use this value for your definition query if you want to see only land features on your map.Pier - One example is the Santa Monica Pier. Man-made features may be regarded as extensions of the coastline.Breakwater - Examples include the breakwater barriers that protect the Los Angeles Harbor.Water - Polygons with this attribute value represent internal navigable waters. Examples of internal waters are found in the Long Beach Harbor and in Marina del Rey.3NM Buffer - Per the Submerged Lands Act, the seaward boundaries of coastal cities and unincorporated county areas are three nautical miles (a nautical mile is 1852 meters) from the coastline.This product is for information purposes and should not be used for legal, engineering, or survey purposes. County assumes no liability for any errors or omissions.",
+ "displayField": "CITY_NAME",
+ "drawingInfo": {
+  "labelingInfo": [
+   {
+    "allowOverrun": true,
+    "deconflictionStrategy": "dynamic",
+    "labelExpressionInfo": {
+     "expression": "$feature.CITY_LABEL",
+     "title": "Custom"
+    },
+    "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+    "maxScale": 0,
+    "minScale": 100000,
+    "multiPart": "labelLargest",
+    "name": "Class 1",
+    "priority": -1,
+    "removeDuplicates": "none",
+    "repeatLabel": false,
+    "stackAlignment": "dynamic",
+    "stackLabel": true,
+    "stackRowLength": 24,
+    "symbol": {
+     "angle": 0,
+     "backgroundColor": null,
+     "borderLineColor": null,
+     "borderLineSize": null,
+     "color": [
+      230,
+      230,
+      0,
+      255
+     ],
+     "font": {
+      "decoration": "none",
+      "family": "Tahoma",
+      "size": 10,
+      "style": "normal",
+      "weight": "bold"
+     },
+     "haloColor": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "haloSize": 1,
+     "horizontalAlignment": "left",
+     "kerning": true,
+     "rightToLeft": false,
+     "type": "esriTS",
+     "verticalAlignment": "bottom",
+     "xoffset": 0,
+     "yoffset": 0
+    },
+    "useCodedValues": true
+   }
+  ],
+  "renderer": {
+   "authoringInfo": {
+    "colorRamp": {
+     "colorRamps": [
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        182,
+        252,
+        190,
+        255
+       ],
+       "toColor": [
+        182,
+        252,
+        190,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        239,
+        179,
+        252,
+        255
+       ],
+       "toColor": [
+        239,
+        179,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        196,
+        179,
+        255
+       ],
+       "toColor": [
+        252,
+        196,
+        179,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        182,
+        231,
+        252,
+        255
+       ],
+       "toColor": [
+        182,
+        231,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        239,
+        179,
+        255
+       ],
+       "toColor": [
+        252,
+        239,
+        179,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        204,
+        233,
+        255
+       ],
+       "toColor": [
+        252,
+        204,
+        233,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        179,
+        195,
+        252,
+        255
+       ],
+       "toColor": [
+        179,
+        195,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        202,
+        252,
+        236,
+        255
+       ],
+       "toColor": [
+        202,
+        252,
+        236,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        252,
+        234,
+        212,
+        255
+       ],
+       "toColor": [
+        252,
+        234,
+        212,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        225,
+        199,
+        252,
+        255
+       ],
+       "toColor": [
+        225,
+        199,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        234,
+        252,
+        210,
+        255
+       ],
+       "toColor": [
+        234,
+        252,
+        210,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        215,
+        220,
+        252,
+        255
+       ],
+       "toColor": [
+        215,
+        220,
+        252,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        229,
+        252,
+        182,
+        255
+       ],
+       "toColor": [
+        229,
+        252,
+        182,
+        255
+       ],
+       "type": "algorithmic"
+      }
+     ],
+     "type": "multipart"
+    }
+   },
+   "field1": "CITY_TYPE",
+   "fieldDelimiter": ",",
+   "type": "uniqueValue",
+   "uniqueValueInfos": [
+    {
+     "label": "City",
+     "symbol": {
+      "color": [
+       130,
+       130,
+       130,
+       0
+      ],
+      "outline": {
+       "color": [
+        230,
+        230,
+        0,
+        255
+       ],
+       "style": "esriSLSDash",
+       "type": "esriSLS",
+       "width": 2
+      },
+      "style": "esriSFSSolid",
+      "type": "esriSFS"
+     },
+     "value": "City"
+    },
+    {
+     "label": "Unincorporated",
+     "symbol": {
+      "color": [
+       255,
+       255,
+       190,
+       255
+      ],
+      "outline": {
+       "color": [
+        230,
+        230,
+        0,
+        255
+       ],
+       "style": "esriSLSDash",
+       "type": "esriSLS",
+       "width": 2
+      },
+      "style": "esriSFSSolid",
+      "type": "esriSFS"
+     },
+     "value": "Unincorporated"
+    }
+   ]
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -117608900,
+   "falseY": -91881400,
+   "falseZ": -100000,
+   "latestWkid": 2229,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102645,
+   "xyTolerance": 0.003280833333333333,
+   "xyUnits": 3048.0060960121928,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": 6668480.76977338,
+  "xmin": 6199269.20707089,
+  "ymax": 2122084.59991291,
+  "ymin": 1367054.5703872
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "CITY NAME",
+   "domain": null,
+   "length": 25,
+   "name": "CITY_NAME",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "CITY LABEL",
+   "domain": null,
+   "length": 21,
+   "name": "CITY_LABEL",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "ABBREVIATION",
+   "domain": null,
+   "length": 8,
+   "name": "ABBR",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "TOTAL SQUARE MILES",
+   "domain": null,
+   "name": "OF_AREA_SM",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "CITY TYPE",
+   "domain": null,
+   "length": 25,
+   "name": "CITY_TYPE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FEATURE TYPE",
+   "domain": null,
+   "length": 100,
+   "name": "FEAT_TYPE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DISPLAY COLOR",
+   "domain": null,
+   "length": 50,
+   "name": "COLOR_EGIS",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "URL",
+   "domain": null,
+   "length": 50,
+   "name": "URL",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "PHONE",
+   "domain": null,
+   "length": 50,
+   "name": "PHONE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "SHAPE",
+   "domain": null,
+   "name": "SHAPE",
+   "type": "esriFieldTypeGeometry"
+  },
+  {
+   "alias": "SHAPE.AREA",
+   "domain": null,
+   "name": "SHAPE.AREA",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "SHAPE.LEN",
+   "domain": null,
+   "name": "SHAPE.LEN",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryField": {
+  "alias": "SHAPE",
+  "name": "SHAPE",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryProperties": {
+  "shapeAreaFieldName": "SHAPE.AREA",
+  "shapeLengthFieldName": "SHAPE.LEN",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "hasAttachments": false,
+ "hasGeometryProperties": true,
+ "hasLabels": true,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "R2557531_SDE_ROWID_UK"
+  },
+  {
+   "description": "",
+   "fields": "SHAPE",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "A4587_IX1"
+  }
+ ],
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 2000,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "City Boundaries",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "preferredTimeReference": null,
+ "referenceScale": 0.0,
+ "relationships": [],
+ "sourceSpatialReference": {
+  "falseM": 0,
+  "falseX": -117608899.999593,
+  "falseY": -91881399.9997623,
+  "falseZ": 0,
+  "latestWkid": 2229,
+  "mTolerance": 2,
+  "mUnits": 1,
+  "wkid": 102645,
+  "xyTolerance": 0.00169648078169039,
+  "xyUnits": 4715.6443423006,
+  "zTolerance": 0.0002,
+  "zUnits": 1
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelRelation"
+ ],
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

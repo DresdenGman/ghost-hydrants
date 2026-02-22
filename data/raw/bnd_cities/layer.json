@@ -1,0 +1,561 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": true,
+  "supportsReturningGeometryEnvelope": true,
+  "supportsReturningGeometryProperties": true,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false,
+  "supportsTrueCurve": true
+ },
+ "allowGeometryUpdates": true,
+ "allowTrueCurvesUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "Los Angeles County Public Works, Mapping & GIS Services (mapping@dpw.lacounty.gov)",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "<DIV STYLE=\"text-align:Left;\"><DIV><DIV><P><SPAN>This layer contains Legal City boundaries within Los Angeles County. The Landbase is jointly maintained by the Los Angeles County Assessor and the Los Angeles County Department of Public Works.The Los Angeles County Department of Public Works provides the most current shape file of these city boundaries for download at its </SPAN><A href=\"https://egis-lacounty.hub.arcgis.com/datasets/la-county-city-boundaries/explore?location=34.153321%2C-118.083123%2C9.49\"><SPAN>https://egis-lacounty.hub.arcgis.com/datasets/la-county-city-boundaries/explore?location=34.153321%2C-118.083123%2C9.49</SPAN></A><SPAN>. </SPAN></P><P><SPAN>Note: This boundary layer will not line up with the Thomas Brothers\u00ae city layer. </SPAN></P><P><SPAN>Principal attributes include:</SPAN></P><P><SPAN STYLE=\"font-weight:bold;\">CITY_NAME: </SPAN><SPAN>represents the city's name.</SPAN></P><P><SPAN STYLE=\"font-weight:bold;\">CITY_TYPE: </SPAN><SPAN>may be used for definition queries; \"Unincorporated\" or \"City\".</SPAN></P><P><SPAN STYLE=\"font-weight:bold;\">FEAT_TYPE: </SPAN><SPAN>contains the type of feature each polygon represents:</SPAN></P><UL><LI><P><SPAN STYLE=\"font-weight:bold;\">Land </SPAN><SPAN>- Use this value for your definition query if you want to see only land features on your map.</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Pier </SPAN><SPAN>- One example is the Santa Monica Pier. Man-made features may be regarded as extensions of the coastline.</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Breakwater </SPAN><SPAN>- Examples include the breakwater barriers that protect the Los Angeles Harbor.</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">Water </SPAN><SPAN>- Polygons with this attribute value represent internal navigable waters. Examples of </SPAN><SPAN STYLE=\"font-style:italic;\">internal waters </SPAN><SPAN>are found in the Long Beach Harbor and in Marina del Rey.</SPAN></P></LI><LI><P><SPAN STYLE=\"font-weight:bold;\">3NM Buffer </SPAN><SPAN>- Per the Submerged Lands Act, the seaward boundaries of coastal cities and unincorporated county areas are three nautical miles (a nautical mile is 1852 meters) from the coastline.</SPAN></P></LI></UL><P STYLE=\"font-weight:bold;margin:0 0 0 0;\"><SPAN /></P><P STYLE=\"margin:0 0 0 0;\"><SPAN>This product is for information purposes and should not be used for legal, engineering, or survey purposes. County assumes no liability for any errors or omissions.</SPAN></P></DIV></DIV></DIV>",
+ "displayField": "CITY_NAME",
+ "drawingInfo": {
+  "labelingInfo": [
+   {
+    "allowOverrun": true,
+    "deconflictionStrategy": "dynamic",
+    "labelExpressionInfo": {
+     "expression": "$feature.CITY_NAME",
+     "title": "Custom"
+    },
+    "labelPlacement": "esriServerPolygonPlacementAlwaysHorizontal",
+    "maxScale": 0,
+    "minScale": 0,
+    "multiPart": "labelLargest",
+    "name": "Class 1",
+    "priority": -1,
+    "removeDuplicates": "none",
+    "repeatLabel": false,
+    "stackAlignment": "dynamic",
+    "stackLabel": true,
+    "stackRowLength": 24,
+    "symbol": {
+     "angle": 0,
+     "backgroundColor": null,
+     "borderLineColor": null,
+     "borderLineSize": null,
+     "color": [
+      0,
+      112,
+      255,
+      255
+     ],
+     "font": {
+      "decoration": "none",
+      "family": "Tahoma",
+      "size": 10,
+      "style": "normal",
+      "weight": "normal"
+     },
+     "haloColor": [
+      255,
+      255,
+      255,
+      255
+     ],
+     "haloSize": 1,
+     "horizontalAlignment": "left",
+     "kerning": true,
+     "rightToLeft": false,
+     "type": "esriTS",
+     "verticalAlignment": "bottom",
+     "xoffset": 0,
+     "yoffset": 0
+    },
+    "useCodedValues": true
+   }
+  ],
+  "renderer": {
+   "symbol": {
+    "color": [
+     130,
+     130,
+     130,
+     0
+    ],
+    "outline": {
+     "color": [
+      0,
+      92,
+      230,
+      255
+     ],
+     "style": "esriSLSSolid",
+     "type": "esriSLS",
+     "width": 1
+    },
+    "style": "esriSFSSolid",
+    "type": "esriSFS"
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1668018652709,
+  "lastEditDate": 1668018652709,
+  "schemaLastEditDate": 1668018652709
+ },
+ "enableNullGeometry": false,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 2229,
+   "wkid": 102645
+  },
+  "xmax": 6668480.769773379,
+  "xmin": 6273389.861350238,
+  "ymax": 2122084.5999129117,
+  "ymin": 1367054.4560064
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "CITY NAME",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 25,
+   "name": "CITY_NAME",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "CITY LABEL",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 21,
+   "name": "CITY_LABEL",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "ABBREVIATION",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "ABBR",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "AREA SQUARE MILES RECORDED",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "OF_AREA_SM",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "CITY TYPE",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 25,
+   "name": "CITY_TYPE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "FEATURE TYPE",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 100,
+   "name": "FEAT_TYPE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "DISPLAY COLOR",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "name": "COLOR_EGIS",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "URL",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "name": "URL",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "PHONE",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "name": "PHONE",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "created_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "created_date",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "last_edited_date",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "last_edited_date",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Shape__Area",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "Shape__Area",
+   "nullable": true,
+   "sqlType": "sqlTypeDouble",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Shape__Length",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "Shape__Length",
+   "nullable": true,
+   "sqlType": "sqlTypeDouble",
+   "type": "esriFieldTypeDouble"
+  }
+ ],
+ "geometryProperties": {
+  "shapeAreaFieldName": "Shape__Area",
+  "shapeLengthFieldName": "Shape__Length",
+  "units": "esriFeet"
+ },
+ "geometryType": "esriGeometryPolygon",
+ "globalIdField": "",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasGeometryProperties": true,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__CITY_BOU__F4B70D856DBF76A8"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_3435.CITY_BOUNDARIES_AS_OF_083122_EGIS_BOUNDARIES_POLITICAL_EGIS_DPW_CITY_BOUNDARIES_NEW_SCHEMA_Shape_sidx"
+  },
+  {
+   "description": "",
+   "fields": "Shape__Area",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "Shape__Area_Index"
+  },
+  {
+   "description": "",
+   "fields": "Shape__Length",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "Shape__Length_Index"
+  },
+  {
+   "description": "CITY_LABEL_Index",
+   "fields": "CITY_LABEL",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "CITY_LABEL_Index"
+  },
+  {
+   "description": "CITY_NAME_Index",
+   "fields": "CITY_NAME",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "CITY_NAME_Index"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "eGIS_Boundaries_Political.EGIS.DPW_CITY_BOUNDARIES_NEW_SCHEMA",
+ "objectIdField": "OBJECTID",
+ "onlyAllowTrueCurveUpdatesByTrueCurveClients": false,
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "26dcedfba28745ecb20adcd86a7ff731",
+ "spatialReference": {
+  "latestWkid": 2229,
+  "wkid": 102645
+ },
+ "standardMaxRecordCount": 2000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedCurveTypes": [
+  "esriGeometryCircularArc"
+ ],
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportedTrueCurvePbfFeatureEncodings": [
+  "esriCompressedShapeBuffer",
+  "esriDefault"
+ ],
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsMultiScaleGeometry": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPolygon",
+   "name": "eGIS_Boundaries_Political.EGIS.DPW_CITY_BOUNDARIES_NEW_SCHEMA",
+   "prototype": {
+    "attributes": {}
+   }
+  }
+ ],
+ "tileMaxRecordCount": 4000,
+ "trueCurveSupportMode": "OGC",
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID"
+ },
+ "useStandardizedQueries": true
+}

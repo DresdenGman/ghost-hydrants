@@ -1,0 +1,340 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "Los Angeles County\nFire Department\nInformation Management Division\nGeographic Information Systems Section\n5847 Rickenbacker Road\nCommerce, CA.\n90040\nLACoFDGIS@fire.lacounty.gov",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "Fire hydrants within the Los Angeles County Fire Department’s jurisdiction and surrounding areas. Surrounding city/county hydrants are included in the dataset as there is often a need for first responders to assist on large-incident calls in surrounding areas. Data is not spatially accurate as was created for use with Departmental maps built at 1:5600 scale.Last Update: April 2021The data herein is for informational purposes, and may not have been prepared for or be suitable for legal, engineering, or surveying intents. The Los Angeles County Fire Department reserves the right to change, restrict or discontinue access at any time.",
+ "displayField": "HYDRANT_CONFIG",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "symbol": {
+    "angle": 0,
+    "color": [
+     50,
+     161,
+     173,
+     255
+    ],
+    "outline": {
+     "color": [
+      0,
+      0,
+      0,
+      255
+     ],
+     "width": 0.7
+    },
+    "size": 4,
+    "style": "esriSMSCircle",
+    "type": "esriSMS",
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1720252350081,
+  "lastEditDate": 1720252350081,
+  "schemaLastEditDate": 1720252350081
+ },
+ "enableNullGeometry": false,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 2229,
+   "wkid": 102645
+  },
+  "xmax": 6667983.135697216,
+  "xmin": 6278696.917305939,
+  "ymax": 2120877.137224854,
+  "ymin": 1578653.4492698908
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID_1",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "OBJECTID_1",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "HYDRANT_CO",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "HYDRANT_CONFIG",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": false,
+ "hasMetadata": true,
+ "hasStaticData": false,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "",
+   "fields": "OBJECTID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__LACOFD_F__F4B70D85A877BE5A"
+  },
+  {
+   "description": "",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": true,
+   "isUnique": false,
+   "name": "user_3435.LACOFD_FIRE_HYDRANTS_HYD2_Shape_sidx"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 2000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 0,
+ "name": "HYD",
+ "objectIdField": "OBJECTID",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "31f35e95748442afb6302f61a9f19d7d",
+ "spatialReference": {
+  "latestWkid": 2229,
+  "wkid": 102645
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPoint",
+   "name": "HYD",
+   "prototype": {
+    "attributes": {
+     "HYDRANT_CONFIG": null,
+     "OBJECTID_1": null
+    }
+   }
+  }
+ ],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID"
+ },
+ "useStandardizedQueries": true
+}

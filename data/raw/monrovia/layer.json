@@ -1,0 +1,814 @@
+{
+ "advancedEditingCapabilities": {
+  "supportedApplyEditsUploadIDFormats": "JSON,PBF",
+  "supportedSqlFormatsInCalculate": [
+   "standard"
+  ],
+  "supportsApplyEditsbyUploadID": true,
+  "supportsAsyncApplyEdits": true,
+  "supportsMaxTranslations": 10,
+  "supportsReturnEditResults": true,
+  "supportsTranslation": false
+ },
+ "advancedQueryAnalyticCapabilities": {
+  "supportsAsync": true,
+  "supportsLinearRegression": true,
+  "supportsPercentileAnalytic": true,
+  "supportsTrendlineRegression": true
+ },
+ "advancedQueryCapabilities": {
+  "fullTextSearchCapabilities": {
+   "supportsAccentSensitivity": true,
+   "supportsOperator": true,
+   "supportsSearchOperator": true,
+   "supportsStopWords": true
+  },
+  "supportedLodTypes": [
+   "geohash"
+  ],
+  "supportedOperationsWithCacheHint": [
+   "query",
+   "queryTopFilter",
+   "queryAnalytics",
+   "queryAttachments",
+   "queryRelated",
+   "queryBins",
+   "queryPivot"
+  ],
+  "supportedSpatialAggregationStatistics": [
+   "EnvelopeAggregate",
+   "CentroidAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAdvancedQueryRelated": true,
+  "supportsAggIds": true,
+  "supportsApproxPercentileStatistics": true,
+  "supportsCountDistinct": true,
+  "supportsCurrentUserQueries": true,
+  "supportsDefaultSR": true,
+  "supportsDisjointSpatialRel": true,
+  "supportsDistinct": true,
+  "supportsFullTextSearch": true,
+  "supportsHavingClause": true,
+  "supportsISODOW": true,
+  "supportsISOWeek": true,
+  "supportsLod": true,
+  "supportsMaxRecordCountFactor": true,
+  "supportsOrderBy": true,
+  "supportsOutDistance": true,
+  "supportsOutFieldSQLExpression": true,
+  "supportsPagination": true,
+  "supportsPaginationOnAggregatedQueries": true,
+  "supportsPercentileStatistics": true,
+  "supportsQueryAnalytic": true,
+  "supportsQueryBins": true,
+  "supportsQueryPivot": true,
+  "supportsQueryRelatedPagination": true,
+  "supportsQueryWithCacheHint": true,
+  "supportsQueryWithCollation": true,
+  "supportsQueryWithDatumTransformation": true,
+  "supportsQueryWithDistance": true,
+  "supportsQueryWithLodSR": false,
+  "supportsQueryWithResultType": true,
+  "supportsReturningGeometryCentroid": false,
+  "supportsReturningGeometryEnvelope": false,
+  "supportsReturningQueryExtent": true,
+  "supportsSpatialAggregationStatistics": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTimeRelation": true,
+  "supportsTopFeaturesQuery": true,
+  "supportsTranslations": false
+ },
+ "allowGeometryUpdates": true,
+ "cacheMaxAge": 30,
+ "capabilities": "Query",
+ "collation": {
+  "accentSensitive": true,
+  "caseSensitive": false,
+  "locale": "neutral"
+ },
+ "copyrightText": "",
+ "currentVersion": 12,
+ "dateFieldsTimeReference": {
+  "respectsDaylightSaving": false,
+  "timeZone": "UTC",
+  "timeZoneIANA": "Etc/UTC"
+ },
+ "defaultVisibility": true,
+ "description": "Hydrant",
+ "displayField": "AncillaryRole",
+ "drawingInfo": {
+  "renderer": {
+   "description": "",
+   "label": "",
+   "symbol": {
+    "angle": 0,
+    "contentType": "image/png",
+    "height": 11.25,
+    "imageData": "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",
+    "type": "esriPMS",
+    "url": "bb2d123a-c270-4991-9dbc-3f4d101b9cb5",
+    "width": 11.25,
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "type": "simple"
+  },
+  "transparency": 0
+ },
+ "editingInfo": {
+  "dataLastEditDate": 1568046448690,
+  "lastEditDate": 1568046448690,
+  "schemaLastEditDate": 1568046448690
+ },
+ "enableNullGeometry": false,
+ "extent": {
+  "spatialReference": {
+   "latestWkid": 2229,
+   "wkid": 102645
+  },
+  "xmax": 6569036.8764576465,
+  "xmin": 6555275.903132841,
+  "ymax": 1886661.7409490792,
+  "ymin": 1861310.9679334613
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": false,
+   "name": "OBJECTID",
+   "nullable": false,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "AncillaryRole",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "AncillaryRole",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "Enabled",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0,
+      "name": "False"
+     },
+     {
+      "code": 1,
+      "name": "True"
+     }
+    ],
+    "name": "EnabledDomain",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "Enabled",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "FacilityID",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 40,
+   "name": "FacilityID",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Grid_No",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 15,
+   "name": "Grid_No",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Subtype",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "Subtype",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "Status",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Proposed",
+      "name": "Proposed"
+     },
+     {
+      "code": "Act",
+      "name": "Active"
+     },
+     {
+      "code": "Abn",
+      "name": "Abandoned"
+     },
+     {
+      "code": "Dem",
+      "name": "Demolished"
+     },
+     {
+      "code": "Inact",
+      "name": "Inactive"
+     }
+    ],
+    "name": "DomainStatus",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 15,
+   "name": "Status",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Source",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Ab",
+      "name": "AsBuilt/Record Drawing"
+     },
+     {
+      "code": "Atl",
+      "name": "Atlas"
+     },
+     {
+      "code": "GPS",
+      "name": "GPS"
+     },
+     {
+      "code": "CS",
+      "name": "Correction Scan"
+     }
+    ],
+    "name": "DomainSourceDocument",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 15,
+   "name": "Source",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Atlas_No",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 20,
+   "name": "Atlas_No",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Angle",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "Angle",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "Pres_Zone",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Clov_May_Ivy",
+      "name": "Cloverleaf/May/Ivy"
+     },
+     {
+      "code": "Mountain",
+      "name": "Mountain"
+     },
+     {
+      "code": "Ridg_Oak",
+      "name": "Ridgside/Oakglade"
+     },
+     {
+      "code": "Noru_Upper_Clover",
+      "name": "Norumbega/Upper cloverleaf"
+     },
+     {
+      "code": "Emerson",
+      "name": "Emerson"
+     },
+     {
+      "code": "Canyon_Park",
+      "name": "CanyonPark"
+     },
+     {
+      "code": "UNK",
+      "name": "Unknown"
+     },
+     {
+      "code": "40 psi",
+      "name": "40 psi"
+     },
+     {
+      "code": "60 psi",
+      "name": "60 psi"
+     },
+     {
+      "code": "75 psi",
+      "name": "75 psi"
+     },
+     {
+      "code": "130 psi",
+      "name": "130 psi"
+     }
+    ],
+    "name": "DomainPressureZone",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 50,
+   "name": "Pres_Zone",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "WFHNo",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 25,
+   "name": "WFHNo",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "InstallYear",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 255,
+   "name": "InstallYear",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Owner",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": "Monrovia",
+      "name": "City of Monrovia"
+     },
+     {
+      "code": "Priv",
+      "name": "Private"
+     },
+     {
+      "code": "Arcadia",
+      "name": "City of Arcadia"
+     },
+     {
+      "code": "CalAmericanWaterCo",
+      "name": "CalAmericanWaterCo"
+     },
+     {
+      "code": "SoCalWaterCo",
+      "name": "SoCalWaterCo"
+     },
+     {
+      "code": "MWD",
+      "name": "MWD"
+     }
+    ],
+    "name": "DomainOwner",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "length": 255,
+   "name": "Owner",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Manufacturer",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 10,
+   "name": "Manufacturer",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "BarrelDiameter",
+   "defaultValue": null,
+   "domain": {
+    "codedValues": [
+     {
+      "code": 0.625,
+      "name": "5/8 inch"
+     },
+     {
+      "code": 0.75,
+      "name": "3/4 inch"
+     },
+     {
+      "code": 1,
+      "name": "1 inch"
+     },
+     {
+      "code": 1.25,
+      "name": "1-1/4 inch"
+     },
+     {
+      "code": 1.5,
+      "name": "1-1/2 inch"
+     },
+     {
+      "code": 2,
+      "name": "2 inch"
+     },
+     {
+      "code": 2.5,
+      "name": "2-1/2 inch"
+     },
+     {
+      "code": 3,
+      "name": "3 inch"
+     },
+     {
+      "code": 4,
+      "name": "4 inch"
+     },
+     {
+      "code": 5,
+      "name": "5 inch"
+     },
+     {
+      "code": 6,
+      "name": "6 inch"
+     },
+     {
+      "code": 8,
+      "name": "8 inch"
+     },
+     {
+      "code": 9,
+      "name": "9 inch"
+     },
+     {
+      "code": 10,
+      "name": "10 inch"
+     },
+     {
+      "code": 12,
+      "name": "12 inch"
+     },
+     {
+      "code": 14,
+      "name": "14 inch"
+     },
+     {
+      "code": 15,
+      "name": "15 inch"
+     },
+     {
+      "code": 16,
+      "name": "16 inch"
+     },
+     {
+      "code": 16.5,
+      "name": "16-1/2 inch"
+     },
+     {
+      "code": 18,
+      "name": "18 inch"
+     },
+     {
+      "code": 19,
+      "name": "19 inch"
+     },
+     {
+      "code": 20,
+      "name": "20 inch"
+     },
+     {
+      "code": 22,
+      "name": "22 inch"
+     },
+     {
+      "code": 24,
+      "name": "24 inch"
+     },
+     {
+      "code": 30,
+      "name": "30 inch"
+     },
+     {
+      "code": 36,
+      "name": "36 inch"
+     },
+     {
+      "code": 42,
+      "name": "42 inch"
+     },
+     {
+      "code": 48,
+      "name": "48 inch"
+     },
+     {
+      "code": 51,
+      "name": "51 inch"
+     },
+     {
+      "code": 99,
+      "name": "99 inch"
+     }
+    ],
+    "name": "DomainDiameters",
+    "type": "codedValue"
+   },
+   "editable": true,
+   "name": "BarrelDiameter",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "alias": "HSize",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "name": "HSize",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeSingle"
+  },
+  {
+   "alias": "SiteAddress",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 10,
+   "name": "SiteAddress",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "LastExercised",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "LastExercised",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "LastPainted",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 8,
+   "name": "LastPainted",
+   "nullable": true,
+   "precision": 1,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeDate"
+  },
+  {
+   "alias": "Location",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 50,
+   "name": "Location",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Flag",
+   "defaultValue": null,
+   "domain": null,
+   "editable": true,
+   "length": 10,
+   "name": "Flag",
+   "nullable": true,
+   "sqlType": "sqlTypeOther",
+   "type": "esriFieldTypeString"
+  }
+ ],
+ "geometryType": "esriGeometryPoint",
+ "globalIdField": "",
+ "guidFormat": "",
+ "hasAttachments": false,
+ "hasContingentValuesDefinition": false,
+ "hasM": false,
+ "hasStaticData": false,
+ "hasZ": false,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": [
+  {
+   "description": "clustered, unique, primary key",
+   "fields": "OBJECTID",
+   "indexType": "Attribute",
+   "isAscending": true,
+   "isUnique": true,
+   "name": "PK__HYDRANTM__F4B70D8516AD63EB"
+  },
+  {
+   "description": "Shape Index",
+   "fields": "Shape",
+   "indexType": "Spatial",
+   "isAscending": false,
+   "isUnique": false,
+   "name": "user_35836.HYDRANTMAP_WFL_HYDRANT_Shape_sidx"
+  }
+ ],
+ "infoInEstimates": [
+  "extent",
+  "count"
+ ],
+ "isDataVersioned": false,
+ "maxIdsCount": 1000000,
+ "maxRecordCount": 1000,
+ "maxRecordCountFactor": 1,
+ "maxScale": 0,
+ "minScale": 56666,
+ "name": "Hydrant",
+ "objectIdField": "OBJECTID",
+ "preferredTimeReference": null,
+ "queryBinsCapabilities": {
+  "supportedNormalizationTypes": [
+   "boxCox",
+   "field",
+   "inverse",
+   "log",
+   "naturalLog",
+   "percentOfTotal",
+   "squareRoot"
+  ],
+  "supportedStatisticTypes": [
+   "COUNT",
+   "SUM",
+   "AVG",
+   "VAR",
+   "VAR_SAMP",
+   "VAR_POP",
+   "STDDEV",
+   "STDDEV_SAMP",
+   "STDDEV_POP",
+   "MIN",
+   "MAX",
+   "PERCENTILE_CONT",
+   "PERCENTILE_DISC",
+   "APPROX_PERCENTILE_CONT",
+   "APPROX_PERCENTILE_DISC",
+   "CentroidAggregate",
+   "EnvelopeAggregate",
+   "ConvexHullAggregate"
+  ],
+  "supportsAsync": true,
+  "supportsAutoIntervalBin": true,
+  "supportsClassificationBin": true,
+  "supportsDateBin": true,
+  "supportsFirstDayOfWeek": true,
+  "supportsFixedBoundariesBin": true,
+  "supportsFixedIntervalBin": true,
+  "supportsNormalization": true,
+  "supportsReturnFullIntervalBin": true,
+  "supportsReturnStackValueRange": true,
+  "supportsSnapToData": true,
+  "supportsSplitBy": true,
+  "supportsStackBy": true
+ },
+ "relationships": [],
+ "serviceItemId": "a4bbaaec97e14097bc86cc034a88a923",
+ "spatialReference": {
+  "latestWkid": 2229,
+  "wkid": 102645
+ },
+ "standardMaxRecordCount": 16000,
+ "standardMaxRecordCountNoGeometry": 32000,
+ "supportedAppendFormats": "sqlite,geoPackage,shapefile,filegdb,featureCollection,geojson,csv,excel,jsonl,featureService,pbf",
+ "supportedAppendSourceFilterFormats": "sqlite,geoPackage,shapefile,filegdb,featureService",
+ "supportedContingentValuesFormats": "JSON, PBF",
+ "supportedConvertContentFormats": "LayerEditCollection,FeatureCollection",
+ "supportedConvertFileFormats": "JSON,PBF,Parquet",
+ "supportedExportFormats": "csv,shapefile,sqlite,geoPackage,filegdb,featureCollection,geojson,kml,excel,parquet",
+ "supportedOperationsWithCollation": "query,addField,updateField",
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportedSpatialRelationships": [
+  "esriSpatialRelIntersects",
+  "esriSpatialRelContains",
+  "esriSpatialRelCrosses",
+  "esriSpatialRelEnvelopeIntersects",
+  "esriSpatialRelIndexIntersects",
+  "esriSpatialRelOverlaps",
+  "esriSpatialRelTouches",
+  "esriSpatialRelWithin",
+  "esriSpatialRelDisjoint",
+  "esriSpatialRelRelation"
+ ],
+ "supportedSyncDataOptions": 49412,
+ "supportsASyncCalculate": true,
+ "supportsAdvancedQueries": true,
+ "supportsAppend": true,
+ "supportsApplyEditsWithGlobalIds": false,
+ "supportsAttachmentsByUploadId": true,
+ "supportsAttachmentsResizing": true,
+ "supportsCalculate": true,
+ "supportsColumnStoreIndex": true,
+ "supportsContingentValues": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsEditingContingentValues": true,
+ "supportsExceedsLimitStatistics": true,
+ "supportsFieldDescriptionProperty": true,
+ "supportsFieldGroups": true,
+ "supportsLayerOverrides": true,
+ "supportsQuantizationEditMode": true,
+ "supportsReturningQueryGeometry": true,
+ "supportsRollbackOnFailureParameter": true,
+ "supportsStatistics": true,
+ "supportsTilesAndBasicQueriesMode": true,
+ "supportsTruncate": true,
+ "supportsValidateSql": true,
+ "templates": [
+  {
+   "description": "",
+   "drawingTool": "esriFeatureEditToolPoint",
+   "name": "Hydrant",
+   "prototype": {
+    "attributes": {
+     "AncillaryRole": null,
+     "Angle": 0,
+     "Atlas_No": null,
+     "BarrelDiameter": null,
+     "Enabled": 1,
+     "FacilityID": null,
+     "Flag": null,
+     "Grid_No": null,
+     "HSize": null,
+     "InstallYear": null,
+     "LastExercised": null,
+     "LastPainted": null,
+     "Location": null,
+     "Manufacturer": null,
+     "Owner": "Monrovia",
+     "Pres_Zone": null,
+     "SiteAddress": null,
+     "Source": "Ab",
+     "Status": "Act",
+     "Subtype": null,
+     "WFHNo": null
+    }
+   }
+  }
+ ],
+ "tileMaxRecordCount": 8000,
+ "type": "Feature Layer",
+ "typeIdField": "",
+ "types": [],
+ "uniqueIdField": {
+  "isSystemMaintained": true,
+  "name": "OBJECTID"
+ },
+ "useStandardizedQueries": true
+}

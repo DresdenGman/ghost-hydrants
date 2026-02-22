@@ -1,0 +1,520 @@
+{
+ "advancedQueryCapabilities": {
+  "supportsCountDistinct": true,
+  "supportsDistinct": true,
+  "supportsHavingClause": true,
+  "supportsOrderBy": true,
+  "supportsPagination": true,
+  "supportsQueryWithDistance": true,
+  "supportsReturningQueryExtent": true,
+  "supportsSqlExpression": true,
+  "supportsStatistics": true,
+  "supportsTrueCurve": true,
+  "useStandardizedQueries": true
+ },
+ "archivingInfo": {
+  "startArchivingMoment": -1,
+  "supportsQueryWithHistoricMoment": false
+ },
+ "canModifyLayer": false,
+ "canScaleSymbols": false,
+ "capabilities": "Map,Query,Data",
+ "cimVersion": "2.4.0",
+ "copyrightText": "",
+ "currentVersion": 10.71,
+ "dateFieldsTimeReference": null,
+ "defaultSubtypeCode": null,
+ "defaultVisibility": false,
+ "description": "",
+ "displayField": "SIZE_CODE",
+ "drawingInfo": {
+  "labelingInfo": null,
+  "renderer": {
+   "authoringInfo": {
+    "colorRamp": {
+     "colorRamps": [
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        90,
+        44,
+        156,
+        255
+       ],
+       "toColor": [
+        90,
+        44,
+        156,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        99,
+        133,
+        40,
+        255
+       ],
+       "toColor": [
+        99,
+        133,
+        40,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        156,
+        34,
+        52,
+        255
+       ],
+       "toColor": [
+        156,
+        34,
+        52,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        55,
+        154,
+        176,
+        255
+       ],
+       "toColor": [
+        55,
+        154,
+        176,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        150,
+        60,
+        120,
+        255
+       ],
+       "toColor": [
+        150,
+        60,
+        120,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        140,
+        90,
+        29,
+        255
+       ],
+       "toColor": [
+        140,
+        90,
+        29,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        67,
+        103,
+        176,
+        255
+       ],
+       "toColor": [
+        67,
+        103,
+        176,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        49,
+        163,
+        125,
+        255
+       ],
+       "toColor": [
+        49,
+        163,
+        125,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        43,
+        173,
+        50,
+        255
+       ],
+       "toColor": [
+        43,
+        173,
+        50,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        171,
+        150,
+        82,
+        255
+       ],
+       "toColor": [
+        171,
+        150,
+        82,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        138,
+        80,
+        69,
+        255
+       ],
+       "toColor": [
+        138,
+        80,
+        69,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        176,
+        42,
+        176,
+        255
+       ],
+       "toColor": [
+        176,
+        42,
+        176,
+        255
+       ],
+       "type": "algorithmic"
+      },
+      {
+       "algorithm": "esriCIELabAlgorithm",
+       "fromColor": [
+        36,
+        53,
+        138,
+        255
+       ],
+       "toColor": [
+        36,
+        53,
+        138,
+        255
+       ],
+       "type": "algorithmic"
+      }
+     ],
+     "type": "multipart"
+    }
+   },
+   "defaultLabel": "All Others",
+   "defaultSymbol": {
+    "angle": 0,
+    "contentType": "image/png",
+    "height": 10,
+    "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAi0lEQVQokWNhIBOwUKxRT0/ZiYuLVQCf4hcvfpx78ODBAxSNxcUR5XFx7m74NKaldWfPnv1gGnWcShWNz569YXB1LWJwczNl6O/PJV7j48evGK5de8DAwsJMmo3m5loMJ07MYJCTEydNI0wzPkB54Ny9++T12rUHL+FT/OfPn7cYGpuaFsaQZSOpAAB3rSrvxNk9DgAAAABJRU5ErkJggg==",
+    "type": "esriPMS",
+    "url": "2ce162778710960c5e4f7302986006e4",
+    "width": 10,
+    "xoffset": 0,
+    "yoffset": 0
+   },
+   "field1": "SIZE_CODE",
+   "fieldDelimiter": ",",
+   "type": "uniqueValue",
+   "uniqueValueInfos": [
+    {
+     "label": "2 1/2 D",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAi0lEQVQokWNhIBOwUKxRWlnPiYWVSwCf4p8/Xpx78eDBAxSN7oFF5RYuMW74NC6akJ794sHcadRxKlU0fnj7jKG/0oNB29iVISy9l3iN718/YXj+6BoDMzMzaTYqapgxVE44xiAkJkuaRphmfIDywHn14s7rc0fWXcKn+P+/f28xNG5Z0hJDlo2kAgCLNCsagq0FNgAAAABJRU5ErkJggg==",
+      "type": "esriPMS",
+      "url": "1f9220105d0414c7661b77365a55de00",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2 1/2 D"
+    },
+    {
+     "label": "2 1/2 DX4S",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAjElEQVQokWNhIBOwUKxRWU/ZiZOLUwCf4i8vvpx78ODBAxSNsUVR5V4xHm74NLamd2Q/mPtgGnWcShWNr5+9YcjxyGewcDVnKOzNI17jyyevGO5fe8DAzIzbQVhldMy0GOYdm80gIStOmkaYZnyA8sB5cufp673rDlzCp/jvvz9vMTTOaZkXQ5aNpAIAzm8rI0aNSbAAAAAASUVORK5CYII=",
+      "type": "esriPMS",
+      "url": "5e127f95529abf3c391c096f21101d71",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2 1/2 DX4S"
+    },
+    {
+     "label": "2 1/2 S",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAgUlEQVQokWNhIBOwUK5RT9mJgYtTAK/qF1/OMTx48ABVY3FUOUOchxtejWkd2QyzH0yjklOpovHZGwYG13wGBjdzBob+PBI0Pn7FwHDtAQMDC24HYZcx12JgODGbgUFOnESNMM14ABUC5+7T1wxrD1zCq/rPn7eYGpvmxZBnI4kAABF+HwWwwyN3AAAAAElFTkSuQmCC",
+      "type": "esriPMS",
+      "url": "292cbdb76bc98985c27f95e2726470b8",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2 1/2 S"
+    },
+    {
+     "label": "2 1/2 S BU",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAh0lEQVQokWNhIBOwUKxRW5vBiZ2dQQCf4nfvGM49eMDwAEVjejpDeUgIgxs+jaWlDNkPHjBMo45TqaLx5UsGhvBwBgZ7ewaGxkYSND59ysBw6xYDAzMziTYaGTEwbNnCwCAtTaJGmGZ8gPLAefCA4fXWrQyX8Cn++5fhLYbGvj6GGLJsJBUAAMODH0f4xcc7AAAAAElFTkSuQmCC",
+      "type": "esriPMS",
+      "url": "9665f28345ec71d1fc6f819004ebc1d4",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2 1/2 S BU"
+    },
+    {
+     "label": "2 1/2 X 4D",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAi0lEQVQokWNhIBOwUKxRT5nHiYuTQQCf4hdf/px78ODHAxSNRbGy5THekm74NKa3X8ue++DFNOo4lSoan73+yeCRfYHB1UKIobdIlXiNT17+ZLh2/ysDMwsjaTaa6fAxHJtvwiArwUGaRphmfIDywLnz9MfrdfteX8Kn+N8vprcYGltm348hy0ZSAQC8UyoIj80eMgAAAABJRU5ErkJggg==",
+      "type": "esriPMS",
+      "url": "c019776bd46402f24b76a1e8d6d81947",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "2 1/2 X 4D"
+    },
+    {
+     "label": "4 S BU",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAjElEQVQokWNhIBOwUKxRT1nZiYuVRwCf4hc/Pp578ODBAxSNRYGJ5TEuPm74NKZPaMqe++DBNOo4lSoan719zeBRmc7gamzJ0JteSrzGJ69fMFx7dI+BmRm3g7DKmGnoMhybsJhBVkySNI0wzfgA5YFz58Xj1+uO7LmET/G/f3/fYmhsWTIzhiwbSQUAxdIrJFZ/IAcAAAAASUVORK5CYII=",
+      "type": "esriPMS",
+      "url": "d4bcf26d4f95efde41a14e400317df4b",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "4 S BU"
+    },
+    {
+     "label": "4D",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAi0lEQVQokWNhIBOwUKxRT1zPiZ2VSwCf4tdfXpx78OHBAxSN+RZF5dG6MW74NGZsSc9ecGHuNOo4lSoan39+xuC11IPBRcmVodutl3iNTz49Ybj+5hoDCxMzaTaaSpsxHE48xiDLL0uaRphmfIDywLn37s7r9dfXXcKn+N//f28xNLYebokhy0ZSAQDpyCrInwN0JAAAAABJRU5ErkJggg==",
+      "type": "esriPMS",
+      "url": "2bafea86d6d624c7ef6bc9e1dc3d90d8",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "4D"
+    },
+    {
+     "label": "4S",
+     "symbol": {
+      "angle": 0,
+      "contentType": "image/png",
+      "height": 10,
+      "imageData": "iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAAjElEQVQokWNhIBOwUKxRXF7PiYmTSwCf4u8fXpz78OLBAxSNRkHF5VqOcW74NO6ekpb94cXsadRxKlU0fnn3jGFNrSuDgqEbg0NKP/EaP795zPD28TUGJmbcDsIqI6lmzhDVc4KBT1SONI0wzfgA5YHz/sXd17ePrb2ET/G/v3/eYmg8sbwphiwbSQUAeXwrG5NFigkAAAAASUVORK5CYII=",
+      "type": "esriPMS",
+      "url": "18d05c968314d07d075c42337e0c4ab8",
+      "width": 10,
+      "xoffset": 0,
+      "yoffset": 0
+     },
+     "value": "4S"
+    }
+   ]
+  },
+  "scaleSymbols": true,
+  "transparency": 0
+ },
+ "extent": {
+  "spatialReference": {
+   "falseM": -100000,
+   "falseX": -20037700,
+   "falseY": -30241100,
+   "falseZ": -100000,
+   "latestWkid": 3857,
+   "mTolerance": 0.001,
+   "mUnits": 10000,
+   "wkid": 102100,
+   "xyTolerance": 0.001,
+   "xyUnits": 148923141.92838538,
+   "zTolerance": 0.001,
+   "zUnits": 10000
+  },
+  "xmax": -13153098.467139183,
+  "xmin": -13210765.235453416,
+  "ymax": 4074450.4901891476,
+  "ymin": 3988999.761636165
+ },
+ "fields": [
+  {
+   "alias": "OBJECTID",
+   "domain": null,
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "alias": "HYDRTS_ID",
+   "domain": null,
+   "name": "HYDRTS_ID",
+   "type": "esriFieldTypeInteger"
+  },
+  {
+   "alias": "SIZE_CODE",
+   "domain": null,
+   "length": 10,
+   "name": "SIZE_CODE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "MAKE_CODE",
+   "domain": null,
+   "length": 10,
+   "name": "MAKE_CODE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "MAKE_DESCRIPTION",
+   "domain": null,
+   "length": 50,
+   "name": "MAKE_DESCRIPTION",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "MAIN_SIZE",
+   "domain": null,
+   "name": "MAIN_SIZE",
+   "type": "esriFieldTypeSmallInteger"
+  },
+  {
+   "alias": "TOOLTIP",
+   "domain": null,
+   "length": 97,
+   "name": "TOOLTIP",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "NLA_URL",
+   "domain": null,
+   "length": 54,
+   "name": "NLA_URL",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "alias": "Shape",
+   "domain": null,
+   "name": "Shape",
+   "type": "esriFieldTypeGeometry"
+  }
+ ],
+ "geometryField": {
+  "alias": "Shape",
+  "name": "Shape",
+  "type": "esriFieldTypeGeometry"
+ },
+ "geometryType": "esriGeometryPoint",
+ "hasAttachments": false,
+ "hasLabels": false,
+ "hasMetadata": true,
+ "htmlPopupType": "esriServerHTMLPopupTypeAsHTMLText",
+ "id": 0,
+ "indexes": null,
+ "isDataArchived": false,
+ "isDataVersioned": false,
+ "maxRecordCount": 1000,
+ "maxScale": 0,
+ "minScale": 18057,
+ "name": "Fire Hydrants (DWP)",
+ "ownershipBasedAccessControlForFeatures": {
+  "allowOthersToQuery": true
+ },
+ "parentLayer": null,
+ "relationships": [],
+ "sourceSpatialReference": {
+  "falseM": -100000,
+  "falseX": -117608900,
+  "falseY": -91881400,
+  "falseZ": -100000,
+  "latestWkid": 2229,
+  "mTolerance": 0.001,
+  "mUnits": 10000,
+  "wkid": 102645,
+  "xyTolerance": 0.003280833333333333,
+  "xyUnits": 3048.0060960121928,
+  "zTolerance": 0.001,
+  "zUnits": 10000
+ },
+ "subLayers": [],
+ "subtypeField": null,
+ "subtypeFieldName": null,
+ "subtypes": [],
+ "supportedQueryFormats": "JSON, geoJSON, PBF",
+ "supportsAdvancedQueries": true,
+ "supportsCoordinatesQuantization": true,
+ "supportsDatumTransformation": true,
+ "supportsDynamicLegends": true,
+ "supportsStatistics": true,
+ "type": "Feature Layer",
+ "typeIdField": null,
+ "useStandardizedQueries": true
+}

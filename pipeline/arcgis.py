@@ -5,12 +5,20 @@ UA = "ghost-hydrants-research/1.0 (+reproducible open-data study)"
 
 
 def get_json(url, params=None, retries=4, timeout=120):
+    """GET for short queries; POST (form-encoded) when the query string is long,
+    because servers reject long objectIds lists in a URL (HTTP 400/404)."""
+    data = None
     if params:
-        url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+        enc = urllib.parse.urlencode(params)
+        if len(enc) > 1500:
+            data = enc.encode()
+        else:
+            url = url + ("&" if "?" in url else "?") + enc
     last = None
     for i in range(retries):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            req = urllib.request.Request(url, data=data, headers={"User-Agent": UA,
+                **({"Content-Type": "application/x-www-form-urlencoded"} if data else {})})
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 body = r.read()
             j = json.loads(body)
@@ -29,11 +37,12 @@ def get_bytes(url, timeout=300):
         return r.read(), dict(r.headers)
 
 
-def fetch_all_features(layer_url, out_sr=4326, chunk=500, where="1=1", max_offset=None):
+def fetch_all_features(layer_url, out_sr=4326, chunk=500, where="1=1", max_offset=None, extra=None):
     """Fetch every feature by objectId chunks (works without pagination support).
     Returns (layer_meta, features). Dates stay as raw epoch milliseconds."""
     meta = get_json(layer_url, {"f": "json"})
-    ids = get_json(layer_url + "/query", {"where": where, "returnIdsOnly": "true", "f": "json"})
+    extra = extra or {}
+    ids = get_json(layer_url + "/query", {"where": where, "returnIdsOnly": "true", "f": "json", **extra})
     oid_field = ids.get("objectIdFieldName") or meta.get("objectIdField")
     oids = sorted(ids.get("objectIds") or [])
     feats = []
@@ -47,6 +56,15 @@ def fetch_all_features(layer_url, out_sr=4326, chunk=500, where="1=1", max_offse
         feats.extend(j.get("features", []))
         time.sleep(0.3)
     return meta, oid_field, oids, feats
+
+
+def resolve_layer(service_url, name_contains=""):
+    """Return the URL of the first layer in a service whose name contains name_contains."""
+    svc = get_json(service_url.rstrip("/"), {"f": "json"})
+    for lyr in svc.get("layers", []):
+        if name_contains.lower() in lyr.get("name", "").lower():
+            return service_url.rstrip("/") + "/" + str(lyr["id"])
+    raise RuntimeError(f"no layer matching {name_contains!r} in {service_url}")
 
 
 def write_gz_json(path, obj):
