@@ -59,3 +59,25 @@ def classify(ms):
     if y is not None:
         return "decade_jan1" if y % 10 == 0 else "year_only_jan1"
     return "precise"
+
+
+def classify_year(v):
+    """Classify a year stored as an integer or text (InstallYear, YearInstalled ...)."""
+    if v is None:
+        return "null"
+    s = str(v).strip()
+    if s == "" or s.lower() in {"none", "null", "unknown", "unk", "n/a", "na"}:
+        return "null"
+    digits = "".join(ch for ch in s if ch.isdigit())
+    if len(digits) < 4:
+        return "year_zero" if digits in {"0", "00", "000"} else "unparseable"
+    y = int(digits[:4]) if len(digits) >= 4 else None
+    if y == 1899:
+        return "year_1899"
+    if y == 1900:
+        return "year_1900"
+    if y == 1970:
+        return "year_1970"
+    if y < 1850 or y > 2030:
+        return "implausible"
+    return "decade_year" if y % 10 == 0 else "other_year"
