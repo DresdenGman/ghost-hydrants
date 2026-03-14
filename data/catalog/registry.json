@@ -39,7 +39,7 @@
  },
  {
   "slug": "lacdpw_water_hydrant_public",
-  "agency": "LA County Public Works (Water Fire Hydrant public view)",
+  "agency": "LA County Public Works: hydrant positions extracted from Cyclomedia street imagery (Recorded_At = image date)",
   "role": "hydrants",
   "official": true,
   "publisher_account": "RyThomas@dpw.lacounty.gov_lacounty",
@@ -90,7 +90,8 @@
   "official": false,
   "publisher_account": "lcacoa8813",
   "item_title": "Suburban Water",
-  "layer_url": "https://services7.arcgis.com/LpwpAXCmAO9jp13P/arcgis/rest/services/Suburban_Water/FeatureServer/14"
+  "layer_url": "https://services7.arcgis.com/LpwpAXCmAO9jp13P/arcgis/rest/services/Suburban_Water/FeatureServer/14",
+  "exclude": "Coordinates fall in eastern Pennsylvania (median lon -75.59, lat 40.56): a different \"Suburban Water\"; not LA."
  },
  {
   "slug": "accela_2024",
@@ -99,7 +100,8 @@
   "official": false,
   "publisher_account": "jdaoucla",
   "item_title": "Accela 2024",
-  "layer_url": "https://services7.arcgis.com/sTRQ5TEmXeCcMPHO/arcgis/rest/services/Accela_2024/FeatureServer/3"
+  "layer_url": "https://services7.arcgis.com/sTRQ5TEmXeCcMPHO/arcgis/rest/services/Accela_2024/FeatureServer/3",
+  "exclude": "Coordinates centre on Brea / La Habra (median lon -117.889, lat 33.922), mostly Orange County; publisher unidentified."
  },
  {
   "slug": "glendale_verdugo",
@@ -122,7 +124,7 @@
  },
  {
   "slug": "smgov_hydrants_app",
-  "agency": "Hydrant inspection app layer (Santa Monica org account)",
+  "agency": "Multi-agency hydrant inspection app layer hosted in the Santa Monica org (waterDepartment values PWP, Monrovia, GSW, LADWP ...)",
   "role": "hydrants",
   "official": true,
   "publisher_account": "smgov_agoladmin",
