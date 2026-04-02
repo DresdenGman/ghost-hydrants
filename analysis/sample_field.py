@@ -12,7 +12,8 @@ from load import ROOT
 from ghostdates import to_dt
 
 SEED = 20261215
-GHOST_INSTALL = {"ole_1899_12_30", "unix_1970_01_01", "jan1_1900", "year_1899", "year_1900", "year_1970"}
+GHOST_INSTALL = {"ole_1899_12_30", "unix_1970_01_01", "jan1_1900", "far_future", "year_1899", "year_1900", "year_9999"}
+# a bare year 1970 is not a placeholder here: it shows no spike against 1969/1971 (see README)
 
 
 def main():
@@ -25,18 +26,20 @@ def main():
     pick = pool.iloc[order[:25]].copy()
     pick["sample_rank"] = range(1, len(pick) + 1)
 
-    def human(r):
-        try:
-            return to_dt(int(r)).strftime("%Y-%m-%d %H:%M UTC")
-        except Exception:  # noqa: BLE001
-            return r
-    pick["db_install_value"] = pick.install_raw.map(human)
-    cols = ["sample_rank", "source", "object_id", "lat", "lon", "install_field", "install_raw", "db_install_value", "install_class"]
+    def human(row):
+        if row.install_class.startswith("year_"):
+            return f"year {row.install_raw}"
+        return to_dt(int(float(row.install_raw))).strftime("%Y-%m-%d %H:%M UTC")
+    pick["db_install_value"] = pick.apply(human, axis=1)
+    bf = pd.read_csv(os.path.join(ROOT, "results", "lineage_pasadena_backfill.csv"), dtype=str)
+    pick = pick.merge(bf.rename(columns={"FACILITYID": "facility_id", "new_install": "pasadena_2024_copy_install"})[["facility_id", "pasadena_2024_copy_install"]],
+                      on="facility_id", how="left")
+    cols = ["sample_rank", "source", "object_id", "facility_id", "lat", "lon", "install_field", "install_raw", "db_install_value", "install_class", "pasadena_2024_copy_install"]
     d = os.path.join(ROOT, "data", "field")
     os.makedirs(d, exist_ok=True)
     pick.iloc[:15][cols].to_csv(os.path.join(d, "sample_15.csv"), index=False, float_format="%.6f")
     pick.iloc[15:][cols].to_csv(os.path.join(d, "sample_reserve.csv"), index=False, float_format="%.6f")
-    print(f"pool={len(pool)} seed={SEED}")
+    print(f"pool={len(pool)} seed={SEED}", pool.groupby(["source", "install_class"]).size().to_dict())
     print(pick[cols].to_string(index=False))
 
 

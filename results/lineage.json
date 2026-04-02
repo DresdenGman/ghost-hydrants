@@ -1,0 +1,129 @@
+{
+ "pasadena_layers": {
+  "whydrant_rows": 3464,
+  "firegis_rows": 3308,
+  "whydrant_max_modified": "2024-09-17",
+  "firegis_max_modified": "2015-04-16",
+  "whydrant_2999": 3,
+  "firegis_2999": 858
+ },
+ "pasadena_join": {
+  "matched_unique_facility_ids": 3214,
+  "old_copy_2999": 813,
+  "of_those_new_copy_class": {
+   "precise": 754,
+   "decade_jan1": 6,
+   "year_only_jan1": 53
+  },
+  "of_those_new_copy_last_modified_top": [
+   [
+    "2024-05-09",
+    697
+   ],
+   [
+    "2023-03-31",
+    76
+   ],
+   [
+    "2017-01-05",
+    12
+   ],
+   [
+    "2007-11-27",
+    8
+   ],
+   [
+    "2024-05-15",
+    7
+   ]
+  ],
+  "new_copy_years_of_backfilled_quartiles": [
+   1914.0,
+   1932.0,
+   1950.0,
+   1989.0,
+   2023.0
+  ],
+  "other_hydrants_same_install_date_in_both": 0.9321,
+  "whydrant_modified_top": [
+   [
+    "2024-05-09",
+    3208
+   ],
+   [
+    "2023-03-31",
+    148
+   ],
+   [
+    "2024-05-16",
+    20
+   ]
+  ],
+  "createddate_top_both": [
+   [
+    [
+     "2007-04-24",
+     2862
+    ]
+   ],
+   [
+    [
+     "2007-04-24",
+     2946
+    ]
+   ]
+  ]
+ },
+ "app_by_department": {
+  "(blank)": 48288,
+  "GSW": 417,
+  "InfoUnavailable": 384,
+  "LADWP": 42,
+  "Arcadia": 5,
+  "CalAmericanWaterCo": 12,
+  "Monrovia": 1170,
+  "Priv": 26,
+  "SoCalWaterCo": 3,
+  "PWP": 2559,
+  "San Gabriel Valley Water Co.": 1,
+  "SFS": 48
+ },
+ "app_year_9999_by_department": {
+  "Arcadia": 5,
+  "CalAmericanWaterCo": 10,
+  "Monrovia": 48,
+  "Priv": 13
+ },
+ "monrovia_app_vs_city": {
+  "matched": 1130,
+  "city_9999_and_app_9999": 25,
+  "city_9999_app_other": 0,
+  "city_other_app_9999": 6,
+  "neither": 1099,
+  "same_year_string": 0.985
+ },
+ "pasadena_app_vs_firegis": {
+  "matched": 2381,
+  "rows": [
+   {
+    "old_copy_2999": false,
+    "app_year": "a year",
+    "n": 1925
+   },
+   {
+    "old_copy_2999": true,
+    "app_year": "a year",
+    "n": 54
+   },
+   {
+    "old_copy_2999": true,
+    "app_year": "blank",
+    "n": 402
+   }
+  ]
+ },
+ "pasadena_app_vs_whydrant_year_agreement": {
+  "matched_with_app_year": 2144,
+  "share_same_year": 0.9939
+ }
+}

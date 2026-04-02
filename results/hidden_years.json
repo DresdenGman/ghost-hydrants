@@ -1,0 +1,24 @@
+{
+ "records": 1394,
+ "install_1899": 1297,
+ "install_1899_with_serial_year": 988,
+ "install_1899_serial_year_quantiles": [
+  1958.0,
+  1978.0,
+  1981.0,
+  1985.0,
+  1992.0,
+  1995.3000000000002,
+  2015.0
+ ],
+ "install_1899_serial_year_before_1950": 0,
+ "real_install_with_serial_year": 46,
+ "install_minus_serial_median": 10.5,
+ "install_minus_serial_share_ge_0": 0.957,
+ "install_minus_serial_share_within_1y": 0.304,
+ "implausible_serial_years": [
+  "YR 1689",
+  "YR 1612",
+  "YR 1345"
+ ]
+}

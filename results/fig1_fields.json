@@ -1,0 +1,26 @@
+{
+ "install": [
+  "santa_monica.instdate (1391)",
+  "pasadena_whydrant.INSTALLDATE (3464)",
+  "pasadena_firegis.INSTALLDATE (3308)",
+  "lacdpw_sma_hydrants.INSTALLDAT (1670)",
+  "west_covina_mark43.INST_DATE (88)",
+  "west_covina_mark43.installdat (2116)",
+  "west_covina_mark43.INSTALLDATE_RHWD (23)",
+  "malibu_wesesa.INSTALLDAT (969)"
+ ],
+ "maint": [
+  "monrovia.LastExercised (677)",
+  "monrovia.LastPainted (677)",
+  "west_covina_mark43.CHANGEOUT (71)",
+  "west_covina_mark43.DateAccept (36)",
+  "alhambra.CHECKED (957)"
+ ],
+ "year": [
+  "monrovia.InstallYear (1189)",
+  "west_covina_mark43.INS_YEAR (88)",
+  "west_covina_mark43.YearInstal (47)",
+  "sgvwc_fuscoe.YearInstal (294)",
+  "smgov_hydrants_app.year (3489)"
+ ]
+}

@@ -1,110 +1,147 @@
-"""Spatial and jurisdictional tests of where placeholder install dates sit.
+"""Where do placeholder dates sit? Boundaries, attributes and spatial clustering.
 
-1. Contingency tables: install-date class x city (spatial join to city boundaries) and
-   x drinking-water system (State Water Board service areas); chi-square + Cramer's V.
-2. Join-count test on k-nearest-neighbour weights (k=8) inside each source with a mix of
-   placeholder and real dates: do placeholder hydrants sit next to each other more than a
-   random relabelling would give? 9,999 permutations (esda.Join_Counts).
-Writes results/contingency_*.csv and results/joincount.csv.
+Main set = one current layer per agency inside LA County (no duplicate copies):
+  santa_monica, pasadena_whydrant, monrovia, alhambra, west_covina_mark43, lacdpw_sma_hydrants, sgvwc_fuscoe.
+  (pasadena_firegis is an older copy of the Pasadena hydrants and malibu_wesesa a consultant copy
+   overlapping the County Waterworks layer; both are tested on their own, never pooled.)
+
+1. Contingency tables of placeholder class x city and x drinking-water system (chi-square, Cramer's V).
+2. Inside single layers, placeholder vs other by water system, pressure zone or record attributes.
+3. Join-count tests on 8-nearest-neighbour weights, 9,999 permutations, for each layer that mixes
+   placeholder and non-placeholder records: are flagged hydrants next to each other more often
+   than a random relabelling of the same points would give?
+Writes results/contingency_*.csv, results/within_layer_tests.json, results/joincount.csv,
+results/spatial_summary.json and results/points_classified.parquet (used by the figures).
 """
 import gzip, json, os, sys, warnings
 import numpy as np, pandas as pd, geopandas as gpd
 from scipy.stats import chi2_contingency
-from shapely.geometry import shape
+from shapely.geometry import Polygon
+from shapely.ops import unary_union
 sys.path.insert(0, os.path.dirname(__file__))
-from load import ROOT, RAW
+from load import ROOT, RAW, to_frame
+from ghostdates import classify
 warnings.filterwarnings("ignore")
 
-GHOST = {"ole_1899_12_30", "unix_1970_01_01", "jan1_1900", "year_1899", "year_1900", "year_1970"}
 OUT = os.path.join(ROOT, "results")
+MAIN = ["santa_monica", "pasadena_whydrant", "monrovia", "alhambra", "west_covina_mark43", "lacdpw_sma_hydrants", "sgvwc_fuscoe"]
+CLASS_ORDER = ["1899-12-30", "1970-01-01", "2999 / 9999 sentinel", "install date empty", "no placeholder"]
 
 
-def esri_poly_to_gdf(slug):
-    p = os.path.join(RAW, slug, "features.json.gz")
-    if not os.path.exists(p):
-        return None
-    obj = json.load(gzip.open(p, "rt"))
+def esri_polys(slug):
+    obj = json.load(gzip.open(os.path.join(RAW, slug, "features.json.gz"), "rt"))
     geoms, attrs = [], []
     for f in obj["features"]:
-        g = f.get("geometry") or {}
-        if not g.get("rings"):
+        rings = (f.get("geometry") or {}).get("rings")
+        if not rings:
             continue
-        # Esri rings: outer rings clockwise, holes counter-clockwise; build via geojson multipolygon of rings
-        from shapely.geometry import Polygon
-        from shapely.ops import unary_union
-        polys = [Polygon(r) for r in g["rings"] if len(r) >= 4]
-        try:
-            outer = [p for p in polys if not p.exterior.is_ccw]
-            holes = [p for p in polys if p.exterior.is_ccw]
-            geom = unary_union([p.buffer(0) for p in outer])
-            for h in holes:
-                geom = geom.difference(h.buffer(0))
-        except Exception:  # noqa: BLE001
-            geom = unary_union([p.buffer(0) for p in polys])
-        geoms.append(geom); attrs.append(f.get("attributes") or {})
+        polys = [Polygon(r) for r in rings if len(r) >= 4]
+        outer = [q.buffer(0) for q in polys if not q.exterior.is_ccw]  # Esri: outer rings clockwise
+        holes = [q.buffer(0) for q in polys if q.exterior.is_ccw]
+        g = unary_union(outer or [q.buffer(0) for q in polys])
+        for h in holes:
+            g = g.difference(h)
+        geoms.append(g); attrs.append(f.get("attributes") or {})
     return gpd.GeoDataFrame(attrs, geometry=geoms, crs=4326)
 
 
 def cramers_v(tab):
+    tab = tab.loc[tab.sum(axis=1) > 0, tab.sum(axis=0) > 0]
     chi2, p, dof, _ = chi2_contingency(tab)
     n = tab.values.sum(); r, k = tab.shape
-    return chi2, p, dof, (chi2 / (n * (min(r, k) - 1))) ** 0.5
+    return {"chi2": round(float(chi2), 2), "dof": int(dof), "p": float(p), "n": int(n),
+            "cramers_v": round(float((chi2 / (n * (min(r, k) - 1))) ** 0.5), 3)}
 
 
-def name_col(g, prefs):
-    for c in prefs:
-        if c in g.columns:
-            return c
-    return [c for c in g.columns if g[c].dtype == object and c != "geometry"][0]
+def label(r):
+    if r.f_1899:
+        return "1899-12-30"
+    if r.f_1970:
+        return "1970-01-01"
+    if r.f_future or r.f_9999:
+        return "2999 / 9999 sentinel"
+    if r.install_class == "null":
+        return "install date empty"
+    return "no placeholder"
+
+
+def joincount(gdf, flag, k=8, perms=9999, seed=12345):
+    from libpysal.weights import KNN
+    from esda.join_counts import Join_Counts
+    xy = gdf.to_crs(3310)
+    coords = np.column_stack([xy.geometry.x, xy.geometry.y])
+    coords = coords + np.random.default_rng(1).normal(0, 0.01, coords.shape)  # break ties of stacked points
+    w = KNN.from_array(coords, k=k); w.transform = "b"
+    np.random.seed(seed)
+    jc = Join_Counts(np.asarray(flag).astype(int), w, permutations=perms)
+    return {"n": int(len(flag)), "n_flagged": int(np.sum(flag)), "BB_observed": float(jc.bb),
+            "BB_mean_under_permutation": round(float(np.mean(jc.sim_bb)), 1), "BB_ratio": round(float(jc.bb / np.mean(jc.sim_bb)), 2),
+            "p_sim_BB": float(jc.p_sim_bb), "permutations": perms, "k": k}
 
 
 def main():
-    per = pd.read_parquet(os.path.join(OUT, "per_record.parquet"))
-    per = per[per.install_class != "no_field"].dropna(subset=["lon", "lat"])
-    per["ghost"] = per.install_class.isin(GHOST)
-    per["cls3"] = np.where(per.install_class.isin({"ole_1899_12_30", "year_1899"}), "1899-12-30",
-                  np.where(per.install_class.isin({"unix_1970_01_01", "year_1970"}), "1970-01-01",
-                  np.where(per.install_class.isin({"jan1_1900", "year_1900"}), "1900-01-01",
-                  np.where(per.install_class == "null", "null", "real date"))))
+    per = pd.read_parquet(os.path.join(OUT, "per_record.parquet")).dropna(subset=["lon", "lat"])
+    per["cls"] = per.apply(label, axis=1)
     pts = gpd.GeoDataFrame(per, geometry=gpd.points_from_xy(per.lon, per.lat), crs=4326)
+    cities = esri_polys("bnd_cities"); water = esri_polys("bnd_water_systems")
+    for g, col in [(cities, "CITY_NAME"), (water, "WATER_SYSTEM_NAME")]:
+        pts = gpd.sjoin(pts, g[[col, "geometry"]], how="left", predicate="within").drop(columns="index_right")
+        pts = pts[~pts.index.duplicated()]
+    pts["CITY_NAME"] = pts.CITY_NAME.fillna("(outside city polygons)")
+    pts["WATER_SYSTEM_NAME"] = pts.WATER_SYSTEM_NAME.fillna("(no water-system polygon)")
+    pd.DataFrame(pts.drop(columns="geometry")).to_parquet(os.path.join(OUT, "points_classified.parquet"), index=False)
+
     summary = {}
-    for slug, prefs in [("bnd_cities", ["CITY_NAME", "CITY_LABEL", "NAME", "CITY"]),
-                        ("bnd_cities_dpw", ["CITY_NAME", "CITY_LABEL", "NAME"]),
-                        ("bnd_water_systems", ["WATER_SYSTEM_NAME", "WATER_SY_1", "SABL_NAME", "NAME"])]:
-        g = esri_poly_to_gdf(slug)
-        if g is None or g.empty:
-            continue
-        col = name_col(g, prefs)
-        j = gpd.sjoin(pts, g[[col, "geometry"]], how="left", predicate="within")
-        j = j[~j.index.duplicated()]
-        j[col] = j[col].fillna("(outside / unincorporated)")
-        tab = pd.crosstab(j[col], j.cls3)
+    main_pts = pts[pts.source.isin(MAIN)]
+    for col, tag in [("CITY_NAME", "city"), ("WATER_SYSTEM_NAME", "water_system"), ("source", "layer")]:
+        tab = pd.crosstab(main_pts[col], main_pts.cls).reindex(columns=CLASS_ORDER, fill_value=0)
         tab = tab[tab.sum(axis=1) >= 20]
-        tab.to_csv(os.path.join(OUT, f"contingency_{slug}.csv"))
-        keep = tab.loc[:, (tab.sum() > 0)]
-        chi2, p, dof, v = cramers_v(keep)
-        summary[slug] = {"name_field": col, "rows": int(keep.shape[0]), "cols": list(keep.columns),
-                         "n": int(keep.values.sum()), "chi2": float(chi2), "dof": int(dof), "p": float(p), "cramers_v": float(v)}
-        print(slug, summary[slug]); print(tab.to_string())
-    # join counts
-    from libpysal.weights import KNN
-    from esda.join_counts import Join_Counts
-    jc_rows = []
-    for src, s in pts.groupby("source"):
-        s = s[s.cls3 != "null"]
-        k = int(s.ghost.sum())
-        if k < 5 or k > len(s) - 5:
-            continue
-        xy = s.to_crs(3310)
-        coords = np.column_stack([xy.geometry.x, xy.geometry.y])
-        w = KNN.from_array(coords, k=8); w.transform = "b"
-        jc = Join_Counts(s.ghost.astype(int).values, w, permutations=9999)
-        jc_rows.append({"source": src, "n": len(s), "n_placeholder": k, "BB_observed": jc.bb, "BB_expected_perm": float(np.mean(jc.sim_bb)),
-                        "p_sim_bb": jc.p_sim_bb, "BW_observed": jc.bw, "BW_expected_perm": float(np.mean(jc.sim_bw)), "p_sim_bw": jc.p_sim_bw})
-    jcdf = pd.DataFrame(jc_rows)
-    jcdf.to_csv(os.path.join(OUT, "joincount.csv"), index=False)
-    print(jcdf.to_string())
-    json.dump(summary, open(os.path.join(OUT, "contingency_summary.json"), "w"), indent=1)
+        tab.to_csv(os.path.join(OUT, f"contingency_{tag}.csv"))
+        summary[f"contingency_{tag}"] = cramers_v(tab)
+        print(tag, summary[f"contingency_{tag}"]); print(tab.to_string())
+
+    within = []
+
+    def test(name, d, col, flagcol):
+        t = pd.crosstab(d[col].fillna("(blank)").astype(str).str.strip().replace("", "(blank)"), d[flagcol])
+        t = t[t.sum(axis=1) >= 10]
+        r = cramers_v(t); r.update({"test": name, "grouping": col, "table": t.to_dict(orient="index")})
+        within.append(r); print("\n" + name, {k: r[k] for k in ("chi2", "dof", "p", "cramers_v", "n")}); print(t.to_string())
+
+    wc = pts[pts.source == "west_covina_mark43"].copy(); wc["install_empty"] = wc.install_class == "null"
+    test("West Covina layer: install date empty, by water system", wc, "WATER_SYSTEM_NAME", "install_empty")
+    test("West Covina layer: install date empty, by city", wc, "CITY_NAME", "install_empty")
+    mon, _ = to_frame("monrovia")
+    mon["last_exercised"] = np.where(mon.LastExercised.map(classify) == "ole_1899_12_30", "1899-12-30", "empty")
+    test("Monrovia layer: LastExercised 1899-12-30 vs empty, by pressure zone", mon, "Pres_Zone", "last_exercised")
+    al, _ = to_frame("alhambra")
+    al["checked_1899"] = al.CHECKED.map(classify) == "ole_1899_12_30"
+    al["size0_and_blank_city"] = (al.SIZE.fillna(0) == 0) & (al.CITY.fillna("").str.strip() == "")
+    test("Alhambra layer: CHECKED 1899-12-30 vs stub record (size 0 and blank city)", al, "size0_and_blank_city", "checked_1899")
+    sm, _ = to_frame("santa_monica")
+    sm["instdate_1899"] = sm.instdate.map(classify) == "ole_1899_12_30"
+    test("Santa Monica layer: instdate 1899-12-30, by manufacturer", sm, "manufacturer", "instdate_1899")
+    json.dump(within, open(os.path.join(OUT, "within_layer_tests.json"), "w"), indent=1, default=str)
+
+    rows = []
+    specs = [("santa_monica", "real install date (not 1899-12-30)", lambda d: d.cls != "1899-12-30"),
+             ("pasadena_firegis", "2999-01-01 install date (2015 copy)", lambda d: d.cls == "2999 / 9999 sentinel"),
+             ("monrovia", "1899-12-30 in LastExercised/LastPainted", lambda d: d.f_1899),
+             ("monrovia", "InstallYear 9999", lambda d: d.f_9999),
+             ("monrovia", "InstallYear 1970 (bare year, likely real)", lambda d: d.install_class == "year_1970"),
+             ("alhambra", "1899-12-30 in CHECKED", lambda d: d.f_1899),
+             ("sgvwc_fuscoe", "YearInstal 9999", lambda d: d.f_9999),
+             ("west_covina_mark43", "install date empty", lambda d: d.install_class == "null"),
+             ("lacdpw_sma_hydrants", "install date empty", lambda d: d.install_class == "null")]
+    for src, what, fn in specs:
+        d = pts[pts.source == src]
+        flag = fn(d).values
+        if 5 <= flag.sum() <= len(d) - 5:
+            r = joincount(d, flag); r.update({"source": src, "flag": what}); rows.append(r)
+    jc = pd.DataFrame(rows)[["source", "flag", "n", "n_flagged", "BB_observed", "BB_mean_under_permutation", "BB_ratio", "p_sim_BB", "permutations", "k"]]
+    jc.to_csv(os.path.join(OUT, "joincount.csv"), index=False)
+    print(jc.to_string())
+    json.dump(summary, open(os.path.join(OUT, "spatial_summary.json"), "w"), indent=1)
 
 
 if __name__ == "__main__":

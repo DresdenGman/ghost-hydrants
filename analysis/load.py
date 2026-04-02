@@ -6,7 +6,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 
 # Integer / text columns that carry an installation year rather than a date
-YEAR_FIELDS = {"installyear", "yearinstalled", "yearinstal", "ins_year", "year", "installdts"}
+YEAR_FIELDS = {"installyear", "yearinstalled", "yearinstal", "ins_year", "year"}  # INSTALLDTS is a text note ("Spec 29-462"), not a year
 
 
 def registry():

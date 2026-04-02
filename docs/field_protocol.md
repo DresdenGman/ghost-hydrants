@@ -4,15 +4,25 @@
 `data/field/ground_truth.csv` is intentionally empty; it is filled only with your own readings.
 
 ## Why
-A placeholder date (1899-12-30, 1970-01-01, 1900-01-01) says "the record lost its date".
+A placeholder date (1899-12-30, 1970-01-01, 2999-01-01, year 9999) says "the record lost its date".
 It does not say how old the hydrant is. The casting on the hydrant body often does:
 most US wet-barrel hydrants used in Southern California carry the maker's name and a
 cast year on the barrel or bonnet (for example JONES, LONG BEACH IRON WORKS, CLOW, AMERICAN-DARLING).
 Comparing the two turns a database artifact into a measured error.
 
 ## Sample
-`data/field/sample_15.csv` lists 15 hydrants drawn at random (seed fixed in
-`analysis/sample_field.py`) from the records whose install date is a placeholder.
+`data/field/sample_15.csv` lists 15 hydrants drawn at random (seed 20261215, fixed in
+`analysis/sample_field.py`) from the 2,211 records in official city layers whose install date is a
+placeholder: Santa Monica 1899-12-30 (1,297), Pasadena 2015 copy 2999-01-01 (858), Pasadena current
+copy (3 x 2999, 1 x 1970-01-01) and Monrovia year 9999 (52). The draw gave 9 Santa Monica,
+5 Pasadena and 1 Monrovia hydrants.
+
+For the Pasadena rows the file also gives `pasadena_2024_copy_install`: the date Pasadena's current
+layer now shows for the same FACILITYID after the 2024-05-09 clean-up. The casting year
+therefore tests two things at once: the placeholder, and the date that later replaced it.
+
+Santa Monica's own layer names the makers of these hydrants (JONES 859, CLOW 231, LNGBCH = Long Beach
+Iron Works 188, RICH 31), so expect those names on the castings.
 Do not swap a hydrant for a more convenient one; if one is unreachable, record it as
 `legible = no` with a note and take the next row of `data/field/sample_reserve.csv`.
 

@@ -1,0 +1,10 @@
+source,flag,n,n_flagged,BB_observed,BB_mean_under_permutation,BB_ratio,p_sim_BB,permutations,k
+santa_monica,real install date (not 1899-12-30),1394,97,46.0,26.7,1.72,0.0002,9999,8
+pasadena_firegis,2999-01-01 install date (2015 copy),3308,858,1791.0,889.2,2.01,0.0001,9999,8
+monrovia,1899-12-30 in LastExercised/LastPainted,1192,677,2574.5,1537.1,1.67,0.0001,9999,8
+monrovia,InstallYear 9999,1192,52,55.5,8.9,6.23,0.0001,9999,8
+monrovia,"InstallYear 1970 (bare year, likely real)",1192,16,13.5,0.8,16.63,0.0001,9999,8
+alhambra,1899-12-30 in CHECKED,952,150,135.5,94.0,1.44,0.0001,9999,8
+sgvwc_fuscoe,YearInstal 9999,322,271,934.0,911.8,1.02,0.0049,9999,8
+west_covina_mark43,install date empty,2913,797,2777.5,871.5,3.19,0.0001,9999,8
+lacdpw_sma_hydrants,install date empty,2001,331,748.0,218.4,3.43,0.0001,9999,8
