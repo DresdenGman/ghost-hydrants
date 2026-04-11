@@ -34,7 +34,13 @@ def main():
     bf = pd.read_csv(os.path.join(ROOT, "results", "lineage_pasadena_backfill.csv"), dtype=str)
     pick = pick.merge(bf.rename(columns={"FACILITYID": "facility_id", "new_install": "pasadena_2024_copy_install"})[["facility_id", "pasadena_2024_copy_install"]],
                       on="facility_id", how="left")
-    cols = ["sample_rank", "source", "object_id", "facility_id", "lat", "lon", "install_field", "install_raw", "db_install_value", "install_class", "pasadena_2024_copy_install"]
+    sy = pd.read_csv(os.path.join(ROOT, "results", "santa_monica_serial_years.csv"), dtype={"facilityid": str})
+    sy = sy[sy.serial_year.between(1850, 2026)].drop_duplicates("facilityid", keep=False)
+    pick = pick.merge(sy.rename(columns={"facilityid": "facility_id", "serial_year": "santa_monica_serial_year"})[["facility_id", "santa_monica_serial_year"]],
+                      on="facility_id", how="left")
+    pick.loc[pick.source != "santa_monica", "santa_monica_serial_year"] = None
+    pick["santa_monica_serial_year"] = pick.santa_monica_serial_year.astype("Int64")
+    cols = ["sample_rank", "source", "object_id", "facility_id", "lat", "lon", "install_field", "install_raw", "db_install_value", "install_class", "pasadena_2024_copy_install", "santa_monica_serial_year"]
     d = os.path.join(ROOT, "data", "field")
     os.makedirs(d, exist_ok=True)
     pick.iloc[:15][cols].to_csv(os.path.join(d, "sample_15.csv"), index=False, float_format="%.6f")

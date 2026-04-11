@@ -40,3 +40,16 @@ Do not swap a hydrant for a more convenient one; if one is unreachable, record i
   (casting year) for the ghost-dated records.
 - A casting year is a lower bound on installation, not the installation date
   (a hydrant can be cast years before it is set, and bodies get reused).
+
+## Two database answers to check against the casting
+
+The sample file now carries two years that the databases themselves offer for these hydrants, so a
+visit can test both at once:
+
+- `pasadena_2024_copy_install`: for the 5 Pasadena hydrants, the real date the city wrote into its
+  2024 copy of the layer in place of 2999-01-01.
+- `santa_monica_serial_year`: for 7 of the 9 Santa Monica hydrants, the year written as `YR ####` in the
+  layer's `serial__` field (see `analysis/hidden_years.py`). The layer does not say what this year is.
+  If it matches the year cast on the body, it is a manufacture year; if not, record what the body shows.
+
+Record the cast year you read in `body_casting_year` without looking at these columns first, then compare.
