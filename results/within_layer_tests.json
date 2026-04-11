@@ -1,0 +1,145 @@
+[
+ {
+  "chi2": 2430.87,
+  "dof": 7,
+  "p": 0.0,
+  "n": 2907,
+  "cramers_v": 0.914,
+  "test": "West Covina layer: install date empty, by water system",
+  "grouping": "WATER_SYSTEM_NAME",
+  "table": {
+   "AZUSA LIGHT AND WATER": {
+    "false": 0,
+    "true": 281
+   },
+   "COVINA-CITY, WATER DEPT.": {
+    "false": 0,
+    "true": 41
+   },
+   "ROWLAND WATER DISTRICT": {
+    "false": 0,
+    "true": 31
+   },
+   "SAN GABRIEL VALLEY WATER CO.-EL MONTE": {
+    "false": 2,
+    "true": 10
+   },
+   "SUBURBAN WATER SYSTEMS-SAN JOSE": {
+    "false": 2103,
+    "true": 88
+   },
+   "VALENCIA HEIGHTS WATER CO.": {
+    "false": 3,
+    "true": 187
+   },
+   "VALLEY COUNTY WATER DIST.": {
+    "false": 6,
+    "true": 51
+   },
+   "WALNUT VALLEY WATER DISTRICT": {
+    "false": 0,
+    "true": 104
+   }
+  }
+ },
+ {
+  "chi2": 0.0,
+  "dof": 0,
+  "p": 1.0,
+  "n": 2903,
+  "cramers_v": NaN,
+  "test": "West Covina layer: install date empty, by city",
+  "grouping": "CITY_NAME",
+  "table": {
+   "West Covina": {
+    "false": 2115,
+    "true": 788
+   }
+  }
+ },
+ {
+  "chi2": 429.42,
+  "dof": 5,
+  "p": 1.3471625893696302e-90,
+  "n": 1184,
+  "cramers_v": 0.602,
+  "test": "Monrovia layer: LastExercised 1899-12-30 vs empty, by pressure zone",
+  "grouping": "Pres_Zone",
+  "table": {
+   "Clov_May_Ivy": {
+    "1899-12-30": 280,
+    "empty": 235
+   },
+   "Emerson": {
+    "1899-12-30": 24,
+    "empty": 0
+   },
+   "Mountain": {
+    "1899-12-30": 68,
+    "empty": 261
+   },
+   "Noru_Upper_Clover": {
+    "1899-12-30": 78,
+    "empty": 1
+   },
+   "Ridg_Oak": {
+    "1899-12-30": 219,
+    "empty": 0
+   },
+   "UNK": {
+    "1899-12-30": 3,
+    "empty": 15
+   }
+  }
+ },
+ {
+  "chi2": 935.08,
+  "dof": 1,
+  "p": 2.3218284227255864e-205,
+  "n": 957,
+  "cramers_v": 0.988,
+  "test": "Alhambra layer: CHECKED 1899-12-30 vs stub record (size 0 and blank city)",
+  "grouping": "size0_and_blank_city",
+  "table": {
+   "False": {
+    "false": 801,
+    "true": 0
+   },
+   "True": {
+    "false": 2,
+    "true": 154
+   }
+  }
+ },
+ {
+  "chi2": 73.05,
+  "dof": 4,
+  "p": 5.142360743328435e-15,
+  "n": 1390,
+  "cramers_v": 0.229,
+  "test": "Santa Monica layer: instdate 1899-12-30, by manufacturer",
+  "grouping": "manufacturer",
+  "table": {
+   "(blank)": {
+    "false": 15,
+    "true": 66
+   },
+   "CLOW": {
+    "false": 40,
+    "true": 191
+   },
+   "JONES": {
+    "false": 32,
+    "true": 827
+   },
+   "LNGBCH": {
+    "false": 9,
+    "true": 179
+   },
+   "RICH": {
+    "false": 0,
+    "true": 31
+   }
+  }
+ }
+]

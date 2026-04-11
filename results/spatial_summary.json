@@ -1,0 +1,23 @@
+{
+ "contingency_city": {
+  "chi2": 20474.68,
+  "dof": 40,
+  "p": 0.0,
+  "n": 12210,
+  "cramers_v": 0.647
+ },
+ "contingency_water_system": {
+  "chi2": 27698.95,
+  "dof": 80,
+  "p": 0.0,
+  "n": 12169,
+  "cramers_v": 0.754
+ },
+ "contingency_layer": {
+  "chi2": 19607.25,
+  "dof": 24,
+  "p": 0.0,
+  "n": 12238,
+  "cramers_v": 0.633
+ }
+}
