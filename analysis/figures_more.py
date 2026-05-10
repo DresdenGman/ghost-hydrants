@@ -10,6 +10,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap
 from matplotlib.lines import Line2D
+from functools import lru_cache
 sys.path.insert(0, os.path.dirname(__file__))
 from load import ROOT, to_frame
 from ghostdates import to_dt, classify
@@ -29,10 +30,12 @@ NAMES = {"santa_monica": "Santa Monica (city)", "pasadena_whydrant": "Pasadena, 
          "malibu_wesesa": "Malibu area (third-party copy)", "lacdpw_sma_hydrants": "LA County Public Works"}
 
 
+@lru_cache(maxsize=1)
 def per_record():
     return pd.read_parquet(os.path.join(RES, "per_record.parquet"))
 
 
+@lru_cache(maxsize=1)
 def points():
     return pd.read_parquet(os.path.join(RES, "points_classified.parquet"))
 
