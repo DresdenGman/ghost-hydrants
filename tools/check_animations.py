@@ -14,7 +14,9 @@ with sync_playwright() as p:
     b = p.chromium.launch()
     for svg in sorted(ANIM.glob("*.svg")):
         page = b.new_page(viewport={"width": 1000, "height": 800})
-        page.set_content(f'<html><body style="margin:0;background:#fff"><img id="i" src="{svg.as_uri()}"></body></html>')
+        html = OUT / "_page.html"
+        html.write_text(f'<html><body style="margin:0;background:#fff"><img id="i" src="{svg.as_uri()}"></body></html>')
+        page.goto(html.as_uri())
         page.wait_for_function("document.getElementById('i').complete && document.getElementById('i').naturalWidth > 0")
         w = page.evaluate("document.getElementById('i').naturalWidth")
         hashes, last = [], 0.0
@@ -27,6 +29,7 @@ with sync_playwright() as p:
                             "bytes": svg.stat().st_size}
         page.close()
     b.close()
+(OUT / "_page.html").unlink(missing_ok=True)
 (OUT / "report.json").write_text(json.dumps(report, indent=1))
 print(json.dumps(report, indent=1))
 bad = [k for k, v in report.items() if not v["animates"] or not v["rendered_width"]]
