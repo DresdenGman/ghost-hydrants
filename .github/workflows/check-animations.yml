@@ -1,0 +1,24 @@
+name: check-animations
+# Renders every animated SVG as an <img> in headless Chromium and saves frames, to confirm the animation runs.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
+      - run: python tools/check_animations.py
+      - name: Commit frames
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add figures/anim/checks
+          git diff --cached --quiet || git commit -m "anim: rendered frames"
+          git pull --rebase origin main && git push origin HEAD:main
