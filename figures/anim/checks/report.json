@@ -1,0 +1,102 @@
+{
+ "alhambra_stub_records.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "0ec275b6cbbf",
+   "0ec275b6cbbf",
+   "974198b57ee5"
+  ],
+  "animates": true,
+  "bytes": 100353
+ },
+ "banner.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "c0ac08e1a1ac",
+   "c0ac08e1a1ac",
+   "d326cfa462df"
+  ],
+  "animates": true,
+  "bytes": 56840
+ },
+ "county_layers_build.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "cdb3fd7b0fde",
+   "6927a8e0f3cd",
+   "514812d707c8"
+  ],
+  "animates": true,
+  "bytes": 612161
+ },
+ "install_years_sweep.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "0fe5dde60318",
+   "ef3375938c4a",
+   "cf6118b0a399"
+  ],
+  "animates": true,
+  "bytes": 29507
+ },
+ "monrovia_shuffle.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "0ee9f7d018ca",
+   "0ee9f7d018ca",
+   "96869b83e0ea"
+  ],
+  "animates": true,
+  "bytes": 52462
+ },
+ "pasadena_2015_to_2024.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "f29172340e71",
+   "f29172340e71",
+   "b454526e2b2b"
+  ],
+  "animates": true,
+  "bytes": 367763
+ },
+ "placeholder_flow.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "38a7e9d6e187",
+   "e5a24a0abf6e",
+   "0f743a5f8eb4"
+  ],
+  "animates": true,
+  "bytes": 3970
+ },
+ "repo_pipeline.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "f60dee1fc52f",
+   "aae123577dd0",
+   "37f2cf629a8a"
+  ],
+  "animates": true,
+  "bytes": 2848
+ },
+ "santa_monica_two_fields.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "6d9869be9c3e",
+   "6d9869be9c3e",
+   "7e042bbe9a47"
+  ],
+  "animates": true,
+  "bytes": 147652
+ },
+ "west_covina_purveyors.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "64a4ce2e6cb3",
+   "be772917fa9b",
+   "1d595c01b1dd"
+  ],
+  "animates": true,
+  "bytes": 4335
+ }
+}
