@@ -237,7 +237,7 @@ def year_sweep():
     p = p[p.install_class.notna() & ~p.install_class.isin(["no_field", "null"])]
     years = []
     for c, raw in zip(p.install_class, p.install_raw):
-        if c.startswith("year_") or c in ("other_year", "decade_year", "implausible"):
+        if c in ("year_9999", "year_1899", "year_1900", "year_1970", "year_zero", "other_year", "decade_year", "implausible"):
             try:
                 years.append(int(float(raw)))
             except ValueError:
@@ -247,6 +247,7 @@ def year_sweep():
     s = pd.Series(years).value_counts()
     main = s[(s.index >= 1890) & (s.index <= 2026)].reindex(range(1890, 2027), fill_value=0)
     beyond = s[s.index > 2026]
+    assert len(beyond) <= 2, beyond
     W, H = 960, 430
     x0, x1, yb, yt = 70, 790, 360, 90
     vmax = max(main.max(), beyond.max())
@@ -254,7 +255,7 @@ def year_sweep():
     bw = (x1 - x0) / len(main)
     css = (".b{transform-box:fill-box;transform-origin:center bottom;animation:up 9s infinite}"
            "@keyframes up{0%{transform:scaleY(0)}30%,88%{transform:scaleY(1)}100%{transform:scaleY(0)}}")
-    body = ['<text x="30" y="40" font-size="22" font-weight="700">Install dates by year, all dated layers: two spikes that are not years</text>',
+    body = ['<text x="30" y="40" font-size="22" font-weight="700">Install values by year, all dated layers: the spikes that are not years</text>',
             f'<text x="30" y="64" font-size="14" class="s">{len(years):,} install values from 8 layers (both Pasadena copies included). Log scale.</text>']
     for v in [1, 10, 100, 1000]:
         if v <= vmax:
@@ -272,7 +273,9 @@ def year_sweep():
     n1899 = int(main.get(1899, 0))
     body.append(f'<text x="{x0 + 9 * bw + 8:.1f}" y="{ly(n1899) - 6:.1f}" font-size="13" font-weight="700" style="fill:{BLUE}">1899: {n1899:,}</text>')
     n1970 = int(main.get(1970, 0))
-    body.append(f'<text x="{x0 + 80 * bw:.1f}" y="{ly(n1970) - 10:.1f}" font-size="11" text-anchor="middle" class="s">1970: {n1970} (real years, no spike)</text>')
+    x70 = x0 + 80 * bw + bw * 0.42
+    body.append(f'<line x1="{x70:.1f}" x2="{x70:.1f}" y1="{yt - 4}" y2="{ly(n1970) - 3:.1f}" stroke="{ORANGE}" stroke-dasharray="2 2"/>'
+                f'<text x="{x70:.1f}" y="{yt - 8}" font-size="11.5" text-anchor="middle">1970: {n1970} records, no spike (1969: {int(main.get(1969, 0))}, 1971: {int(main.get(1971, 0))})</text>')
     bx = 830
     body.append(f'<line x1="{bx - 15}" x2="{bx - 15}" y1="{yt}" y2="{yb}" stroke="#cccccc" stroke-dasharray="3 3"/>'
                 f'<text x="{bx + 50}" y="{yb + 18}" font-size="11" text-anchor="middle" class="s">beyond 2026</text>')
@@ -311,10 +314,10 @@ def lineage_flow():
         (90, BLUE, "Santa Monica", ["instdate = 1899-12-30", "1,297 of 1,394 records"],
          "Open-data CSV export", ["1899/12/30 00:00:00+00", "1,297 rows, unchanged"], "portal download"),
         (230, AQUA, "Pasadena, 2015 copy", ["INSTALLDATE = 2999-01-01", "858 of 3,308 records"],
-         "Inspection app (PWP)", [f"{pas.get('blankTrue', 0)} of them: year left blank", f"{pas.get('a yearTrue', 0)} of them: a year"], "copied downstream"),
+         "Inspection app (PWP)", [f"{pas.get('blankTrue', 0) + pas.get('a yearTrue', 0)} of the 858 found in the app:", f"{pas.get('blankTrue', 0)} with the year left blank, {pas.get('a yearTrue', 0)} with a year"], "copied downstream"),
         (370, AQUA, "Monrovia", ["InstallYear = 9999", "52 of 1,192 records"],
-         "Inspection app (Monrovia)", [f"{mon['city_9999_and_app_9999']} matched: still 9999",
-                                       f"{mon['city_other_app_9999']} more: 9999 in the app only"], "copied downstream"),
+         "Inspection app (Monrovia)", [f"{mon['city_9999_and_app_9999'] + mon['city_9999_app_other']} of the 52 found in the app: {mon['city_9999_and_app_9999']} still 9999",
+                                       f"plus {mon['city_other_app_9999']} that read 9999 only in the app"], "copied downstream"),
     ]
     body = ['<text x="30" y="44" font-size="22" font-weight="700">Placeholders travel: from the city layer into every copy downstream</text>',
             '<text x="30" y="68" font-size="14" class="s">Counts from this repo\'s downloads (2026-02-21); see results/lineage.json.</text>']
@@ -437,7 +440,7 @@ def alhambra_stubs():
     fb = [DARK if si else LIGHT for si in stub]
     body = ['<text x="30" y="44" font-size="22" font-weight="700">Alhambra: the 1899 dates mark empty records</text>',
             f'<g class="a">{circles(x, y, 3, fa)}<text x="30" y="76" font-size="16"><tspan font-weight="700" style="fill:{BLUE}">{int(c.sum())}</tspan> hydrants have CHECKED = 1899-12-30</text></g>',
-            f'<g class="b">{circles(x, y, 3, fb)}<text x="30" y="76" font-size="16"><tspan font-weight="700">{int(stub.sum())}</tspan> records have size 0 and no city: {int((c & stub).sum())} of the {int(c.sum())} are among them</text></g>',
+            f'<g class="b">{circles(x, y, 3, fb)}<text x="30" y="76" font-size="16"><tspan font-weight="700">{int(stub.sum())}</tspan> records have size 0 and no city; {int((c & stub).sum())} of the {int(c.sum())} hydrants dated 1899 are among them</text></g>',
             '<text x="620" y="560" font-size="11" class="s">Cramér\'s V 0.99. City of Alhambra,</text><text x="620" y="576" font-size="11" class="s">Public Works, downloaded 2026-02-21</text>']
     write("alhambra_stub_records.svg", doc(W, H, "\n".join(body), crossfade_css(8), "Alhambra stub records",
                                            "Toggle between hydrants with CHECKED 1899-12-30 and records with size 0 and blank city: the same set."))

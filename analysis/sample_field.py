@@ -27,7 +27,7 @@ def main():
     pick["sample_rank"] = range(1, len(pick) + 1)
 
     def human(row):
-        if row.install_class.startswith("year_"):
+        if row.install_class in ("year_9999", "year_1899", "year_1900", "year_1970", "year_zero", "other_year", "decade_year", "implausible"):
             return f"year {row.install_raw}"
         return to_dt(int(float(row.install_raw))).strftime("%Y-%m-%d %H:%M UTC")
     pick["db_install_value"] = pick.apply(human, axis=1)
