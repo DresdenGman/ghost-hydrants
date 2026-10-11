@@ -29,7 +29,7 @@ the databases show the placeholders are not ages: Pasadena replaced 813 of its 2
 1. [Where the question comes from](#1-where-the-question-comes-from)
 2. [Data](#2-data)
 3. [Method](#3-method)
-4. [Results](#4-results), with 12 figures and 9 animations
+4. [Results](#4-results), with 13 figures and 12 animated SVGs
 5. [The field guide's hypothesis, checked](#5-the-field-guides-hypothesis-checked)
 6. [Limitations](#6-limitations)
 7. [Field check: ready, not done](#7-field-check-ready-not-done)
@@ -90,6 +90,10 @@ Notes:
 
 ## 3. Method
 
+The layers store dates as milliseconds since 1970-01-01. Three exact values account for the main placeholders:
+
+<p align="center"><img src="figures/anim/date_decoder.svg" alt="Three stored millisecond values and the dates they decode to" width="100%"></p>
+
 The scripts run in this order (`./run_analysis.sh`):
 
 1. **Date fingerprint scan** ([`analysis/fingerprint.py`](analysis/fingerprint.py), [`analysis/ghostdates.py`](analysis/ghostdates.py)).
@@ -139,6 +143,10 @@ The scripts run in this order (`./run_analysis.sh`):
   neighbourhood built in 1970. Figure 1's third row draws it in gray with a note.
 - County Public Works has a text field reading "Estimated based on watermain installation date" (1,432 records), and
   its install dates pile up on 1 January (917 at year level, 109 at decade level): a soft placeholder, dates inferred from the water main.
+  Across the dated layers, 1 January holds 61% of County Public Works' real install dates, 8% of West Covina's and 3% of
+  Pasadena's 2024 copy, against about 0.3% expected by chance ([`results/install_day_of_year_jan1.csv`](results/install_day_of_year_jan1.csv)).
+
+![Figure 13: 1 January heaping](figures/fig13_jan1_heaping.png)
 
 <p align="center"><img src="figures/anim/county_layers_build.svg" alt="The county picture built one layer at a time" width="100%"></p>
 
@@ -168,6 +176,8 @@ grouping by city and grouping by layer are nearly the same thing. The informativ
 ([`results/within_layer_tests.json`](results/within_layer_tests.json)):
 
 <p align="center"><img src="figures/anim/west_covina_purveyors.svg" alt="West Covina: blank install dates by water purveyor" width="100%"></p>
+
+<p align="center"><img src="figures/anim/west_covina_map.svg" alt="West Covina map: hydrants without an install date against water purveyor boundaries" width="90%"></p>
 
 - **West Covina copy, install date blank × water purveyor**: χ² = 2,431, V = 0.914. In the Suburban Water area only
   88 of 2,191 are blank; Azusa (281/281), Covina (41/41), Rowland (31/31) and Walnut Valley (104/104) are all blank. Same
@@ -296,7 +306,7 @@ data/raw/        raw downloads (gzip JSON), MANIFEST.json, Wayback captures
 analysis/        analysis, figure and animation scripts
 tools/           animation render check
 results/         every table and test result (csv / json / parquet)
-figures/         figures 1-12; figures/anim/ animated SVGs
+figures/         figures 1-13; figures/anim/ animated SVGs (frames in figures/anim/checks/)
 docs/            field protocol
 data/field/      field sample and the empty record sheet
 ```

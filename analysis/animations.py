@@ -446,8 +446,73 @@ def alhambra_stubs():
                                            "Toggle between hydrants with CHECKED 1899-12-30 and records with size 0 and blank city: the same set."))
 
 
+def decoder():
+    """What the raw numbers in the layers are: milliseconds since 1970-01-01, decoded."""
+    # Stored values are the literal epoch-ms numbers; counts are layer-level, as in README section 4.1
+    rows = [(-2209161600000, "Santa Monica, Monrovia and Alhambra date fields", 2128, "day zero of Excel / OLE dates (0 in that system)", BLUE),
+            (0, "Pasadena 2024 copy and West Covina copy", 7, "day zero of Unix time (0 ms)", ORANGE),
+            (32472144000000, "Pasadena 2015 and 2024 copies", 861, "a far-future date, a common stand-in for unknown", AQUA)]
+    rows = [(label, raw, to_dt(raw).strftime("%Y-%m-%d %H:%M UTC"), why, col, n) for raw, label, n, why, col in rows]
+    W, H = 960, 380
+    css = (".r{opacity:0;animation:r 10s infinite}.d{opacity:0;animation:d 10s infinite}"
+           "@keyframes r{0%{opacity:0}6%,92%{opacity:1}100%{opacity:0}}"
+           "@keyframes d{0%,14%{opacity:0}22%,92%{opacity:1}100%{opacity:0}}")
+    body = ['<text x="30" y="44" font-size="22" font-weight="700">What the layers actually store: milliseconds since 1970-01-01</text>',
+            '<text x="30" y="70" font-size="14" class="s">Raw values copied from this repository\'s downloads, then decoded.</text>',
+            '<text x="40" y="110" font-size="12" class="s">STORED VALUE (ms)</text><text x="330" y="110" font-size="12" class="s">DECODED</text>'
+            '<text x="560" y="110" font-size="12" class="s">WHAT IT IS</text>']
+    for i, (label, raw, dec, why, col, n) in enumerate(rows):
+        y = 150 + i * 72
+        delay = i * 0.6
+        body.append(f'<g class="r" style="animation-delay:{delay}s"><text x="40" y="{y}" font-size="19" font-family="monospace" style="font-family:ui-monospace,Menlo,Consolas,monospace">{raw:,}</text>'
+                    f'<text x="40" y="{y + 22}" font-size="12" class="s">{esc(label)}, {n:,} records</text></g>'
+                    f'<g class="d" style="animation-delay:{delay}s"><text x="300" y="{y}" font-size="19" class="s">→</text>'
+                    f'<text x="330" y="{y}" font-size="19" font-weight="700" style="fill:{col}">{esc(dec)}</text>'
+                    f'<text x="560" y="{y}" font-size="14">{esc(why)}</text></g>')
+    body.append(f'<text x="30" y="{H - 16}" font-size="11.5" class="s">Day 0 of the OLE date system is 1899-12-30, which is 2,209,161,600,000 ms before the Unix day 0.</text>')
+    write("date_decoder.svg", doc(W, H, "\n".join(body), css, "Decoding the stored values",
+                                  "Three raw millisecond values from the layers and the dates they decode to."))
+
+
+def west_covina_map():
+    from spatial import esri_polys
+    from figures_more import points
+    pts = points()
+    w = pts[pts.source == "west_covina_mark43"].reset_index(drop=True)
+    blank = (w.install_class == "null").to_numpy()
+    sub = (w.WATER_SYSTEM_NAME.fillna("").str.upper().str.startswith("SUBURBAN WATER")).to_numpy()
+    nin, tin = int((blank & sub).sum()), int(sub.sum())
+    nout, tout = int((blank & ~sub).sum()), int((~sub).sum())
+    W, H = 900, 620
+    pr = Proj(w.lon, w.lat, 30, 90, 620, 510)
+    x, y = pr(w.lon, w.lat)
+    water = esri_polys("bnd_water_systems")
+    x0, x1, y0, y1 = w.lon.min() - .01, w.lon.max() + .01, w.lat.min() - .01, w.lat.max() + .01
+    from shapely.geometry import box as sbox
+    clip = sbox(x0, y0, x1, y1)
+    paths = []
+    for geom in water.geometry:
+        g = geom.intersection(clip)
+        if g.is_empty:
+            continue
+        for poly in getattr(g, "geoms", [g]):
+            if poly.geom_type != "Polygon":
+                continue
+            xs, ys = pr(*np.array(poly.exterior.coords).T)
+            paths.append("M" + "L".join(f"{a:.1f} {b:.1f}" for a, b in zip(xs, ys)) + "Z")
+    body = ['<text x="30" y="44" font-size="22" font-weight="700">West Covina: where the install date is missing</text>',
+            f'<path d="{"".join(paths)}" fill="none" stroke="#c8c8c8" stroke-width="1"/>',
+            f'<g class="a">{circles(x, y, 2.2, [GRAY] * len(x))}<text x="30" y="72" font-size="16">One file, one city: {len(w):,} hydrants</text></g>',
+            f'<g class="b"><g fill="{LIGHT}">{circles(x[~blank], y[~blank], 2.2)}</g><g fill="{INK}">{circles(x[blank], y[blank], 2.6)}</g>'
+            f'<text x="30" y="72" font-size="16"><tspan font-weight="700">{int(blank.sum()):,}</tspan> have no install date: {nin} of {tin:,} in the Suburban Water area, {nout} of {tout} outside it</text></g>',
+            '<text x="680" y="200" font-size="13">Lines: water purveyor</text><text x="680" y="218" font-size="13">service areas</text>'
+            '<text x="680" y="580" font-size="11" class="s">Third-party copy of West Covina</text><text x="680" y="596" font-size="11" class="s">hydrants, downloaded 2026-02-21</text>']
+    write("west_covina_map.svg", doc(W, H, "\n".join(body), crossfade_css(8), "West Covina blank install dates map",
+                                     "All hydrants in the file, then the ones without an install date, against water purveyor boundaries."))
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
     for f in (hero, santa_monica_reveal, pasadena_cleanup, west_covina_bars, year_sweep, lineage_flow, repo_pipeline,
-              county_build, monrovia_shuffle, alhambra_stubs):
+              county_build, monrovia_shuffle, alhambra_stubs, decoder, west_covina_map):
         f()
