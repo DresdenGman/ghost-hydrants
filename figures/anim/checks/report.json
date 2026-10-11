@@ -4,10 +4,10 @@
   "frame_hashes": [
    "0ec275b6cbbf",
    "0ec275b6cbbf",
-   "974198b57ee5"
+   "587f2d3f0440"
   ],
   "animates": true,
-  "bytes": 100353
+  "bytes": 100373
  },
  "banner.svg": {
   "rendered_width": 960,
@@ -22,7 +22,7 @@
  "county_layers_build.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "cdb3fd7b0fde",
+   "dc6658214d40",
    "6927a8e0f3cd",
    "514812d707c8"
   ],
@@ -32,12 +32,12 @@
  "install_years_sweep.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "0fe5dde60318",
-   "ef3375938c4a",
-   "cf6118b0a399"
+   "59b2967eba99",
+   "17cd87f87bfc",
+   "412bf8668f8d"
   ],
   "animates": true,
-  "bytes": 29507
+  "bytes": 16291
  },
  "monrovia_shuffle.svg": {
   "rendered_width": 900,
@@ -62,19 +62,19 @@
  "placeholder_flow.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "38a7e9d6e187",
-   "e5a24a0abf6e",
-   "0f743a5f8eb4"
+   "d59d970ebdb0",
+   "6a3df31214f9",
+   "5abcebdd7617"
   ],
   "animates": true,
-  "bytes": 3970
+  "bytes": 4031
  },
  "repo_pipeline.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "f60dee1fc52f",
-   "aae123577dd0",
-   "37f2cf629a8a"
+   "17cdf6ee293a",
+   "65f1e19ab65b",
+   "c60461d45d33"
   ],
   "animates": true,
   "bytes": 2848
@@ -92,8 +92,8 @@
  "west_covina_purveyors.svg": {
   "rendered_width": 900,
   "frame_hashes": [
-   "64a4ce2e6cb3",
-   "be772917fa9b",
+   "50865c7de60c",
+   "3d6eaf2b1dd2",
    "1d595c01b1dd"
   ],
   "animates": true,
