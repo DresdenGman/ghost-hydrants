@@ -1,0 +1,7 @@
+source,dated,jan1,share_jan1,expected_if_uniform
+santa_monica,94,7,0.0745,0.0027
+pasadena_whydrant,3460,116,0.0335,0.0027
+pasadena_firegis,2450,40,0.0163,0.0027
+west_covina_mark43,2116,160,0.0756,0.0027
+malibu_wesesa,969,0,0.0,0.0027
+lacdpw_sma_hydrants,1670,1026,0.6144,0.0027

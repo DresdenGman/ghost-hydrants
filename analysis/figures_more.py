@@ -319,6 +319,35 @@ def fig12():
          "water-system service areas. " + SOURCE)
 
 
+# --- fig13: day of year of install dates (heaping on 1 January) -----------------------------------
+def fig13():
+    p = per_record()
+    date_classes = {"precise", "year_only_jan1", "decade_jan1"}
+    d = p[p.install_class.isin(date_classes)].copy()
+    d["doy"] = d.install_raw.astype(float).map(lambda v: to_dt(int(v)).timetuple().tm_yday)
+    srcs = [s for s in NAMES if s in set(d.source)]
+    fig, axs = plt.subplots(2, 3, figsize=(11, 5.6), sharex=True, gridspec_kw={"hspace": 0.55, "wspace": 0.3})
+    rows = []
+    for ax, src in zip(axs.flat, srcs):
+        x = d[d.source == src].doy
+        c = x.value_counts().reindex(range(1, 367), fill_value=0)
+        ax.bar(c.index, c.values, width=1.0, color=GRAY)
+        ax.bar([1], [c[1]], width=3, color=INK)
+        share = c[1] / c.sum()
+        rows.append({"source": src, "dated": int(c.sum()), "jan1": int(c[1]), "share_jan1": round(float(share), 4),
+                     "expected_if_uniform": round(1 / 365.25, 4)})
+        ax.set_title(f"{NAMES[src]}\nJan 1: {c[1]:,} of {c.sum():,} ({share:.0%})", fontsize=8)
+        ax.set_yscale("symlog", linthresh=5); ax.set_xticks([1, 91, 182, 274], ["Jan", "Apr", "Jul", "Oct"])
+        ax.grid(axis="y", color=GRID, lw=0.5); ax.set_axisbelow(True)
+    for ax in list(axs.flat)[len(srcs):]:
+        ax.axis("off")
+    pd.DataFrame(rows).to_csv(os.path.join(RES, "install_day_of_year_jan1.csv"), index=False)
+    fig.suptitle("Day of year of real install dates: how many fall on 1 January (dark bar; about 0.3% expected by chance)",
+                 x=0.01, ha="left", fontsize=10.5, color=INK)
+    save(fig, "fig13_jan1_heaping.png", "Only dates that are not placeholders. A 1 January date probably means only the year was known. "
+         "Vertical axis is symmetric-log. " + SOURCE)
+
+
 if __name__ == "__main__":
-    for f in (fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12):
+    for f in (fig4, fig5, fig6, fig7, fig8, fig9, fig10, fig11, fig12, fig13):
         f()

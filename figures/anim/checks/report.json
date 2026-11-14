@@ -1,0 +1,122 @@
+{
+ "alhambra_stub_records.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "0ec275b6cbbf",
+   "0ec275b6cbbf",
+   "587f2d3f0440"
+  ],
+  "animates": true,
+  "bytes": 100373
+ },
+ "banner.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "c0ac08e1a1ac",
+   "c0ac08e1a1ac",
+   "d326cfa462df"
+  ],
+  "animates": true,
+  "bytes": 56840
+ },
+ "county_layers_build.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "dd967c1896ac",
+   "6927a8e0f3cd",
+   "514812d707c8"
+  ],
+  "animates": true,
+  "bytes": 612161
+ },
+ "date_decoder.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "433d22d996d6",
+   "615c1bb4e1a8",
+   "9fca6e26fc1e"
+  ],
+  "animates": true,
+  "bytes": 3059
+ },
+ "install_years_sweep.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "ac71a62c1ae3",
+   "5f744fb6510a",
+   "412bf8668f8d"
+  ],
+  "animates": true,
+  "bytes": 16291
+ },
+ "monrovia_shuffle.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "0ee9f7d018ca",
+   "0ee9f7d018ca",
+   "96869b83e0ea"
+  ],
+  "animates": true,
+  "bytes": 52462
+ },
+ "pasadena_2015_to_2024.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "f29172340e71",
+   "f29172340e71",
+   "b454526e2b2b"
+  ],
+  "animates": true,
+  "bytes": 367763
+ },
+ "placeholder_flow.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "9c63b720d8a1",
+   "258f34d40397",
+   "6b9d84b2528a"
+  ],
+  "animates": true,
+  "bytes": 4031
+ },
+ "repo_pipeline.svg": {
+  "rendered_width": 960,
+  "frame_hashes": [
+   "8c2ceab18c0d",
+   "327cd6528337",
+   "62a055c8705c"
+  ],
+  "animates": true,
+  "bytes": 2848
+ },
+ "santa_monica_two_fields.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "6d9869be9c3e",
+   "6d9869be9c3e",
+   "7e042bbe9a47"
+  ],
+  "animates": true,
+  "bytes": 147652
+ },
+ "west_covina_map.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "44a7d322d920",
+   "44a7d322d920",
+   "6f0a3b6c5451"
+  ],
+  "animates": true,
+  "bytes": 281265
+ },
+ "west_covina_purveyors.svg": {
+  "rendered_width": 900,
+  "frame_hashes": [
+   "94587eb93137",
+   "65d22f52e16d",
+   "1d595c01b1dd"
+  ],
+  "animates": true,
+  "bytes": 4335
+ }
+}
