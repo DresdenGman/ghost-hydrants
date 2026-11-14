@@ -501,7 +501,8 @@ def west_covina_map():
             xs, ys = pr(*np.array(poly.exterior.coords).T)
             paths.append("M" + "L".join(f"{a:.1f} {b:.1f}" for a, b in zip(xs, ys)) + "Z")
     body = ['<text x="30" y="44" font-size="22" font-weight="700">West Covina: where the install date is missing</text>',
-            f'<path d="{"".join(paths)}" fill="none" stroke="#c8c8c8" stroke-width="1"/>',
+            '<clipPath id="wcclip"><rect x="20" y="90" width="650" height="525"/></clipPath>',
+            f'<path d="{"".join(paths)}" fill="none" stroke="#c8c8c8" stroke-width="1" clip-path="url(#wcclip)"/>',
             f'<g class="a">{circles(x, y, 2.2, [GRAY] * len(x))}<text x="30" y="72" font-size="16">One file, one city: {len(w):,} hydrants</text></g>',
             f'<g class="b"><g fill="{LIGHT}">{circles(x[~blank], y[~blank], 2.2)}</g><g fill="{INK}">{circles(x[blank], y[blank], 2.6)}</g>'
             f'<text x="30" y="72" font-size="16"><tspan font-weight="700">{int(blank.sum()):,}</tspan> have no install date: {nin} of {tin:,} in the Suburban Water area, {nout} of {tout} outside it</text></g>',
