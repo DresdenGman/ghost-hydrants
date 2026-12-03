@@ -22,7 +22,7 @@
  "county_layers_build.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "dd967c1896ac",
+   "e4d0ef0bc97f",
    "6927a8e0f3cd",
    "514812d707c8"
   ],
@@ -32,8 +32,8 @@
  "date_decoder.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "433d22d996d6",
-   "615c1bb4e1a8",
+   "1f787156c966",
+   "c5e25b5dd372",
    "9fca6e26fc1e"
   ],
   "animates": true,
@@ -42,8 +42,8 @@
  "install_years_sweep.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "ac71a62c1ae3",
-   "5f744fb6510a",
+   "c21cf854072b",
+   "3e4cb2afeae7",
    "412bf8668f8d"
   ],
   "animates": true,
@@ -72,9 +72,9 @@
  "placeholder_flow.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "9c63b720d8a1",
-   "258f34d40397",
-   "6b9d84b2528a"
+   "a51be2a42f20",
+   "f85fe690dd44",
+   "cebec8f2259e"
   ],
   "animates": true,
   "bytes": 4031
@@ -82,9 +82,9 @@
  "repo_pipeline.svg": {
   "rendered_width": 960,
   "frame_hashes": [
-   "8c2ceab18c0d",
-   "327cd6528337",
-   "62a055c8705c"
+   "20fadb9a6aab",
+   "d4ed6ce4bf82",
+   "15eb3ce91ee6"
   ],
   "animates": true,
   "bytes": 2848
@@ -102,18 +102,18 @@
  "west_covina_map.svg": {
   "rendered_width": 900,
   "frame_hashes": [
-   "44a7d322d920",
-   "44a7d322d920",
-   "6f0a3b6c5451"
+   "da1026e2d435",
+   "da1026e2d435",
+   "e6173bb2fa74"
   ],
   "animates": true,
-  "bytes": 281265
+  "bytes": 281370
  },
  "west_covina_purveyors.svg": {
   "rendered_width": 900,
   "frame_hashes": [
-   "94587eb93137",
-   "65d22f52e16d",
+   "77e88ad5bce5",
+   "a3455540dba0",
    "1d595c01b1dd"
   ],
   "animates": true,
