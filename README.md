@@ -16,6 +16,7 @@ is a value that software writes when nobody typed a date, and each one turns up 
 | **2999-01-01** and **year 9999** | 861 and 399 records, each confined to one or two layers |
 | County Fire (102,169) and LADWP (60,372) | **no date field at all** today |
 | Field check of cast-iron years | **not done yet**: a reproducible 15-hydrant sample and protocol are ready; `data/field/ground_truth.csv` is empty |
+| Street View at the 15 sample points | a hydrant is visible at or beside **9** of them (images from 2018 to 2026); no cast year is legible in any image (section 10) |
 
 ## The argument in five steps
 
@@ -25,8 +26,9 @@ is a value that software writes when nobody typed a date, and each one turns up 
 4. **They come in clumps, loaded in batches.** All nine clustering tests are significant, and system stamps show whole layers written on single days (section 6).
 5. **They are not ages.** Pasadena replaced 813 of its 2999-01-01 dates with real years (median 1950) in 2024, and 988 of Santa Monica's "1899" hydrants carry a second year between 1958 and 2015 (section 7).
 
-What the data cannot show is the hydrants themselves. The field check that would compare these records with the year
-cast on the iron has not been carried out (section 10).
+What the data cannot show is the age of the hydrants themselves. Street View shows that the hydrants behind nine of
+the sampled ghost records stand at the recorded spots in recent images, but no image is sharp enough to read a cast year,
+and the field check that would compare these records with the iron has not been carried out (section 10).
 
 ---
 
@@ -44,8 +46,12 @@ cast on the iron has not been carried out (section 10).
 10. [Field check: ready, not done](#10-field-check-ready-not-done)
 11. [Method details](#11-method-details)
 12. [Reproduce](#12-reproduce) and [repository layout](#13-repository-layout)
+14. [Photo credits](#14-photo-credits)
 
 All 13 figures and 12 animated SVGs below are drawn from the downloaded layers in `data/raw/`; none uses invented data.
+The 16 photographs are real images of real places: 9 Google Street View screenshots taken at the sample coordinates
+and 7 archive or Wikimedia Commons photos, each credited with its source, author and licence in section 14. None is
+generated or retouched; the only changes are two crops of archive photos, marked as such.
 
 ## 1. Where the question comes from
 
@@ -58,6 +64,24 @@ the zip files** (`data/raw/wayback/cdx_zips.json`: `hydrants_lacofire.zip` and `
 GitHub code search found no copy. **The 2012 observation cannot be reproduced.** So this repository asks a question
 that can be answered: in the hydrant data that is public today, are the ghost years still there, where are they, and
 what do they mean?
+
+#### An 1899 date is not absurd on its face, and that is what makes it dangerous
+
+<table>
+<tr>
+<td width="52%"><img src="figures/photos/chs_broadway_1910_full.jpg" alt="Broadway south of 2nd Street, Los Angeles, 1910, H. Newmark Building" width="100%"></td>
+<td width="48%"><img src="figures/photos/chs_broadway_1910_hydrant_detail.jpg" alt="Crop of the same 1910 photo: fire hydrant on the sidewalk at left" width="100%"></td>
+</tr>
+<tr>
+<td><b>Broadway south of 2nd Street, Los Angeles, 1910</b> (California Historical Society, public domain).</td>
+<td><b>Crop of the same photo:</b> the sidewalk hydrant the archive record mentions, beside a lamppost.</td>
+</tr>
+</table>
+
+Los Angeles had street hydrants on its sidewalks well before 1910, as this archive photo of the H. Newmark Building
+shows. So a hydrant "installed 1899" sounds possible, and nobody reading one record would doubt it. The question is
+not whether a hydrant could be that old, but whether 1,297 hydrants in one city could all have been installed on the
+same day, 30 December 1899. The rest of this repository shows they were not.
 
 The field guide *Hidden Patterns You Can Find Yourself* (entry 11) proposes an answer: 1899 and 1970 cluster by
 jurisdiction because they are fingerprints of different software pipelines. That is treated here as a hypothesis, and
@@ -375,6 +399,8 @@ year, but this is an **inference** that only the field check in section 10 can c
    portal reload); Pasadena's migration (2007-04-24) and cleanup (2024-05-09) can be dated.
 6. The meaning of Santa Monica's YR year is inferred; the layer has no field description.
 7. **No field check has been done.** Every "real year" here comes from a database, not from a casting.
+8. The Street View images in section 10 were captured on different dates (January 2018 to November 2026) and show a
+   hydrant at or near each recorded point, not that hydrant's age, maker or cast year.
 
 ## 10. Field check: ready, not done
 
@@ -393,6 +419,104 @@ is right, and whether the YR year is a casting year.
   [`data/field/sample_15.csv`](data/field/sample_15.csv), the reserves in [`data/field/sample_reserve.csv`](data/field/sample_reserve.csv).
 - [`data/field/ground_truth.csv`](data/field/ground_truth.csv) **has a header row only**. No hydrant has been visited
   or photographed, and the file is filled only with readings taken in the field.
+
+#### Street View: behind nine ghost records, a real hydrant stands in the street
+
+<table>
+<tr>
+<td width="33%"><img src="figures/photos/streetview_02_pasadena_420-20.jpg" alt="Google Street View, 79 Grace Terrace, Pasadena, Dec 2020: hydrant at sample #2 Pasadena 420-20" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_04_santa_monica_B6-102.jpg" alt="Google Street View, 1406 Marine St, Santa Monica, Dec 2022: hydrant at sample #4 Santa Monica B6-102" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_05_pasadena_812-18.jpg" alt="Google Street View, 1571 N Oxford Ave, Pasadena, Nov 2025: hydrant at sample #5 Pasadena 812-18" width="100%"></td>
+</tr>
+<tr>
+<td><b>#2 Pasadena 420-20: the record says 2999-01-01, yet a hydrant stands here.</b> A yellow hydrant on the sidewalk, in line with the recorded point 9 m from the camera. Competing date in the data: 1924-08-28 in the 2024 copy. Street View, 79 Grace Terrace, Pasadena, image capture Dec 2020, © 2026 Google.</td>
+<td><b>#4 Santa Monica B6-102: the record says 1899-12-30, yet a hydrant stands here.</b> The hydrant on the corner, within a few metres of the recorded point (13 m from the camera). Competing date in the data: YR 1990. Street View, 1406 Marine St, Santa Monica, image capture Dec 2022, © 2026 Google.</td>
+<td><b>#5 Pasadena 812-18: the record says 2999-01-01, yet a hydrant stands here.</b> A cream-painted hydrant in a rock bed, in line with the recorded point 7 m from the camera. Competing date in the data: 1923-05-01 in the 2024 copy. Street View, 1571 N Oxford Ave, Pasadena, image capture Nov 2025, © 2026 Google.</td>
+</tr>
+<tr>
+<td width="33%"><img src="figures/photos/streetview_06_pasadena_514-17.jpg" alt="Google Street View, 808 N Oakland Ave, Pasadena, Nov 2026: hydrant at sample #6 Pasadena 514-17" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_07_pasadena_716-11.jpg" alt="Google Street View, 99 N Hill Ave, Pasadena, Nov 2025: hydrant at sample #7 Pasadena 716-11" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_09_santa_monica_E3-103.jpg" alt="Google Street View, 901 Arizona Ave, Santa Monica, Jul 2025: hydrant at sample #9 Santa Monica E3-103" width="100%"></td>
+</tr>
+<tr>
+<td><b>#6 Pasadena 514-17: the record says 2999-01-01, yet a hydrant stands here.</b> A hydrant in the parkway strip by a red curb, in line with the recorded point 6 m from the camera. Competing date in the data: 2000-03-31 in the 2024 copy. Street View, 808 N Oakland Ave, Pasadena, image capture Nov 2026, © 2026 Google.</td>
+<td><b>#7 Pasadena 716-11: the record says 2999-01-01, yet a hydrant stands here.</b> A hydrant by the red curb across the street, in line with the recorded point 18 m from the camera. Competing date in the data: 1922-05-31 in the 2024 copy. Street View, 99 N Hill Ave, Pasadena, image capture Nov 2025, © 2026 Google.</td>
+<td><b>#9 Santa Monica E3-103: the record says 1899-12-30, yet a hydrant stands here.</b> A yellow hydrant on the parkway behind the bins, in line with the recorded point 17 m from the camera. Competing date in the data: YR 1983. Street View, 901 Arizona Ave, Santa Monica, image capture Jul 2025, © 2026 Google.</td>
+</tr>
+<tr>
+<td width="33%"><img src="figures/photos/streetview_13_pasadena_621-7.jpg" alt="Google Street View, 1419 Wentworth Ave, Pasadena, Oct 2026: hydrant at sample #13 Pasadena 621-7" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_14_pasadena_310B-7.jpg" alt="Google Street View, 2232 Glenrose Ave, Altadena, Jan 2018: hydrant at sample #14 Pasadena 310B-7" width="100%"></td>
+<td width="33%"><img src="figures/photos/streetview_15_monrovia_FH-64-0003.jpg" alt="Google Street View, 964 Ridgeside Dr, Monrovia, Nov 2026: hydrant at sample #15 Monrovia FH-64-0003" width="100%"></td>
+</tr>
+<tr>
+<td><b>#13 Pasadena 621-7: the record says 2999-01-01, yet a hydrant stands here.</b> A yellow hydrant in the grass strip, in line with the recorded point 11 m from the camera. Competing date in the data: 1956-03-06 in the 2024 copy. Street View, 1419 Wentworth Ave, Pasadena, image capture Oct 2026, © 2026 Google.</td>
+<td><b>#14 Pasadena 310B-7: the record says 2999-01-01, yet a hydrant stood here in 2018.</b> A white hydrant in the brick sidewalk, in line with the recorded point 8 m from the camera. This is the oldest image in the set. Competing date in the data: 1927-12-15 in the 2024 copy. Street View, 2232 Glenrose Ave, Altadena, image capture Jan 2018, © 2026 Google.</td>
+<td><b>#15 Monrovia FH-64-0003: the record says year 9999, yet a hydrant stands here.</b> A yellow hydrant by a red curb, in line with the recorded point 19 m from the camera. Competing date in the data: none. Street View, 964 Ridgeside Dr, Monrovia, image capture Nov 2026, © 2026 Google.</td>
+</tr>
+</table>
+
+To see what the sampled records point at, Google Street View was opened at the nearest panorama to each of the 15
+sample coordinates and turned toward the hydrant, using the compass bearing computed from the two positions. At 9 of
+the 15 points a hydrant is clearly visible at or beside the recorded spot. Each one is a physical hydrant that a
+database dates to 1899, 2999 or 9999. The 1899 date cannot be true of 1,297 Santa Monica hydrants at once, and 2999
+and 9999 cannot be true of any.
+
+These screenshots are **not** a field check. The protocol (`docs/field_protocol.md`) accepts a Street View reading only
+when the cast year digits are legible, and in none of these images are they. So `data/field/ground_truth.csv` stays
+empty. What the images do settle is narrower: the ghost dates are attached to real hydrants in their
+recorded places, not to deleted or imaginary assets.
+
+Six points are not shown. At #1 (J3-112) and #3 (F7-108) in Santa Monica, the nearest panoramas showed no hydrant
+clearly enough to be sure it was the right one, so they were left out rather than guessed. Points #8, #10, #11 and #12
+were not checked in this round.
+
+#### Street View cannot read the year; the iron can
+
+<table>
+<tr>
+<td width="55%"><img src="figures/photos/haer_mueller_hydrant_1958_cast.jpg" alt="Mueller fire hydrant at Edwards Air Force Base, Los Angeles County, HAER photo" width="100%"></td>
+<td width="45%"><img src="figures/photos/haer_mueller_hydrant_1958_closeup.jpg" alt="Crop of the same HAER photo: 1958, FM and MUELLER cast into the hydrant body" width="100%"></td>
+</tr>
+<tr>
+<td><b>A Mueller hydrant at Edwards Air Force Base, Los Angeles County</b> (Historic American Engineering Record, public domain).</td>
+<td><b>Crop of the same photo:</b> "1958", "FM" and "MUELLER" are cast into the barrel.</td>
+</tr>
+</table>
+
+This is the evidence the field check is built to collect. Makers cast the year into the barrel or bonnet, and a
+close, sharp photograph reads it in seconds. A cast year is a floor, not an install date: a hydrant cast in 1958 went
+into the ground in 1958 or later. Even so, that floor alone would rule out both 1899 and 2999 for every hydrant it
+was read on. This photo comes from a federal survey of the Edwards sled track, not from the sample, and is shown only
+to illustrate what a legible casting looks like.
+
+#### Hydrants get knocked down and replaced, so a true date can describe iron that is gone
+
+<p align="center"><img src="figures/photos/commons_monrovia_sheared_hydrant_2001.jpg" alt="A sheared fire hydrant gushing water at Huntington Dr and Mayflower Ave, Monrovia, April 2001" width="70%"></p>
+
+<p align="center"><b>Huntington Drive and Mayflower Avenue, Monrovia, 14 April 2001:</b> a hydrant clipped by a car,
+before the fire crew arrived (RBerteig, CC BY 2.0).</p>
+
+Hydrants are struck by cars and replaced, and a replacement does not always get a new date in the GIS. So even where a
+record holds a real install year, the iron on the corner may be younger. This is one reason the field check reads
+the casting rather than trusting any database year, the Pasadena 2024 years and Santa Monica's YR years included.
+Monrovia, where this happened, is also the city whose layer writes a missing year as 9999.
+
+#### What the region's hydrants look like
+
+<table>
+<tr>
+<td width="36%"><img src="figures/photos/commons_santa_monica_pier_2022.jpg" alt="Yellow fire hydrant on the Santa Monica Pier, July 2022" width="100%"></td>
+<td width="64%"><img src="figures/photos/commons_downtown_la_2024_stierch.jpg" alt="Yellow fire hydrant in downtown Los Angeles at night, February 2024" width="100%"></td>
+</tr>
+<tr>
+<td><b>Santa Monica Pier, July 2022</b> (Benoît Prieur, CC0).</td>
+<td><b>Downtown Los Angeles, February 2024</b> (Sarah Stierch, CC BY 4.0).</td>
+</tr>
+</table>
+
+Both show the region's usual look: a short yellow barrel with outlets on its side, the wet-barrel design common in
+Southern California and the kind the field protocol expects at every sample point. They are shown for what they are, two ordinary hydrants in Santa Monica and downtown
+Los Angeles. Neither is in the sample, and nothing here links either one to a database record.
 
 ## 11. Method details
 
@@ -447,6 +571,33 @@ analysis/        analysis, figure and animation scripts
 tools/           animation render check
 results/         every table and test result (csv / json / parquet)
 figures/         figures 1-13; figures/anim/ animated SVGs (frames in figures/anim/checks/)
+figures/photos/  Street View screenshots and archive / Commons photos; CREDITS.csv lists every source
 docs/            field protocol
 data/field/      field sample and the empty record sheet
 ```
+
+## 14. Photo credits
+
+Every photograph is listed here with its source, author and licence, and the same list is in
+[`figures/photos/CREDITS.csv`](figures/photos/CREDITS.csv). Licences were read on each file's own page.
+
+| File | What it shows | Author / source | Licence |
+|---|---|---|---|
+| `chs_broadway_1910_full.jpg`, `chs_broadway_1910_hydrant_detail.jpg` (crop) | Broadway south of 2nd Street, Los Angeles, 1910 | Unknown photographer; California Historical Society Collection, USC Digital Library ([record](http://digitallibrary.usc.edu/cdm/ref/collection/p15799coll65/id/1754)); via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:View_of_the_H._Newmark_Building,_on_Broadway_south_of_2nd_Street,_1910_(CHS-5104).jpg) | Public domain |
+| `haer_mueller_hydrant_1958_cast.jpg`, `haer_mueller_hydrant_1958_closeup.jpg` (crop) | Mueller hydrant near Station "0", South Base Sled Track, Edwards Air Force Base | Historic American Engineering Record, National Park Service, HAER CAL,19-LANC.V,1-19 ([Library of Congress](https://www.loc.gov/pictures/item/ca2560.photos.382628p)); via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:MUELLER_FIRE_HYDRANT_NEAR_LAUNCHING_PAD_IN_STATION_%220%22._-_Edwards_Air_Force_Base,_South_Base_Sled_Track,_Edwards_Air_Force_Base,_North_of_Avenue_B,_between_100th_and_HAER_CAL,19-LANC.V,1-19.tif) | Public domain (US government work) |
+| `commons_monrovia_sheared_hydrant_2001.jpg` | Sheared hydrant, Huntington Dr and Mayflower Ave, Monrovia, 14 April 2001 | RBerteig ([Flickr](https://www.flickr.com/photos/rberteig/54510724/)); via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Monrovia_Geyser_1_-_Flickr_-_RBerteig.jpg) | CC BY 2.0 |
+| `commons_santa_monica_pier_2022.jpg` | Hydrant on the Santa Monica Pier, 7 July 2022 | Benoît Prieur, own work; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Une_borne_incendie_sur_la_jetée_de_Santa_Monica_(juillet_2022).JPG) | CC0 |
+| `commons_downtown_la_2024_stierch.jpg` | Hydrant in downtown Los Angeles, 5 February 2024 | Sarah Stierch, own work; [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fire_hydrant_in_downtown_Los_Angeles_-_February_2024_-_Sarah_Stierch.jpg) | CC BY 4.0 |
+| `streetview_02_pasadena_420-20.jpg` | Sample #2 Pasadena 420-20, 79 Grace Terrace, Pasadena | Google Street View, image capture Dec 2020; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_04_santa_monica_B6-102.jpg` | Sample #4 Santa Monica B6-102, 1406 Marine St, Santa Monica | Google Street View, image capture Dec 2022; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_05_pasadena_812-18.jpg` | Sample #5 Pasadena 812-18, 1571 N Oxford Ave, Pasadena | Google Street View, image capture Nov 2025; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_06_pasadena_514-17.jpg` | Sample #6 Pasadena 514-17, 808 N Oakland Ave, Pasadena | Google Street View, image capture Nov 2026; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_07_pasadena_716-11.jpg` | Sample #7 Pasadena 716-11, 99 N Hill Ave, Pasadena | Google Street View, image capture Nov 2025; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_09_santa_monica_E3-103.jpg` | Sample #9 Santa Monica E3-103, 901 Arizona Ave, Santa Monica | Google Street View, image capture Jul 2025; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_13_pasadena_621-7.jpg` | Sample #13 Pasadena 621-7, 1419 Wentworth Ave, Pasadena | Google Street View, image capture Oct 2026; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_14_pasadena_310B-7.jpg` | Sample #14 Pasadena 310B-7, 2232 Glenrose Ave, Altadena | Google Street View, image capture Jan 2018; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+| `streetview_15_monrovia_FH-64-0003.jpg` | Sample #15 Monrovia FH-64-0003, 964 Ridgeside Dr, Monrovia | Google Street View, image capture Nov 2026; screenshot taken 2026-12-16 | © 2026 Google; Google's attribution is kept visible in the frame |
+
+The crops are cut from the photos in the row above them and are not otherwise changed. The Street View screenshots
+were taken in a web browser at the panorama nearest to each sample coordinate; the panorama ID and the bearing used
+for each one are in `CREDITS.csv`, so each view can be opened again.
